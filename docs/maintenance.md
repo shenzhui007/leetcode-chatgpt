@@ -1,55 +1,102 @@
 # Continuing the experiment
 
-This project can be maintained in small, repeatable AI-assisted batches without
-API credentials or automatic online submission.
+Run the commands from the repository root with Python 3.10 or newer.
+The Python checks run offline. If Node.js 18+ is available, the unit suite
+also exercises the browser helper against synthetic pages.
 
-## Each run
+## Adding solutions
 
-1. Run `python3 scripts/maintenance.py check` and
-   `python3 -m unittest discover -s tests -q` from the repository root.
-2. Read `progress.json`, run `python3 scripts/maintenance.py next --count 20`,
-   and confirm each candidate against the official public LeetCode problem
-   page, including the signature, constraints and availability.
-3. For every accessible Python problem, add original Python 3 source to the
-   matching hundred-number folder, with the exact number and title. Never
-   overwrite a historical solution merely to complete a batch.
-4. Add a batch test module with a method named `test_<ID>` per new ID;
-   include edge cases, stress or independent differential tests where useful.
-   Write concise notes with official links, approach and complexity.
-5. Run full local checks. On success, append the batch's ID ranges, notes
-   path and test path to `progress.json`, record evidence-backed exclusions,
-   and advance `reviewed_through` only through numerically classified IDs.
-6. Run `python3 scripts/maintenance.py sync-readme`, then
-   `python3 scripts/maintenance.py check` and the full unit test suite again.
-   Keep changes local unless the owner separately authorizes publication.
+1. Run `python3 scripts/maintenance.py next --count 20`. Check each public
+   problem's number, Python3 signature, constraints and availability on LeetCode.
+   Use `backfill --count 20` to inspect older gaps.
+2. Save the solution as an extensionless file under its hundred-number folder.
+   Add a row to [catalog.csv](../catalog.csv) with the ID, official URL slug,
+   difficulty, topics separated by pipes and date first added to Git. Leave
+   the date empty until publication. Use LF line endings to preserve hashes.
+3. Write a `test_<ID>` method in a `unittest.TestCase` subclass that calls
+   `load_solution(ID)`. Include edge cases and compare against an independent
+   reference on small inputs when practical. Use the five columns in the
+   [batch notes](batches.md) for each problem, including time and space estimates.
+4. Register the ranges, notes and tests in [progress.json](../progress.json).
+   Keep earlier tests in `legacy_tests`. Only advance `reviewed_through` past
+   classified IDs. Document Premium and non-Python exclusions with sources.
+   Leave uncertain cases open.
+5. Refresh generated files, then run the checks below. GitHub Actions checks
+   both Python versions configured in the workflow without submitting anything.
 
-## What the ledger means
+```sh
+python3 scripts/maintenance.py sync-readme
+python3 scripts/maintenance.py check
+python3 -m unittest discover -s tests -q
+```
 
-- `reviewed_through`: forward numeric review frontier, **not** largest ID in
-  the repository. Legacy high-number files are discovered automatically.
-- `excluded`: evidence-backed premium-only or non-Python items. An inaccessible
-  or uncertain page is not evidence of premium; leave it unresolved and retry.
-- `batches`: locally verified source IDs, notes and test files. Passing local
-  tests does not mean an official LeetCode Accepted result.
-- `backfill`: earlier absent numeric IDs that still need review. Do not assume
-  they are all premium.
+## Online verification in an authorized browser
 
-When the official public frontier is reached, use
-`python3 scripts/maintenance.py backfill --count 20` to audit earlier gaps
-and add accessible Python solutions instead of creating nonexistent IDs.
-Stop when all IDs through the confirmed frontier are present or have an
-evidence-backed exclusion; report any unresolved items rather than marking
-them complete. If a latest frontier cannot be confirmed from public information,
-report that limitation and do not invent problems.
+The queue runs on demand. The browser step needs an interactive browser tool
+with a signed-in LeetCode tab. No scheduled task or API credentials are needed.
 
-## Official online judge verification
+```sh
+python3 scripts/submission_queue.py 1 20 --status
+python3 scripts/submission_queue.py 1 20 --prepare --workers 4
+python3 scripts/submission_queue.py 1 20 --claim --limit 1
+```
 
-When the owner explicitly asks for online verification, use the official
-LeetCode editor in the owner's authenticated browser session. Submit the exact
-locally tested Python3 code and wait for the actual verdict before moving on.
-Do not submit as part of a recurring schedule, bypass site controls, or infer an
-Accepted result from public problem statistics. After a verified verdict,
-record the submitted source fingerprint and official test counts using
-`scripts/record_judgments.py`. The generated
-[online report](online-judge.md) is shareable without account-linked receipt
-URLs; the ignored `judge-results.local.json` preserves those links locally.
+- A plain range previews all source versions lacking a current Accepted verdict.
+  `--status` omits the source. `--prepare` runs eligible test modules in parallel.
+  `--claim` retests and reserves eligible work under a local lock. Each entry
+  contains the ID, slug, UTF-8 size, FNV-1a checksum and source. The token is
+  just a local reservation ID. Keep it with the entry.
+- In a Codex browser tool session, use the functions in
+  [browser_judge.js](../scripts/browser_judge.js) with the current tab. Call
+  `await judgeInBrowser(tab, claim)` for one object from the returned array.
+  Review the live controls first. The helper expects the English interface
+  with Python3 selected. It replaces the editor contents with the tested
+  source and uses the browser clipboard. It runs the examples, submits once
+  and compares the rendered submission with the complete source.
+- Pass the returned JSON object on standard input to
+  `python3 scripts/record_judgments.py - --date YYYY-MM-DD` using the observed
+  date. An Accepted result needs a matching source, problem, submission ID
+  and full passed/total count. The recorder also accepts an array of verified
+  receipt rows from older runs. Keep the raw input private.
+- Work through the queue in order. If the browser stops before you record a
+  result, check the problem's Submissions page first. For an existing entry,
+  `await checkHistory(tab, claim.entry)` can read the latest verdict without
+  clicking Submit. Check older rows manually when necessary.
+
+### Recovery
+
+Use `python3 scripts/judge_events.py ID TOKEN STATUS` for an observed state
+change. `--status` recovers the reservation ID after an interruption.
+
+| Observation | Next action |
+| --- | --- |
+| Unused claim | Set `released` only when the browser never attempted submission. |
+| Submit clicked, still waiting | Mark `submitted`. A timeout becomes `unknown`. Inspect official history before retrying. |
+| Empty history on the first check | Leave the job pending. After reconciling the history, use `history_empty` only if the submission is confirmed absent. |
+| Displayed cooldown | Record `rate_limit --wait SECONDS` using the displayed duration. After it expires, reconcile the history. |
+| Verification prompt or limit without a duration | Pause the queue with `captcha` or `rate_limit`. Record `resumed` after recovery, then check history. |
+| Sample failure or official WA, TLE, RE, MLE or CE | Record `sample_failed` or the official failure code. Add the counterexample to the tests, revise the solution and claim again. Failed source versions stay blocked. |
+| Interrupted verdict publication | Run `python3 scripts/record_judgments.py --replay` to complete the journaled update. |
+
+## Reading the results
+
+[The public ledger](../judgments.json) keeps the source SHA-256, test count and
+date for verified solutions. Edited code reenters the queue and drops out of
+the current coverage figures until reverified. The dashboard groups dates by
+day for the latest month and by month for earlier periods. Attempt and fix
+counts cover tracked official verdicts for accepted solutions. Sample runs
+and unknown outcomes do not count. Runtime and memory summarize recorded
+measurements only. The complexity index contains estimates from the notes.
+
+The local directory `.judge/` stores the lock, reservations, events and any
+unfinished update. Account-linked URLs stay in `judge-results.local.json`.
+Both are ignored by Git. A fresh checkout can skip verified source versions,
+but local pending jobs must be reconciled on the original machine.
+
+## Catalog provenance
+
+Problem slugs, difficulty and topics were initialized from
+[kaysss/leetcode-problem-set](https://huggingface.co/datasets/kaysss/leetcode-problem-set/tree/81f5c9e681bbcc6d334a17fc7d8666c9a039d7a8)
+under the [MIT license](catalog-license.txt). The snapshot provides metadata
+only. The dates come from this project's Git history. Refresh individual
+metadata fields when the public problem page changes.

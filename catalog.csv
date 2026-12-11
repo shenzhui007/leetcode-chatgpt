@@ -1,0 +1,1961 @@
+id,slug,difficulty,topics,added
+1,two-sum,Easy,Array|Hash Table,2023-01-11
+2,add-two-numbers,Medium,Linked List|Math|Recursion,2023-01-06
+3,longest-substring-without-repeating-characters,Medium,Hash Table|String|Sliding Window,2023-01-06
+4,median-of-two-sorted-arrays,Hard,Array|Binary Search|Divide and Conquer,2023-01-06
+5,longest-palindromic-substring,Medium,Two Pointers|String|Dynamic Programming,2023-01-06
+6,zigzag-conversion,Medium,String,2023-01-06
+7,reverse-integer,Medium,Math,2023-01-06
+8,string-to-integer-atoi,Medium,String,2023-01-06
+9,palindrome-number,Easy,Math,2023-01-06
+10,regular-expression-matching,Hard,String|Dynamic Programming|Recursion,2023-01-06
+11,container-with-most-water,Medium,Array|Two Pointers|Greedy,2023-01-06
+12,integer-to-roman,Medium,Hash Table|Math|String,2023-01-06
+13,roman-to-integer,Easy,Hash Table|Math|String,2023-01-06
+14,longest-common-prefix,Easy,String|Trie,2023-01-06
+15,3sum,Medium,Array|Two Pointers|Sorting,2023-01-06
+16,3sum-closest,Medium,Array|Two Pointers|Sorting,2023-01-06
+17,letter-combinations-of-a-phone-number,Medium,Hash Table|String|Backtracking,2023-01-06
+18,4sum,Medium,Array|Two Pointers|Sorting,2023-01-06
+19,remove-nth-node-from-end-of-list,Medium,Linked List|Two Pointers,2023-01-06
+20,valid-parentheses,Easy,String|Stack,2023-01-06
+21,merge-two-sorted-lists,Easy,Linked List|Recursion,2023-01-06
+22,generate-parentheses,Medium,String|Dynamic Programming|Backtracking,2023-01-06
+23,merge-k-sorted-lists,Hard,Linked List|Divide and Conquer|Heap (Priority Queue)|Merge Sort,2023-01-06
+24,swap-nodes-in-pairs,Medium,Linked List|Recursion,2023-01-06
+25,reverse-nodes-in-k-group,Hard,Linked List|Recursion,2023-01-09
+26,remove-duplicates-from-sorted-array,Easy,Array|Two Pointers,2023-01-09
+27,remove-element,Easy,Array|Two Pointers,2023-01-09
+28,find-the-index-of-the-first-occurrence-in-a-string,Easy,Two Pointers|String|String Matching,2023-01-09
+29,divide-two-integers,Medium,Math|Bit Manipulation,2023-01-09
+30,substring-with-concatenation-of-all-words,Hard,Hash Table|String|Sliding Window,2023-01-09
+31,next-permutation,Medium,Array|Two Pointers,2023-01-09
+32,longest-valid-parentheses,Hard,String|Dynamic Programming|Stack,2023-01-09
+33,search-in-rotated-sorted-array,Medium,Array|Binary Search,2023-01-09
+34,find-first-and-last-position-of-element-in-sorted-array,Medium,Array|Binary Search,2023-01-09
+35,search-insert-position,Easy,Array|Binary Search,2023-01-09
+36,valid-sudoku,Medium,Array|Hash Table|Matrix,2023-01-09
+37,sudoku-solver,Hard,Array|Hash Table|Backtracking|Matrix,2023-01-09
+38,count-and-say,Medium,String,2023-01-09
+39,combination-sum,Medium,Array|Backtracking,2023-01-09
+40,combination-sum-ii,Medium,Array|Backtracking,2023-01-09
+41,first-missing-positive,Hard,Array|Hash Table,2023-01-09
+42,trapping-rain-water,Hard,Array|Two Pointers|Dynamic Programming|Stack|Monotonic Stack,2023-01-09
+43,multiply-strings,Medium,Math|String|Simulation,2023-01-09
+44,wildcard-matching,Hard,String|Dynamic Programming|Greedy|Recursion,2023-01-09
+45,jump-game-ii,Medium,Array|Dynamic Programming|Greedy,2023-01-09
+46,permutations,Medium,Array|Backtracking,2023-01-09
+47,permutations-ii,Medium,Array|Backtracking|Sorting,2023-01-09
+48,rotate-image,Medium,Array|Math|Matrix,2023-01-09
+49,group-anagrams,Medium,Array|Hash Table|String|Sorting,2023-01-09
+50,powx-n,Medium,Math|Recursion,2023-01-09
+51,n-queens,Hard,Array|Backtracking,2023-01-09
+52,n-queens-ii,Hard,Backtracking,2023-01-09
+53,maximum-subarray,Medium,Array|Divide and Conquer|Dynamic Programming,2023-01-09
+54,spiral-matrix,Medium,Array|Matrix|Simulation,2023-01-09
+55,jump-game,Medium,Array|Dynamic Programming|Greedy,2023-01-09
+56,merge-intervals,Medium,Array|Sorting,2023-01-09
+57,insert-interval,Medium,Array,2023-01-09
+58,length-of-last-word,Easy,String,2023-01-09
+59,spiral-matrix-ii,Medium,Array|Matrix|Simulation,2023-01-09
+60,permutation-sequence,Hard,Math|Recursion,2023-01-09
+61,rotate-list,Medium,Linked List|Two Pointers,2023-01-09
+62,unique-paths,Medium,Math|Dynamic Programming|Combinatorics,2023-01-09
+63,unique-paths-ii,Medium,Array|Dynamic Programming|Matrix,2023-01-09
+64,minimum-path-sum,Medium,Array|Dynamic Programming|Matrix,2023-01-09
+65,valid-number,Hard,String,2023-01-09
+66,plus-one,Easy,Array|Math,2023-01-09
+67,add-binary,Easy,Math|String|Bit Manipulation|Simulation,2023-01-09
+68,text-justification,Hard,Array|String|Simulation,2023-01-09
+69,sqrtx,Easy,Math|Binary Search,2023-01-09
+70,climbing-stairs,Easy,Math|Dynamic Programming|Memoization,2023-01-09
+71,simplify-path,Medium,String|Stack,2023-01-09
+72,edit-distance,Medium,String|Dynamic Programming,2023-01-09
+73,set-matrix-zeroes,Medium,Array|Hash Table|Matrix,2023-01-09
+74,search-a-2d-matrix,Medium,Array|Binary Search|Matrix,2023-01-09
+75,sort-colors,Medium,Array|Two Pointers|Sorting,2023-01-09
+76,minimum-window-substring,Hard,Hash Table|String|Sliding Window,2023-01-09
+77,combinations,Medium,Backtracking,2023-01-09
+78,subsets,Medium,Array|Backtracking|Bit Manipulation,2023-01-09
+79,word-search,Medium,Array|String|Backtracking|Depth-First Search|Matrix,2023-01-09
+80,remove-duplicates-from-sorted-array-ii,Medium,Array|Two Pointers,2023-01-09
+81,search-in-rotated-sorted-array-ii,Medium,Array|Binary Search,2023-01-10
+82,remove-duplicates-from-sorted-list-ii,Medium,Linked List|Two Pointers,2023-01-09
+83,remove-duplicates-from-sorted-list,Easy,Linked List,2023-01-09
+84,largest-rectangle-in-histogram,Hard,Array|Stack|Monotonic Stack,2023-01-09
+85,maximal-rectangle,Hard,Array|Dynamic Programming|Stack|Matrix|Monotonic Stack,2023-01-09
+86,partition-list,Medium,Linked List|Two Pointers,2023-01-09
+87,scramble-string,Hard,String|Dynamic Programming,2023-01-09
+88,merge-sorted-array,Easy,Array|Two Pointers|Sorting,2023-01-09
+89,gray-code,Medium,Math|Backtracking|Bit Manipulation,2023-01-09
+90,subsets-ii,Medium,Array|Backtracking|Bit Manipulation,2023-01-09
+91,decode-ways,Medium,String|Dynamic Programming,2023-01-10
+92,reverse-linked-list-ii,Medium,Linked List,2023-01-10
+93,restore-ip-addresses,Medium,String|Backtracking,2023-01-10
+94,binary-tree-inorder-traversal,Easy,Stack|Tree|Depth-First Search|Binary Tree,2023-01-10
+95,unique-binary-search-trees-ii,Medium,Dynamic Programming|Backtracking|Tree|Binary Search Tree|Binary Tree,2023-01-10
+96,unique-binary-search-trees,Medium,Math|Dynamic Programming|Tree|Binary Search Tree|Binary Tree,2023-01-10
+97,interleaving-string,Medium,String|Dynamic Programming,2023-01-10
+98,validate-binary-search-tree,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-01-10
+99,recover-binary-search-tree,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-01-10
+100,same-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+101,symmetric-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+102,binary-tree-level-order-traversal,Medium,Tree|Breadth-First Search|Binary Tree,2023-01-10
+103,binary-tree-zigzag-level-order-traversal,Medium,Tree|Breadth-First Search|Binary Tree,2023-01-10
+104,maximum-depth-of-binary-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+105,construct-binary-tree-from-preorder-and-inorder-traversal,Medium,Array|Hash Table|Divide and Conquer|Tree|Binary Tree,2023-01-10
+106,construct-binary-tree-from-inorder-and-postorder-traversal,Medium,Array|Hash Table|Divide and Conquer|Tree|Binary Tree,2023-01-10
+107,binary-tree-level-order-traversal-ii,Medium,Tree|Breadth-First Search|Binary Tree,2023-01-10
+108,convert-sorted-array-to-binary-search-tree,Easy,Array|Divide and Conquer|Tree|Binary Search Tree|Binary Tree,2023-01-10
+109,convert-sorted-list-to-binary-search-tree,Medium,Linked List|Divide and Conquer|Tree|Binary Search Tree|Binary Tree,2023-01-10
+110,balanced-binary-tree,Easy,Tree|Depth-First Search|Binary Tree,2023-01-10
+111,minimum-depth-of-binary-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+112,path-sum,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+113,path-sum-ii,Medium,Backtracking|Tree|Depth-First Search|Binary Tree,2023-01-10
+114,flatten-binary-tree-to-linked-list,Medium,Linked List|Stack|Tree|Depth-First Search|Binary Tree,2023-01-10
+115,distinct-subsequences,Hard,String|Dynamic Programming,2023-01-10
+116,populating-next-right-pointers-in-each-node,Medium,Linked List|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+117,populating-next-right-pointers-in-each-node-ii,Medium,Linked List|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-10
+118,pascals-triangle,Easy,Array|Dynamic Programming,2023-01-10
+119,pascals-triangle-ii,Easy,Array|Dynamic Programming,2023-01-10
+120,triangle,Medium,Array|Dynamic Programming,2023-01-10
+121,best-time-to-buy-and-sell-stock,Easy,Array|Dynamic Programming,2023-01-10
+122,best-time-to-buy-and-sell-stock-ii,Medium,Array|Dynamic Programming|Greedy,2023-01-10
+123,best-time-to-buy-and-sell-stock-iii,Hard,Array|Dynamic Programming,2023-01-10
+124,binary-tree-maximum-path-sum,Hard,Dynamic Programming|Tree|Depth-First Search|Binary Tree,2023-01-10
+125,valid-palindrome,Easy,Two Pointers|String,2023-01-10
+126,word-ladder-ii,Hard,Hash Table|String|Backtracking|Breadth-First Search,2026-12-11
+127,word-ladder,Hard,Hash Table|String|Breadth-First Search,2023-01-11
+128,longest-consecutive-sequence,Medium,Array|Hash Table|Union Find,2023-01-11
+129,sum-root-to-leaf-numbers,Medium,Tree|Depth-First Search|Binary Tree,2023-01-11
+130,surrounded-regions,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2023-01-11
+131,palindrome-partitioning,Medium,String|Dynamic Programming|Backtracking,2023-01-11
+132,palindrome-partitioning-ii,Hard,String|Dynamic Programming,2023-01-11
+133,clone-graph,Medium,Hash Table|Depth-First Search|Breadth-First Search|Graph,2023-01-11
+134,gas-station,Medium,Array|Greedy,2023-01-11
+135,candy,Hard,Array|Greedy,2023-01-11
+136,single-number,Easy,Array|Bit Manipulation,2023-01-11
+137,single-number-ii,Medium,Array|Bit Manipulation,2023-01-11
+138,copy-list-with-random-pointer,Medium,Hash Table|Linked List,2023-01-11
+139,word-break,Medium,Array|Hash Table|String|Dynamic Programming|Trie|Memoization,2023-01-11
+140,word-break-ii,Hard,Array|Hash Table|String|Dynamic Programming|Backtracking|Trie|Memoization,2023-01-11
+141,linked-list-cycle,Easy,Hash Table|Linked List|Two Pointers,2023-01-11
+142,linked-list-cycle-ii,Medium,Hash Table|Linked List|Two Pointers,2023-01-11
+143,reorder-list,Medium,Linked List|Two Pointers|Stack|Recursion,2023-01-12
+144,binary-tree-preorder-traversal,Easy,Stack|Tree|Depth-First Search|Binary Tree,2023-01-09
+145,binary-tree-postorder-traversal,Easy,Stack|Tree|Depth-First Search|Binary Tree,2023-01-11
+146,lru-cache,Medium,Hash Table|Linked List|Design|Doubly-Linked List,2023-01-11
+147,insertion-sort-list,Medium,Linked List|Sorting,2023-01-11
+148,sort-list,Medium,Linked List|Two Pointers|Divide and Conquer|Sorting|Merge Sort,2023-01-11
+149,max-points-on-a-line,Hard,Array|Hash Table|Math|Geometry,2023-01-09
+150,evaluate-reverse-polish-notation,Medium,Array|Math|Stack,2023-01-11
+151,reverse-words-in-a-string,Medium,Two Pointers|String,2023-01-11
+152,maximum-product-subarray,Medium,Array|Dynamic Programming,2023-01-11
+153,find-minimum-in-rotated-sorted-array,Medium,Array|Binary Search,2023-01-11
+154,find-minimum-in-rotated-sorted-array-ii,Hard,Array|Binary Search,2023-01-11
+155,min-stack,Medium,Stack|Design,2023-01-11
+160,intersection-of-two-linked-lists,Easy,Hash Table|Linked List|Two Pointers,2023-01-11
+162,find-peak-element,Medium,Array|Binary Search,2023-01-11
+164,maximum-gap,Medium,Array|Sorting|Bucket Sort|Radix Sort,2023-01-11
+165,compare-version-numbers,Medium,Two Pointers|String,2023-01-11
+166,fraction-to-recurring-decimal,Medium,Hash Table|Math|String,2023-01-11
+167,two-sum-ii-input-array-is-sorted,Medium,Array|Two Pointers|Binary Search,2023-01-11
+168,excel-sheet-column-title,Easy,Math|String,2023-01-11
+169,majority-element,Easy,Array|Hash Table|Divide and Conquer|Sorting|Counting,2023-01-11
+171,excel-sheet-column-number,Easy,Math|String,2023-01-11
+172,factorial-trailing-zeroes,Medium,Math,2023-01-11
+173,binary-search-tree-iterator,Medium,Stack|Tree|Design|Binary Search Tree|Binary Tree|Iterator,2023-01-11
+174,dungeon-game,Hard,Array|Dynamic Programming|Matrix,2023-01-11
+179,largest-number,Medium,Array|String|Greedy|Sorting,2023-01-12
+187,repeated-dna-sequences,Medium,Hash Table|String|Bit Manipulation|Sliding Window|Rolling Hash|Hash Function,2023-01-11
+188,best-time-to-buy-and-sell-stock-iv,Hard,Array|Dynamic Programming,2023-01-11
+189,rotate-array,Medium,Array|Math|Two Pointers,2023-01-11
+190,reverse-bits,Easy,Divide and Conquer|Bit Manipulation,2023-01-11
+191,number-of-1-bits,Easy,Divide and Conquer|Bit Manipulation,2023-01-11
+198,house-robber,Medium,Array|Dynamic Programming,2023-01-11
+199,binary-tree-right-side-view,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-11
+200,number-of-islands,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2023-01-11
+201,bitwise-and-of-numbers-range,Medium,Bit Manipulation,2023-01-12
+202,happy-number,Easy,Hash Table|Math|Two Pointers,2023-01-12
+203,remove-linked-list-elements,Easy,Linked List|Recursion,2023-01-12
+204,count-primes,Medium,Array|Math|Enumeration|Number Theory,2023-01-12
+205,isomorphic-strings,Easy,Hash Table|String,2023-01-12
+206,reverse-linked-list,Easy,Linked List|Recursion,2023-01-12
+207,course-schedule,Medium,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2023-01-12
+208,implement-trie-prefix-tree,Medium,Hash Table|String|Design|Trie,2023-01-12
+209,minimum-size-subarray-sum,Medium,Array|Binary Search|Sliding Window|Prefix Sum,2023-01-12
+210,course-schedule-ii,Medium,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2023-01-12
+211,design-add-and-search-words-data-structure,Medium,String|Depth-First Search|Design|Trie,2023-01-12
+212,word-search-ii,Hard,Array|String|Backtracking|Trie|Matrix,2023-01-12
+213,house-robber-ii,Medium,Array|Dynamic Programming,2023-01-12
+214,shortest-palindrome,Hard,String|Rolling Hash|String Matching|Hash Function,2023-01-12
+215,kth-largest-element-in-an-array,Medium,Array|Divide and Conquer|Sorting|Heap (Priority Queue)|Quickselect,2023-01-12
+216,combination-sum-iii,Medium,Array|Backtracking,2023-01-12
+217,contains-duplicate,Easy,Array|Hash Table|Sorting,2023-01-12
+218,the-skyline-problem,Hard,Array|Divide and Conquer|Binary Indexed Tree|Segment Tree|Line Sweep|Heap (Priority Queue)|Ordered Set,2023-03-31
+219,contains-duplicate-ii,Easy,Array|Hash Table|Sliding Window,2023-01-12
+220,contains-duplicate-iii,Hard,Array|Sliding Window|Sorting|Bucket Sort|Ordered Set,2023-01-12
+221,maximal-square,Medium,Array|Dynamic Programming|Matrix,2023-01-12
+222,count-complete-tree-nodes,Easy,Binary Search|Bit Manipulation|Tree|Binary Tree,2023-01-12
+223,rectangle-area,Medium,Math|Geometry,2023-01-12
+224,basic-calculator,Hard,Math|String|Stack|Recursion,2023-01-12
+225,implement-stack-using-queues,Easy,Stack|Design|Queue,2023-01-12
+226,invert-binary-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-01-12
+227,basic-calculator-ii,Medium,Math|String|Stack,2023-01-12
+228,summary-ranges,Easy,Array,2023-01-12
+229,majority-element-ii,Medium,Array|Hash Table|Sorting|Counting,2023-01-12
+230,kth-smallest-element-in-a-bst,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-01-13
+231,power-of-two,Easy,Math|Bit Manipulation|Recursion,2023-01-13
+232,implement-queue-using-stacks,Easy,Stack|Design|Queue,2023-01-13
+233,number-of-digit-one,Hard,Math|Dynamic Programming|Recursion,2023-01-26
+234,palindrome-linked-list,Easy,Linked List|Two Pointers|Stack|Recursion,2023-01-26
+235,lowest-common-ancestor-of-a-binary-search-tree,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-01-26
+236,lowest-common-ancestor-of-a-binary-tree,Medium,Tree|Depth-First Search|Binary Tree,2023-03-10
+237,delete-node-in-a-linked-list,Medium,Linked List,2023-03-10
+238,product-of-array-except-self,Medium,Array|Prefix Sum,2023-03-31
+239,sliding-window-maximum,Hard,Array|Queue|Sliding Window|Heap (Priority Queue)|Monotonic Queue,2023-03-31
+240,search-a-2d-matrix-ii,Medium,Array|Binary Search|Divide and Conquer|Matrix,2023-03-31
+241,different-ways-to-add-parentheses,Medium,Math|String|Dynamic Programming|Recursion|Memoization,2023-03-31
+242,valid-anagram,Easy,Hash Table|String|Sorting,2023-03-31
+257,binary-tree-paths,Easy,String|Backtracking|Tree|Depth-First Search|Binary Tree,2023-03-31
+258,add-digits,Easy,Math|Simulation|Number Theory,2023-03-31
+260,single-number-iii,Medium,Array|Bit Manipulation,2023-03-31
+263,ugly-number,Easy,Math,2023-02-22
+264,ugly-number-ii,Medium,Hash Table|Math|Dynamic Programming|Heap (Priority Queue),2023-03-31
+268,missing-number,Easy,Array|Hash Table|Math|Binary Search|Bit Manipulation|Sorting,2023-03-31
+273,integer-to-english-words,Hard,Math|String|Recursion,2023-03-31
+274,h-index,Medium,Array|Sorting|Counting Sort,2023-03-31
+275,h-index-ii,Medium,Array|Binary Search,2023-03-31
+278,first-bad-version,Easy,Binary Search|Interactive,2023-03-31
+279,perfect-squares,Medium,Math|Dynamic Programming|Breadth-First Search,2023-03-31
+282,expression-add-operators,Hard,Math|String|Backtracking,2023-03-31
+283,move-zeroes,Easy,Array|Two Pointers,2023-03-31
+284,peeking-iterator,Medium,Array|Design|Iterator,2023-03-31
+287,find-the-duplicate-number,Medium,Array|Two Pointers|Binary Search|Bit Manipulation,2023-03-31
+289,game-of-life,Medium,Array|Matrix|Simulation,2023-03-31
+290,word-pattern,Easy,Hash Table|String,2023-03-31
+292,nim-game,Easy,Math|Brainteaser|Game Theory,2023-03-31
+295,find-median-from-data-stream,Hard,Two Pointers|Design|Sorting|Heap (Priority Queue)|Data Stream,2023-03-31
+297,serialize-and-deserialize-binary-tree,Hard,String|Tree|Depth-First Search|Breadth-First Search|Design|Binary Tree,2023-03-31
+299,bulls-and-cows,Medium,Hash Table|String|Counting,2023-03-31
+300,longest-increasing-subsequence,Medium,Array|Binary Search|Dynamic Programming,2023-03-31
+301,remove-invalid-parentheses,Hard,String|Backtracking|Breadth-First Search,2023-03-31
+303,range-sum-query-immutable,Easy,Array|Design|Prefix Sum,2023-03-31
+304,range-sum-query-2d-immutable,Medium,Array|Design|Matrix|Prefix Sum,2023-03-31
+306,additive-number,Medium,String|Backtracking,2023-03-31
+307,range-sum-query-mutable,Medium,Array|Design|Binary Indexed Tree|Segment Tree,2023-03-31
+309,best-time-to-buy-and-sell-stock-with-cooldown,Medium,Array|Dynamic Programming,2023-03-31
+310,minimum-height-trees,Medium,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2023-03-31
+312,burst-balloons,Hard,Array|Dynamic Programming,2023-03-31
+313,super-ugly-number,Medium,Array|Math|Dynamic Programming,2023-03-31
+315,count-of-smaller-numbers-after-self,Hard,Array|Binary Search|Divide and Conquer|Binary Indexed Tree|Segment Tree|Merge Sort|Ordered Set,2023-03-31
+316,remove-duplicate-letters,Medium,String|Stack|Greedy|Monotonic Stack,2023-03-31
+318,maximum-product-of-word-lengths,Medium,Array|String|Bit Manipulation,2023-03-31
+319,bulb-switcher,Medium,Math|Brainteaser,2023-03-31
+321,create-maximum-number,Hard,Array|Two Pointers|Stack|Greedy|Monotonic Stack,2023-03-31
+322,coin-change,Medium,Array|Dynamic Programming|Breadth-First Search,2023-03-31
+324,wiggle-sort-ii,Medium,Array|Divide and Conquer|Greedy|Sorting|Quickselect,2023-03-31
+326,power-of-three,Easy,Math|Recursion,2023-03-31
+327,count-of-range-sum,Hard,Array|Binary Search|Divide and Conquer|Binary Indexed Tree|Segment Tree|Merge Sort|Ordered Set,2023-03-31
+328,odd-even-linked-list,Medium,Linked List,2023-03-31
+329,longest-increasing-path-in-a-matrix,Hard,Array|Dynamic Programming|Depth-First Search|Breadth-First Search|Graph|Topological Sort|Memoization|Matrix,2023-03-31
+330,patching-array,Hard,Array|Greedy,2023-03-31
+331,verify-preorder-serialization-of-a-binary-tree,Medium,String|Stack|Tree|Binary Tree,2023-03-31
+332,reconstruct-itinerary,Hard,Depth-First Search|Graph|Eulerian Circuit,2023-03-31
+334,increasing-triplet-subsequence,Medium,Array|Greedy,2023-03-31
+335,self-crossing,Hard,Array|Math|Geometry,2023-03-31
+336,palindrome-pairs,Hard,Array|Hash Table|String|Trie,2023-03-31
+337,house-robber-iii,Medium,Dynamic Programming|Tree|Depth-First Search|Binary Tree,2023-03-31
+338,counting-bits,Easy,Dynamic Programming|Bit Manipulation,2023-03-31
+341,flatten-nested-list-iterator,Medium,Stack|Tree|Depth-First Search|Design|Queue|Iterator,2023-03-31
+342,power-of-four,Easy,Math|Bit Manipulation|Recursion,2023-03-31
+343,integer-break,Medium,Math|Dynamic Programming,2023-03-31
+344,reverse-string,Easy,Two Pointers|String,2023-03-31
+345,reverse-vowels-of-a-string,Easy,Two Pointers|String,2023-03-31
+347,top-k-frequent-elements,Medium,Array|Hash Table|Divide and Conquer|Sorting|Heap (Priority Queue)|Bucket Sort|Counting|Quickselect,2023-03-31
+349,intersection-of-two-arrays,Easy,Array|Hash Table|Two Pointers|Binary Search|Sorting,2023-03-31
+350,intersection-of-two-arrays-ii,Easy,Array|Hash Table|Two Pointers|Binary Search|Sorting,2023-03-31
+352,data-stream-as-disjoint-intervals,Hard,Binary Search|Design|Ordered Set,2023-03-31
+354,russian-doll-envelopes,Hard,Array|Binary Search|Dynamic Programming|Sorting,2023-03-31
+355,design-twitter,Medium,Hash Table|Linked List|Design|Heap (Priority Queue),2026-12-11
+357,count-numbers-with-unique-digits,Medium,Math|Dynamic Programming|Backtracking,2023-04-06
+363,max-sum-of-rectangle-no-larger-than-k,Hard,Array|Binary Search|Matrix|Prefix Sum|Ordered Set,2023-04-06
+365,water-and-jug-problem,Medium,Math|Depth-First Search|Breadth-First Search,2023-04-06
+367,valid-perfect-square,Easy,Math|Binary Search,2023-04-06
+368,largest-divisible-subset,Medium,Array|Math|Dynamic Programming|Sorting,2023-04-06
+371,sum-of-two-integers,Medium,Math|Bit Manipulation,2023-04-06
+372,super-pow,Medium,Math|Divide and Conquer,2023-04-06
+373,find-k-pairs-with-smallest-sums,Medium,Array|Heap (Priority Queue),2023-04-06
+374,guess-number-higher-or-lower,Easy,Binary Search|Interactive,2023-04-06
+375,guess-number-higher-or-lower-ii,Medium,Math|Dynamic Programming|Game Theory,2023-04-06
+376,wiggle-subsequence,Medium,Array|Dynamic Programming|Greedy,2023-04-06
+377,combination-sum-iv,Medium,Array|Dynamic Programming,2023-04-06
+378,kth-smallest-element-in-a-sorted-matrix,Medium,Array|Binary Search|Sorting|Heap (Priority Queue)|Matrix,2023-04-06
+380,insert-delete-getrandom-o1,Medium,Array|Hash Table|Math|Design|Randomized,2023-04-06
+381,insert-delete-getrandom-o1-duplicates-allowed,Hard,Array|Hash Table|Math|Design|Randomized,2023-04-06
+382,linked-list-random-node,Medium,Linked List|Math|Reservoir Sampling|Randomized,2023-03-10
+383,ransom-note,Easy,Hash Table|String|Counting,2023-04-06
+384,shuffle-an-array,Medium,Array|Math|Design|Randomized,2023-04-06
+385,mini-parser,Medium,String|Stack|Depth-First Search,2023-04-06
+386,lexicographical-numbers,Medium,Depth-First Search|Trie,2023-04-06
+387,first-unique-character-in-a-string,Easy,Hash Table|String|Queue|Counting,2023-04-06
+388,longest-absolute-file-path,Medium,String|Stack|Depth-First Search,2023-04-06
+389,find-the-difference,Easy,Hash Table|String|Bit Manipulation|Sorting,2023-04-06
+390,elimination-game,Medium,Math|Recursion,2023-04-06
+391,perfect-rectangle,Hard,Array|Line Sweep,2023-04-06
+392,is-subsequence,Easy,Two Pointers|String|Dynamic Programming,2023-04-06
+393,utf-8-validation,Medium,Array|Bit Manipulation,2023-04-06
+394,decode-string,Medium,String|Stack|Recursion,2023-04-06
+395,longest-substring-with-at-least-k-repeating-characters,Medium,Hash Table|String|Divide and Conquer|Sliding Window,2023-04-06
+396,rotate-function,Medium,Array|Math|Dynamic Programming,2023-04-06
+397,integer-replacement,Medium,Dynamic Programming|Greedy|Bit Manipulation|Memoization,2023-04-06
+398,random-pick-index,Medium,Hash Table|Math|Reservoir Sampling|Randomized,2023-04-06
+399,evaluate-division,Medium,Array|String|Depth-First Search|Breadth-First Search|Union Find|Graph|Shortest Path,2023-04-06
+400,nth-digit,Medium,Math|Binary Search,2023-04-06
+401,binary-watch,Easy,Backtracking|Bit Manipulation,2023-04-06
+402,remove-k-digits,Medium,String|Stack|Greedy|Monotonic Stack,2023-04-06
+403,frog-jump,Hard,Array|Dynamic Programming,2023-04-06
+404,sum-of-left-leaves,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-06
+405,convert-a-number-to-hexadecimal,Easy,Math|Bit Manipulation,2023-04-06
+406,queue-reconstruction-by-height,Medium,Array|Binary Indexed Tree|Segment Tree|Sorting,2023-04-06
+407,trapping-rain-water-ii,Hard,Array|Breadth-First Search|Heap (Priority Queue)|Matrix,2023-04-06
+409,longest-palindrome,Easy,Hash Table|String|Greedy,2023-04-06
+410,split-array-largest-sum,Hard,Array|Binary Search|Dynamic Programming|Greedy|Prefix Sum,2023-04-06
+412,fizz-buzz,Easy,Math|String|Simulation,2023-04-06
+413,arithmetic-slices,Medium,Array|Dynamic Programming|Sliding Window,2023-04-06
+414,third-maximum-number,Easy,Array|Sorting,2023-04-06
+415,add-strings,Easy,Math|String|Simulation,2023-04-06
+416,partition-equal-subset-sum,Medium,Array|Dynamic Programming,2023-04-06
+417,pacific-atlantic-water-flow,Medium,Array|Depth-First Search|Breadth-First Search|Matrix,2023-04-06
+419,battleships-in-a-board,Medium,Array|Depth-First Search|Matrix,2023-04-06
+420,strong-password-checker,Hard,String|Greedy|Heap (Priority Queue),2026-12-11
+421,maximum-xor-of-two-numbers-in-an-array,Medium,Array|Hash Table|Bit Manipulation|Trie,2023-04-06
+423,reconstruct-original-digits-from-english,Medium,Hash Table|Math|String,2023-04-06
+424,longest-repeating-character-replacement,Medium,Hash Table|String|Sliding Window,2023-04-07
+427,construct-quad-tree,Medium,Array|Divide and Conquer|Tree|Matrix,2023-04-13
+429,n-ary-tree-level-order-traversal,Medium,Tree|Breadth-First Search,2023-04-13
+430,flatten-a-multilevel-doubly-linked-list,Medium,Linked List|Depth-First Search|Doubly-Linked List,2023-04-13
+432,all-oone-data-structure,Hard,Hash Table|Linked List|Design|Doubly-Linked List,2026-12-11
+433,minimum-genetic-mutation,Medium,Hash Table|String|Breadth-First Search,2023-04-13
+434,number-of-segments-in-a-string,Easy,String,2023-04-13
+435,non-overlapping-intervals,Medium,Array|Dynamic Programming|Greedy|Sorting,2023-04-13
+436,find-right-interval,Medium,Array|Binary Search|Sorting,2023-04-13
+437,path-sum-iii,Medium,Tree|Depth-First Search|Binary Tree,2023-04-13
+438,find-all-anagrams-in-a-string,Medium,Hash Table|String|Sliding Window,2023-04-13
+440,k-th-smallest-in-lexicographical-order,Hard,Trie,2023-04-13
+441,arranging-coins,Easy,Math|Binary Search,2023-04-13
+442,find-all-duplicates-in-an-array,Medium,Array|Hash Table,2023-04-13
+443,string-compression,Medium,Two Pointers|String,2023-04-13
+445,add-two-numbers-ii,Medium,Linked List|Math|Stack,2023-04-13
+446,arithmetic-slices-ii-subsequence,Hard,Array|Dynamic Programming,2023-04-13
+447,number-of-boomerangs,Medium,Array|Hash Table|Math,2023-04-13
+448,find-all-numbers-disappeared-in-an-array,Easy,Array|Hash Table,2023-04-13
+449,serialize-and-deserialize-bst,Medium,String|Tree|Depth-First Search|Breadth-First Search|Design|Binary Search Tree|Binary Tree,2023-04-13
+450,delete-node-in-a-bst,Medium,Tree|Binary Search Tree|Binary Tree,2023-04-13
+451,sort-characters-by-frequency,Medium,Hash Table|String|Sorting|Heap (Priority Queue)|Bucket Sort|Counting,2023-04-13
+452,minimum-number-of-arrows-to-burst-balloons,Medium,Array|Greedy|Sorting,2023-04-13
+453,minimum-moves-to-equal-array-elements,Medium,Array|Math,2023-04-13
+454,4sum-ii,Medium,Array|Hash Table,2023-04-13
+455,assign-cookies,Easy,Array|Two Pointers|Greedy|Sorting,2023-04-13
+456,132-pattern,Medium,Array|Binary Search|Stack|Monotonic Stack|Ordered Set,2023-04-13
+457,circular-array-loop,Medium,Array|Hash Table|Two Pointers,2023-04-13
+458,poor-pigs,Hard,Math|Dynamic Programming|Combinatorics,2023-04-13
+459,repeated-substring-pattern,Easy,String|String Matching,2023-04-13
+460,lfu-cache,Hard,Hash Table|Linked List|Design|Doubly-Linked List,2023-04-13
+461,hamming-distance,Easy,Bit Manipulation,2023-04-13
+462,minimum-moves-to-equal-array-elements-ii,Medium,Array|Math|Sorting,2023-04-13
+463,island-perimeter,Easy,Array|Depth-First Search|Breadth-First Search|Matrix,2023-04-13
+464,can-i-win,Medium,Math|Dynamic Programming|Bit Manipulation|Memoization|Game Theory|Bitmask,2023-04-13
+466,count-the-repetitions,Hard,String|Dynamic Programming,2026-12-11
+467,unique-substrings-in-wraparound-string,Medium,String|Dynamic Programming,2023-04-13
+468,validate-ip-address,Medium,String,2023-04-13
+470,implement-rand10-using-rand7,Medium,Math|Rejection Sampling|Randomized|Probability and Statistics,2023-04-13
+472,concatenated-words,Hard,Array|String|Dynamic Programming|Depth-First Search|Trie,2023-04-13
+473,matchsticks-to-square,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2023-04-18
+474,ones-and-zeroes,Medium,Array|String|Dynamic Programming,2023-04-18
+475,heaters,Medium,Array|Two Pointers|Binary Search|Sorting,2023-04-18
+476,number-complement,Easy,Bit Manipulation,2023-04-18
+477,total-hamming-distance,Medium,Array|Math|Bit Manipulation,2023-04-18
+478,generate-random-point-in-a-circle,Medium,Math|Geometry|Rejection Sampling|Randomized,2023-04-18
+479,largest-palindrome-product,Hard,Math|Enumeration,2023-04-18
+480,sliding-window-median,Hard,Array|Hash Table|Sliding Window|Heap (Priority Queue),2023-04-18
+481,magical-string,Medium,Two Pointers|String,2023-04-18
+482,license-key-formatting,Easy,String,2023-04-18
+483,smallest-good-base,Hard,Math|Binary Search,2023-04-18
+485,max-consecutive-ones,Easy,Array,2023-04-18
+486,predict-the-winner,Medium,Array|Math|Dynamic Programming|Recursion|Game Theory,2023-04-18
+488,zuma-game,Hard,String|Dynamic Programming|Stack|Breadth-First Search|Memoization,2026-12-11
+491,non-decreasing-subsequences,Medium,Array|Hash Table|Backtracking|Bit Manipulation,2023-04-18
+492,construct-the-rectangle,Easy,Math,2023-04-18
+493,reverse-pairs,Hard,Array|Binary Search|Divide and Conquer|Binary Indexed Tree|Segment Tree|Merge Sort|Ordered Set,2023-04-18
+494,target-sum,Medium,Array|Dynamic Programming|Backtracking,2023-04-18
+495,teemo-attacking,Easy,Array|Simulation,2023-04-18
+496,next-greater-element-i,Easy,Array|Hash Table|Stack|Monotonic Stack,2023-04-18
+497,random-point-in-non-overlapping-rectangles,Medium,Array|Math|Binary Search|Reservoir Sampling|Prefix Sum|Ordered Set|Randomized,2023-04-18
+498,diagonal-traverse,Medium,Array|Matrix|Simulation,2023-04-18
+500,keyboard-row,Easy,Array|Hash Table|String,2023-04-18
+501,find-mode-in-binary-search-tree,Easy,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-04-18
+502,ipo,Hard,Array|Greedy|Sorting|Heap (Priority Queue),2023-04-18
+503,next-greater-element-ii,Medium,Array|Stack|Monotonic Stack,2023-04-18
+504,base-7,Easy,Math,2023-04-18
+506,relative-ranks,Easy,Array|Sorting|Heap (Priority Queue),2023-04-18
+507,perfect-number,Easy,Math,2023-04-18
+508,most-frequent-subtree-sum,Medium,Hash Table|Tree|Depth-First Search|Binary Tree,2023-04-18
+509,fibonacci-number,Easy,Math|Dynamic Programming|Recursion|Memoization,2023-04-18
+513,find-bottom-left-tree-value,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-18
+514,freedom-trail,Hard,String|Dynamic Programming|Depth-First Search|Breadth-First Search,2023-04-18
+515,find-largest-value-in-each-tree-row,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-18
+516,longest-palindromic-subsequence,Medium,String|Dynamic Programming,2023-04-18
+517,super-washing-machines,Hard,Array|Greedy,2023-04-18
+518,coin-change-ii,Medium,Array|Dynamic Programming,2023-04-18
+519,random-flip-matrix,Medium,Hash Table|Math|Reservoir Sampling|Randomized,2026-12-11
+520,detect-capital,Easy,String,2023-04-18
+521,longest-uncommon-subsequence-i,Easy,String,2023-04-18
+522,longest-uncommon-subsequence-ii,Medium,Array|Hash Table|Two Pointers|String|Sorting,2023-04-18
+523,continuous-subarray-sum,Medium,Array|Hash Table|Math|Prefix Sum,2023-04-18
+524,longest-word-in-dictionary-through-deleting,Medium,Array|Two Pointers|String|Sorting,2023-04-18
+525,contiguous-array,Medium,Array|Hash Table|Prefix Sum,2023-04-18
+526,beautiful-arrangement,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2023-04-18
+528,random-pick-with-weight,Medium,Array|Math|Binary Search|Prefix Sum|Randomized,2023-04-18
+529,minesweeper,Medium,Array|Depth-First Search|Breadth-First Search|Matrix,2023-04-18
+530,minimum-absolute-difference-in-bst,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Search Tree|Binary Tree,2023-04-18
+532,k-diff-pairs-in-an-array,Medium,Array|Hash Table|Two Pointers|Binary Search|Sorting,2023-04-18
+535,encode-and-decode-tinyurl,Medium,Hash Table|String|Design|Hash Function,2023-04-18
+537,complex-number-multiplication,Medium,Math|String|Simulation,2023-04-18
+538,convert-bst-to-greater-tree,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-04-18
+539,minimum-time-difference,Medium,Array|Math|String|Sorting,2023-04-18
+540,single-element-in-a-sorted-array,Medium,Array|Binary Search,2023-04-18
+541,reverse-string-ii,Easy,Two Pointers|String,2023-04-18
+542,01-matrix,Medium,Array|Dynamic Programming|Breadth-First Search|Matrix,2023-04-18
+543,diameter-of-binary-tree,Easy,Tree|Depth-First Search|Binary Tree,2023-04-18
+546,remove-boxes,Hard,Array|Dynamic Programming|Memoization,2023-04-18
+547,number-of-provinces,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2023-04-18
+551,student-attendance-record-i,Easy,String,2023-04-18
+552,student-attendance-record-ii,Hard,Dynamic Programming,2026-12-11
+553,optimal-division,Medium,Array|Math|Dynamic Programming,2023-04-18
+554,brick-wall,Medium,Array|Hash Table,2023-04-18
+556,next-greater-element-iii,Medium,Math|Two Pointers|String,2023-04-18
+557,reverse-words-in-a-string-iii,Easy,Two Pointers|String,2023-04-18
+558,logical-or-of-two-binary-grids-represented-as-quad-trees,Medium,Divide and Conquer|Tree,2023-04-18
+559,maximum-depth-of-n-ary-tree,Easy,Tree|Depth-First Search|Breadth-First Search,2023-04-18
+560,subarray-sum-equals-k,Medium,Array|Hash Table|Prefix Sum,2023-04-18
+561,array-partition,Easy,Array|Greedy|Sorting|Counting Sort,2023-04-18
+563,binary-tree-tilt,Easy,Tree|Depth-First Search|Binary Tree,2023-04-18
+564,find-the-closest-palindrome,Hard,Math|String,2026-12-11
+565,array-nesting,Medium,Array|Depth-First Search,2023-04-18
+566,reshape-the-matrix,Easy,Array|Matrix|Simulation,2023-04-18
+567,permutation-in-string,Medium,Hash Table|Two Pointers|String|Sliding Window,2023-04-18
+572,subtree-of-another-tree,Easy,Tree|Depth-First Search|String Matching|Binary Tree|Hash Function,2023-04-18
+575,distribute-candies,Easy,Array|Hash Table,2023-04-18
+576,out-of-boundary-paths,Medium,Dynamic Programming,2023-04-18
+581,shortest-unsorted-continuous-subarray,Medium,Array|Two Pointers|Stack|Greedy|Sorting|Monotonic Stack,2023-04-18
+583,delete-operation-for-two-strings,Medium,String|Dynamic Programming,2023-04-18
+587,erect-the-fence,Hard,Array|Math|Geometry,2026-12-11
+589,n-ary-tree-preorder-traversal,Easy,Stack|Tree|Depth-First Search,2023-04-18
+590,n-ary-tree-postorder-traversal,Easy,Stack|Tree|Depth-First Search,2023-04-18
+591,tag-validator,Hard,String|Stack,2026-12-11
+592,fraction-addition-and-subtraction,Medium,Math|String|Simulation,2026-12-11
+593,valid-square,Medium,Math|Geometry,2023-04-18
+594,longest-harmonious-subsequence,Easy,Array|Hash Table|Sliding Window|Sorting|Counting,2023-04-18
+598,range-addition-ii,Easy,Array|Math,2023-04-18
+599,minimum-index-sum-of-two-lists,Easy,Array|Hash Table|String,2023-04-18
+600,non-negative-integers-without-consecutive-ones,Hard,Dynamic Programming,2026-12-11
+605,can-place-flowers,Easy,Array|Greedy,2023-04-18
+606,construct-string-from-binary-tree,Medium,String|Tree|Depth-First Search|Binary Tree,2023-04-18
+609,find-duplicate-file-in-system,Medium,Array|Hash Table|String,2023-04-18
+611,valid-triangle-number,Medium,Array|Two Pointers|Binary Search|Greedy|Sorting,2023-04-18
+617,merge-two-binary-trees,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-18
+621,task-scheduler,Medium,Array|Hash Table|Greedy|Sorting|Heap (Priority Queue)|Counting,2023-04-18
+622,design-circular-queue,Medium,Array|Linked List|Design|Queue,2023-04-18
+623,add-one-row-to-tree,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-18
+624,maximum-distance-in-arrays,Medium,Array|Greedy,2026-12-11
+628,maximum-product-of-three-numbers,Easy,Array|Math|Sorting,2023-04-18
+629,k-inverse-pairs-array,Hard,Dynamic Programming,2026-12-11
+630,course-schedule-iii,Hard,Array|Greedy|Sorting|Heap (Priority Queue),2023-04-18
+632,smallest-range-covering-elements-from-k-lists,Hard,Array|Hash Table|Greedy|Sliding Window|Sorting|Heap (Priority Queue),2023-04-18
+633,sum-of-square-numbers,Medium,Math|Two Pointers|Binary Search,2023-04-18
+636,exclusive-time-of-functions,Medium,Array|Stack,2023-04-18
+637,average-of-levels-in-binary-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-18
+638,shopping-offers,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Memoization|Bitmask,2023-04-18
+639,decode-ways-ii,Hard,String|Dynamic Programming,2023-04-18
+640,solve-the-equation,Medium,Math|String|Simulation,2026-12-11
+641,design-circular-deque,Medium,Array|Linked List|Design|Queue,2023-04-18
+643,maximum-average-subarray-i,Easy,Array|Sliding Window,2023-04-18
+645,set-mismatch,Easy,Array|Hash Table|Bit Manipulation|Sorting,2026-12-11
+646,maximum-length-of-pair-chain,Medium,Array|Dynamic Programming|Greedy|Sorting,2023-04-19
+647,palindromic-substrings,Medium,Two Pointers|String|Dynamic Programming,2023-04-19
+648,replace-words,Medium,Array|Hash Table|String|Trie,2023-04-19
+649,dota2-senate,Medium,String|Greedy|Queue,2023-04-19
+650,2-keys-keyboard,Medium,Math|Dynamic Programming,2023-04-19
+652,find-duplicate-subtrees,Medium,Hash Table|Tree|Depth-First Search|Binary Tree,2023-04-19
+653,two-sum-iv-input-is-a-bst,Easy,Hash Table|Two Pointers|Tree|Depth-First Search|Breadth-First Search|Binary Search Tree|Binary Tree,2023-04-19
+654,maximum-binary-tree,Medium,Array|Divide and Conquer|Stack|Tree|Monotonic Stack|Binary Tree,2023-04-19
+655,print-binary-tree,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-19
+657,robot-return-to-origin,Easy,String|Simulation,2023-04-19
+658,find-k-closest-elements,Medium,Array|Two Pointers|Binary Search|Sliding Window|Sorting|Heap (Priority Queue),2023-04-19
+659,split-array-into-consecutive-subsequences,Medium,Array|Hash Table|Greedy|Heap (Priority Queue),2023-04-19
+661,image-smoother,Easy,Array|Matrix,2023-04-19
+662,maximum-width-of-binary-tree,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2023-04-19
+664,strange-printer,Hard,String|Dynamic Programming,2023-04-19
+665,non-decreasing-array,Medium,Array,2023-04-19
+667,beautiful-arrangement-ii,Medium,Array|Math,2023-04-19
+668,kth-smallest-number-in-multiplication-table,Hard,Math|Binary Search,2023-04-19
+669,trim-a-binary-search-tree,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2023-04-19
+670,maximum-swap,Medium,Math|Greedy,2023-04-19
+671,second-minimum-node-in-a-binary-tree,Easy,Tree|Depth-First Search|Binary Tree,2023-04-19
+672,bulb-switcher-ii,Medium,Math|Bit Manipulation|Depth-First Search|Breadth-First Search,2026-12-11
+673,number-of-longest-increasing-subsequence,Medium,Array|Dynamic Programming|Binary Indexed Tree|Segment Tree,2023-04-19
+674,longest-continuous-increasing-subsequence,Easy,Array,2023-04-19
+675,cut-off-trees-for-golf-event,Hard,Array|Breadth-First Search|Heap (Priority Queue)|Matrix,2023-04-19
+676,implement-magic-dictionary,Medium,Hash Table|String|Depth-First Search|Design|Trie,2023-04-19
+677,map-sum-pairs,Medium,Hash Table|String|Design|Trie,2023-04-19
+678,valid-parenthesis-string,Medium,String|Dynamic Programming|Stack|Greedy,2023-04-19
+679,24-game,Hard,Array|Math|Backtracking,2026-12-11
+680,valid-palindrome-ii,Easy,Two Pointers|String|Greedy,2024-04-14
+682,baseball-game,Easy,Array|Stack|Simulation,2024-04-14
+684,redundant-connection,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2024-04-14
+685,redundant-connection-ii,Hard,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-11
+686,repeated-string-match,Medium,String|String Matching,2024-04-14
+687,longest-univalue-path,Medium,Tree|Depth-First Search|Binary Tree,2024-04-14
+688,knight-probability-in-chessboard,Medium,Dynamic Programming,2024-04-14
+689,maximum-sum-of-3-non-overlapping-subarrays,Hard,Array|Dynamic Programming|Sliding Window|Prefix Sum,2026-12-11
+690,employee-importance,Medium,Array|Hash Table|Tree|Depth-First Search|Breadth-First Search,2024-04-14
+691,stickers-to-spell-word,Hard,Array|Hash Table|String|Dynamic Programming|Backtracking|Bit Manipulation|Memoization|Bitmask,2026-12-11
+692,top-k-frequent-words,Medium,Array|Hash Table|String|Trie|Sorting|Heap (Priority Queue)|Bucket Sort|Counting,2024-04-14
+693,binary-number-with-alternating-bits,Easy,Bit Manipulation,2024-04-14
+695,max-area-of-island,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2024-04-14
+696,count-binary-substrings,Easy,Two Pointers|String,2024-04-14
+697,degree-of-an-array,Easy,Array|Hash Table,2026-12-11
+698,partition-to-k-equal-sum-subsets,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Memoization|Bitmask,2026-12-11
+699,falling-squares,Hard,Array|Segment Tree|Ordered Set,2024-04-14
+700,search-in-a-binary-search-tree,Easy,Tree|Binary Search Tree|Binary Tree,2024-04-14
+701,insert-into-a-binary-search-tree,Medium,Tree|Binary Search Tree|Binary Tree,2024-04-14
+703,kth-largest-element-in-a-stream,Easy,Tree|Design|Binary Search Tree|Heap (Priority Queue)|Binary Tree|Data Stream,2024-04-14
+704,binary-search,Easy,Array|Binary Search,2024-04-14
+705,design-hashset,Easy,Array|Hash Table|Linked List|Design|Hash Function,2024-04-14
+706,design-hashmap,Easy,Array|Hash Table|Linked List|Design|Hash Function,2026-12-11
+707,design-linked-list,Medium,Linked List|Design,2024-04-14
+709,to-lower-case,Easy,String,2024-04-14
+710,random-pick-with-blacklist,Hard,Array|Hash Table|Math|Binary Search|Sorting|Randomized,2026-12-11
+712,minimum-ascii-delete-sum-for-two-strings,Medium,String|Dynamic Programming,2024-04-14
+713,subarray-product-less-than-k,Medium,Array|Binary Search|Sliding Window|Prefix Sum,2024-04-14
+714,best-time-to-buy-and-sell-stock-with-transaction-fee,Medium,Array|Dynamic Programming|Greedy,2024-04-14
+715,range-module,Hard,Design|Segment Tree|Ordered Set,2026-12-11
+717,1-bit-and-2-bit-characters,Easy,Array,2024-04-14
+718,maximum-length-of-repeated-subarray,Medium,Array|Binary Search|Dynamic Programming|Sliding Window|Rolling Hash|Hash Function,2024-04-14
+719,find-k-th-smallest-pair-distance,Hard,Array|Two Pointers|Binary Search|Sorting,2024-04-14
+720,longest-word-in-dictionary,Medium,Array|Hash Table|String|Trie|Sorting,2024-04-14
+721,accounts-merge,Medium,Array|Hash Table|String|Depth-First Search|Breadth-First Search|Union Find|Sorting,2026-12-11
+722,remove-comments,Medium,Array|String,2024-04-14
+724,find-pivot-index,Easy,Array|Prefix Sum,2024-04-14
+725,split-linked-list-in-parts,Medium,Linked List,2024-04-14
+726,number-of-atoms,Hard,Hash Table|String|Stack|Sorting,2024-04-14
+728,self-dividing-numbers,Easy,Math,2024-04-14
+729,my-calendar-i,Medium,Array|Binary Search|Design|Segment Tree|Ordered Set,2024-04-14
+730,count-different-palindromic-subsequences,Hard,String|Dynamic Programming,2024-04-14
+731,my-calendar-ii,Medium,Array|Binary Search|Design|Segment Tree|Prefix Sum|Ordered Set,2024-04-14
+732,my-calendar-iii,Hard,Binary Search|Design|Segment Tree|Prefix Sum|Ordered Set,2024-04-14
+733,flood-fill,Easy,Array|Depth-First Search|Breadth-First Search|Matrix,2024-04-14
+735,asteroid-collision,Medium,Array|Stack|Simulation,2024-04-14
+736,parse-lisp-expression,Hard,Hash Table|String|Stack|Recursion,2026-12-11
+738,monotone-increasing-digits,Medium,Math|Greedy,2024-04-14
+739,daily-temperatures,Medium,Array|Stack|Monotonic Stack,2024-04-14
+740,delete-and-earn,Medium,Array|Hash Table|Dynamic Programming,2024-04-14
+741,cherry-pickup,Hard,Array|Dynamic Programming|Matrix,2026-12-11
+743,network-delay-time,Medium,Depth-First Search|Breadth-First Search|Graph|Heap (Priority Queue)|Shortest Path,2024-04-14
+744,find-smallest-letter-greater-than-target,Easy,Array|Binary Search,2024-04-14
+745,prefix-and-suffix-search,Hard,Array|Hash Table|String|Design|Trie,2024-04-14
+746,min-cost-climbing-stairs,Easy,Array|Dynamic Programming,2024-04-14
+747,largest-number-at-least-twice-of-others,Easy,Array|Sorting,2024-04-14
+748,shortest-completing-word,Easy,Array|Hash Table|String,2024-04-14
+749,contain-virus,Hard,Array|Depth-First Search|Breadth-First Search|Matrix|Simulation,2026-12-11
+752,open-the-lock,Medium,Array|Hash Table|String|Breadth-First Search,2024-04-14
+753,cracking-the-safe,Hard,Depth-First Search|Graph|Eulerian Circuit,2026-12-11
+754,reach-a-number,Medium,Math|Binary Search,2024-04-14
+756,pyramid-transition-matrix,Medium,Bit Manipulation|Depth-First Search|Breadth-First Search,2026-12-11
+757,set-intersection-size-at-least-two,Hard,Array|Greedy|Sorting,2026-12-11
+761,special-binary-string,Hard,String|Recursion,2024-04-14
+762,prime-number-of-set-bits-in-binary-representation,Easy,Math|Bit Manipulation,2024-04-14
+763,partition-labels,Medium,Hash Table|Two Pointers|String|Greedy,2024-04-14
+764,largest-plus-sign,Medium,Array|Dynamic Programming,2026-12-11
+765,couples-holding-hands,Hard,Greedy|Depth-First Search|Breadth-First Search|Union Find|Graph,2024-04-14
+766,toeplitz-matrix,Easy,Array|Matrix,2024-04-14
+767,reorganize-string,Medium,Hash Table|String|Greedy|Sorting|Heap (Priority Queue)|Counting,2024-04-14
+768,max-chunks-to-make-sorted-ii,Hard,Array|Stack|Greedy|Sorting|Monotonic Stack,2026-12-11
+769,max-chunks-to-make-sorted,Medium,Array|Stack|Greedy|Sorting|Monotonic Stack,2024-04-14
+770,basic-calculator-iv,Hard,Hash Table|Math|String|Stack|Recursion,2026-12-11
+771,jewels-and-stones,Easy,Hash Table|String,2024-04-14
+773,sliding-puzzle,Hard,Array|Dynamic Programming|Backtracking|Breadth-First Search|Memoization|Matrix,2024-04-14
+775,global-and-local-inversions,Medium,Array|Math,2024-04-14
+777,swap-adjacent-in-lr-string,Medium,Two Pointers|String,2026-12-11
+778,swim-in-rising-water,Hard,Array|Binary Search|Depth-First Search|Breadth-First Search|Union Find|Heap (Priority Queue)|Matrix,2024-04-14
+779,k-th-symbol-in-grammar,Medium,Math|Bit Manipulation|Recursion,2024-04-14
+780,reaching-points,Hard,Math,2024-04-14
+781,rabbits-in-forest,Medium,Array|Hash Table|Math|Greedy,2024-04-14
+782,transform-to-chessboard,Hard,Array|Math|Bit Manipulation|Matrix,2026-12-11
+783,minimum-distance-between-bst-nodes,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Search Tree|Binary Tree,2024-04-14
+784,letter-case-permutation,Medium,String|Backtracking|Bit Manipulation,2024-04-14
+785,is-graph-bipartite,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2024-04-14
+786,k-th-smallest-prime-fraction,Medium,Array|Two Pointers|Binary Search|Sorting|Heap (Priority Queue),2026-12-11
+787,cheapest-flights-within-k-stops,Medium,Dynamic Programming|Depth-First Search|Breadth-First Search|Graph|Heap (Priority Queue)|Shortest Path,2024-04-14
+788,rotated-digits,Medium,Math|Dynamic Programming,2024-04-14
+789,escape-the-ghosts,Medium,Array|Math,2024-04-14
+790,domino-and-tromino-tiling,Medium,Dynamic Programming,2024-04-14
+791,custom-sort-string,Medium,Hash Table|String|Sorting,2024-04-14
+792,number-of-matching-subsequences,Medium,Array|Hash Table|String|Binary Search|Dynamic Programming|Trie|Sorting,2026-12-11
+793,preimage-size-of-factorial-zeroes-function,Hard,Math|Binary Search,2024-04-14
+794,valid-tic-tac-toe-state,Medium,Array|Matrix,2024-04-14
+795,number-of-subarrays-with-bounded-maximum,Medium,Array|Two Pointers,2024-04-14
+796,rotate-string,Easy,String|String Matching,2024-04-14
+797,all-paths-from-source-to-target,Medium,Backtracking|Depth-First Search|Breadth-First Search|Graph,2024-04-14
+798,smallest-rotation-with-highest-score,Hard,Array|Prefix Sum,2024-04-14
+799,champagne-tower,Medium,Dynamic Programming,2024-04-14
+801,minimum-swaps-to-make-sequences-increasing,Hard,Array|Dynamic Programming,2026-12-11
+802,find-eventual-safe-states,Medium,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2026-12-11
+803,bricks-falling-when-hit,Hard,Array|Union Find|Matrix,2026-12-11
+804,unique-morse-code-words,Easy,Array|Hash Table|String,2026-12-11
+805,split-array-with-same-average,Hard,Array|Math|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-11
+806,number-of-lines-to-write-string,Easy,Array|String,2026-12-11
+807,max-increase-to-keep-city-skyline,Medium,Array|Greedy|Matrix,2026-12-11
+808,soup-servings,Medium,Math|Dynamic Programming|Probability and Statistics,2026-12-11
+809,expressive-words,Medium,Array|Two Pointers|String,2026-12-11
+810,chalkboard-xor-game,Hard,Array|Math|Bit Manipulation|Brainteaser|Game Theory,2026-12-11
+811,subdomain-visit-count,Medium,Array|Hash Table|String|Counting,2026-12-11
+812,largest-triangle-area,Easy,Array|Math|Geometry,2026-12-11
+813,largest-sum-of-averages,Medium,Array|Dynamic Programming|Prefix Sum,2026-12-11
+814,binary-tree-pruning,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+815,bus-routes,Hard,Array|Hash Table|Breadth-First Search,2026-12-11
+816,ambiguous-coordinates,Medium,String|Backtracking|Enumeration,2026-12-11
+817,linked-list-components,Medium,Array|Hash Table|Linked List,2026-12-11
+818,race-car,Hard,Dynamic Programming,2026-12-11
+819,most-common-word,Easy,Array|Hash Table|String|Counting,2026-12-11
+820,short-encoding-of-words,Medium,Array|Hash Table|String|Trie,2026-12-11
+821,shortest-distance-to-a-character,Easy,Array|Two Pointers|String,2026-12-11
+822,card-flipping-game,Medium,Array|Hash Table,2026-12-11
+823,binary-trees-with-factors,Medium,Array|Hash Table|Dynamic Programming|Sorting,2026-12-11
+824,goat-latin,Easy,String,2026-12-11
+825,friends-of-appropriate-ages,Medium,Array|Two Pointers|Binary Search|Sorting,2026-12-11
+826,most-profit-assigning-work,Medium,Array|Two Pointers|Binary Search|Greedy|Sorting,2026-12-11
+827,making-a-large-island,Hard,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-11
+828,count-unique-characters-of-all-substrings-of-a-given-string,Hard,Hash Table|String|Dynamic Programming,2026-12-11
+829,consecutive-numbers-sum,Hard,Math|Enumeration,2026-12-11
+830,positions-of-large-groups,Easy,String,2026-12-11
+831,masking-personal-information,Medium,String,2026-12-11
+832,flipping-an-image,Easy,Array|Two Pointers|Bit Manipulation|Matrix|Simulation,2026-12-11
+833,find-and-replace-in-string,Medium,Array|Hash Table|String|Sorting,2026-12-11
+834,sum-of-distances-in-tree,Hard,Dynamic Programming|Tree|Depth-First Search|Graph,2026-12-11
+835,image-overlap,Medium,Array|Matrix,2026-12-11
+836,rectangle-overlap,Easy,Math|Geometry,2026-12-11
+837,new-21-game,Medium,Math|Dynamic Programming|Sliding Window|Probability and Statistics,2026-12-11
+838,push-dominoes,Medium,Two Pointers|String|Dynamic Programming,2026-12-11
+839,similar-string-groups,Hard,Array|Hash Table|String|Depth-First Search|Breadth-First Search|Union Find,2026-12-11
+840,magic-squares-in-grid,Medium,Array|Hash Table|Math|Matrix,2026-12-11
+841,keys-and-rooms,Medium,Depth-First Search|Breadth-First Search|Graph,2026-12-11
+842,split-array-into-fibonacci-sequence,Medium,String|Backtracking,2026-12-11
+843,guess-the-word,Hard,Array|Math|String|Interactive|Game Theory,2026-12-11
+844,backspace-string-compare,Easy,Two Pointers|String|Stack|Simulation,2026-12-11
+845,longest-mountain-in-array,Medium,Array|Two Pointers|Dynamic Programming|Enumeration,2026-12-11
+846,hand-of-straights,Medium,Array|Hash Table|Greedy|Sorting,2026-12-11
+847,shortest-path-visiting-all-nodes,Hard,Dynamic Programming|Bit Manipulation|Breadth-First Search|Graph|Bitmask,2026-12-11
+848,shifting-letters,Medium,Array|String|Prefix Sum,2026-12-11
+849,maximize-distance-to-closest-person,Medium,Array,2026-12-11
+850,rectangle-area-ii,Hard,Array|Segment Tree|Line Sweep|Ordered Set,2026-12-11
+851,loud-and-rich,Medium,Array|Depth-First Search|Graph|Topological Sort,2026-12-11
+852,peak-index-in-a-mountain-array,Medium,Array|Binary Search,2026-12-11
+853,car-fleet,Medium,Array|Stack|Sorting|Monotonic Stack,2026-12-11
+854,k-similar-strings,Hard,String|Breadth-First Search,2026-12-11
+855,exam-room,Medium,Design|Heap (Priority Queue)|Ordered Set,2026-12-11
+856,score-of-parentheses,Medium,String|Stack,2026-12-11
+857,minimum-cost-to-hire-k-workers,Hard,Array|Greedy|Sorting|Heap (Priority Queue),2026-12-11
+858,mirror-reflection,Medium,Math|Geometry|Number Theory,2026-12-11
+859,buddy-strings,Easy,Hash Table|String,2026-12-11
+860,lemonade-change,Easy,Array|Greedy,2026-12-11
+861,score-after-flipping-matrix,Medium,Array|Greedy|Bit Manipulation|Matrix,2026-12-11
+862,shortest-subarray-with-sum-at-least-k,Hard,Array|Binary Search|Queue|Sliding Window|Heap (Priority Queue)|Prefix Sum|Monotonic Queue,2026-12-11
+863,all-nodes-distance-k-in-binary-tree,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+864,shortest-path-to-get-all-keys,Hard,Array|Bit Manipulation|Breadth-First Search|Matrix,2026-12-11
+865,smallest-subtree-with-all-the-deepest-nodes,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+866,prime-palindrome,Medium,Math|Number Theory,2026-12-11
+867,transpose-matrix,Easy,Array|Matrix|Simulation,2026-12-11
+868,binary-gap,Easy,Bit Manipulation,2026-12-11
+869,reordered-power-of-2,Medium,Hash Table|Math|Sorting|Counting|Enumeration,2026-12-11
+870,advantage-shuffle,Medium,Array|Two Pointers|Greedy|Sorting,2026-12-11
+871,minimum-number-of-refueling-stops,Hard,Array|Dynamic Programming|Greedy|Heap (Priority Queue),2026-12-11
+872,leaf-similar-trees,Easy,Tree|Depth-First Search|Binary Tree,2026-12-11
+873,length-of-longest-fibonacci-subsequence,Medium,Array|Hash Table|Dynamic Programming,2026-12-11
+874,walking-robot-simulation,Medium,Array|Hash Table|Simulation,2026-12-11
+875,koko-eating-bananas,Medium,Array|Binary Search,2026-12-11
+876,middle-of-the-linked-list,Easy,Linked List|Two Pointers,2026-12-11
+877,stone-game,Medium,Array|Math|Dynamic Programming|Game Theory,2026-12-11
+878,nth-magical-number,Hard,Math|Binary Search,2026-12-11
+879,profitable-schemes,Hard,Array|Dynamic Programming,2026-12-11
+880,decoded-string-at-index,Medium,String|Stack,2026-12-11
+881,boats-to-save-people,Medium,Array|Two Pointers|Greedy|Sorting,2026-12-11
+882,reachable-nodes-in-subdivided-graph,Hard,Graph|Heap (Priority Queue)|Shortest Path,2026-12-11
+883,projection-area-of-3d-shapes,Easy,Array|Math|Geometry|Matrix,2026-12-11
+884,uncommon-words-from-two-sentences,Easy,Hash Table|String|Counting,2026-12-11
+885,spiral-matrix-iii,Medium,Array|Matrix|Simulation,2026-12-11
+886,possible-bipartition,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-11
+887,super-egg-drop,Hard,Math|Binary Search|Dynamic Programming,2026-12-11
+888,fair-candy-swap,Easy,Array|Hash Table|Binary Search|Sorting,2026-12-11
+889,construct-binary-tree-from-preorder-and-postorder-traversal,Medium,Array|Hash Table|Divide and Conquer|Tree|Binary Tree,2026-12-11
+890,find-and-replace-pattern,Medium,Array|Hash Table|String,2026-12-11
+891,sum-of-subsequence-widths,Hard,Array|Math|Sorting,2026-12-11
+892,surface-area-of-3d-shapes,Easy,Array|Math|Geometry|Matrix,2026-12-11
+893,groups-of-special-equivalent-strings,Medium,Array|Hash Table|String|Sorting,2026-12-11
+894,all-possible-full-binary-trees,Medium,Dynamic Programming|Tree|Recursion|Memoization|Binary Tree,2026-12-11
+895,maximum-frequency-stack,Hard,Hash Table|Stack|Design|Ordered Set,2026-12-11
+896,monotonic-array,Easy,Array,2026-12-11
+897,increasing-order-search-tree,Easy,Stack|Tree|Depth-First Search|Binary Search Tree|Binary Tree,2026-12-11
+898,bitwise-ors-of-subarrays,Medium,Array|Dynamic Programming|Bit Manipulation,2026-12-11
+899,orderly-queue,Hard,Math|String|Sorting,2026-12-11
+900,rle-iterator,Medium,Array|Design|Counting|Iterator,2026-12-11
+901,online-stock-span,Medium,Stack|Design|Monotonic Stack|Data Stream,2026-12-11
+902,numbers-at-most-n-given-digit-set,Hard,Array|Math|String|Binary Search|Dynamic Programming,2026-12-11
+903,valid-permutations-for-di-sequence,Hard,String|Dynamic Programming|Prefix Sum,2026-12-11
+904,fruit-into-baskets,Medium,Array|Hash Table|Sliding Window,2026-12-11
+905,sort-array-by-parity,Easy,Array|Two Pointers|Sorting,2026-12-11
+906,super-palindromes,Hard,Math|String|Enumeration,2026-12-11
+907,sum-of-subarray-minimums,Medium,Array|Dynamic Programming|Stack|Monotonic Stack,2026-12-11
+908,smallest-range-i,Easy,Array|Math,2026-12-11
+909,snakes-and-ladders,Medium,Array|Breadth-First Search|Matrix,2026-12-11
+910,smallest-range-ii,Medium,Array|Math|Greedy|Sorting,2026-12-11
+911,online-election,Medium,Array|Hash Table|Binary Search|Design,2026-12-11
+912,sort-an-array,Medium,Array|Divide and Conquer|Sorting|Heap (Priority Queue)|Merge Sort|Bucket Sort|Radix Sort|Counting Sort,2026-12-11
+913,cat-and-mouse,Hard,Math|Dynamic Programming|Graph|Topological Sort|Memoization|Game Theory,2026-12-11
+914,x-of-a-kind-in-a-deck-of-cards,Easy,Array|Hash Table|Math|Counting|Number Theory,2026-12-11
+915,partition-array-into-disjoint-intervals,Medium,Array,2026-12-11
+916,word-subsets,Medium,Array|Hash Table|String,2026-12-11
+917,reverse-only-letters,Easy,Two Pointers|String,2026-12-11
+918,maximum-sum-circular-subarray,Medium,Array|Divide and Conquer|Dynamic Programming|Queue|Monotonic Queue,2026-12-11
+919,complete-binary-tree-inserter,Medium,Tree|Breadth-First Search|Design|Binary Tree,2026-12-11
+920,number-of-music-playlists,Hard,Math|Dynamic Programming|Combinatorics,2026-12-11
+921,minimum-add-to-make-parentheses-valid,Medium,String|Stack|Greedy,2026-12-11
+922,sort-array-by-parity-ii,Easy,Array|Two Pointers|Sorting,2026-12-11
+923,3sum-with-multiplicity,Medium,Array|Hash Table|Two Pointers|Sorting|Counting,2026-12-11
+924,minimize-malware-spread,Hard,Array|Hash Table|Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-11
+925,long-pressed-name,Easy,Two Pointers|String,2026-12-11
+926,flip-string-to-monotone-increasing,Medium,String|Dynamic Programming,2026-12-11
+927,three-equal-parts,Hard,Array|Math,2026-12-11
+928,minimize-malware-spread-ii,Hard,Array|Hash Table|Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-11
+929,unique-email-addresses,Easy,Array|Hash Table|String,2026-12-11
+930,binary-subarrays-with-sum,Medium,Array|Hash Table|Sliding Window|Prefix Sum,2026-12-11
+931,minimum-falling-path-sum,Medium,Array|Dynamic Programming|Matrix,2026-12-11
+932,beautiful-array,Medium,Array|Math|Divide and Conquer,2026-12-11
+933,number-of-recent-calls,Easy,Design|Queue|Data Stream,2026-12-11
+934,shortest-bridge,Medium,Array|Depth-First Search|Breadth-First Search|Matrix,2026-12-11
+935,knight-dialer,Medium,Dynamic Programming,2026-12-11
+936,stamping-the-sequence,Hard,String|Stack|Greedy|Queue,2026-12-11
+937,reorder-data-in-log-files,Medium,Array|String|Sorting,2026-12-11
+938,range-sum-of-bst,Easy,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2026-12-11
+939,minimum-area-rectangle,Medium,Array|Hash Table|Math|Geometry|Sorting,2026-12-11
+940,distinct-subsequences-ii,Hard,String|Dynamic Programming,2026-12-11
+941,valid-mountain-array,Easy,Array,2026-12-11
+942,di-string-match,Easy,Array|Two Pointers|String|Greedy,2026-12-11
+943,find-the-shortest-superstring,Hard,Array|String|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-11
+944,delete-columns-to-make-sorted,Easy,Array|String,2026-12-11
+945,minimum-increment-to-make-array-unique,Medium,Array|Greedy|Sorting|Counting,2026-12-11
+946,validate-stack-sequences,Medium,Array|Stack|Simulation,2026-12-11
+947,most-stones-removed-with-same-row-or-column,Medium,Hash Table|Depth-First Search|Union Find|Graph,2026-12-11
+948,bag-of-tokens,Medium,Array|Two Pointers|Greedy|Sorting,2026-12-11
+949,largest-time-for-given-digits,Medium,Array|String|Backtracking|Enumeration,2026-12-11
+950,reveal-cards-in-increasing-order,Medium,Array|Queue|Sorting|Simulation,2026-12-11
+951,flip-equivalent-binary-trees,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+952,largest-component-size-by-common-factor,Hard,Array|Hash Table|Math|Union Find|Number Theory,2026-12-11
+953,verifying-an-alien-dictionary,Easy,Array|Hash Table|String,2026-12-11
+954,array-of-doubled-pairs,Medium,Array|Hash Table|Greedy|Sorting,2026-12-11
+955,delete-columns-to-make-sorted-ii,Medium,Array|String|Greedy,2026-12-11
+956,tallest-billboard,Hard,Array|Dynamic Programming,2026-12-11
+957,prison-cells-after-n-days,Medium,Array|Hash Table|Math|Bit Manipulation,2026-12-11
+958,check-completeness-of-a-binary-tree,Medium,Tree|Breadth-First Search|Binary Tree,2026-12-11
+959,regions-cut-by-slashes,Medium,Array|Hash Table|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-11
+960,delete-columns-to-make-sorted-iii,Hard,Array|String|Dynamic Programming,2026-12-11
+961,n-repeated-element-in-size-2n-array,Easy,Array|Hash Table,2026-12-11
+962,maximum-width-ramp,Medium,Array|Two Pointers|Stack|Monotonic Stack,2026-12-11
+963,minimum-area-rectangle-ii,Medium,Array|Math|Geometry,2026-12-11
+964,least-operators-to-express-number,Hard,Math|Dynamic Programming|Memoization,2026-12-11
+965,univalued-binary-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+966,vowel-spellchecker,Medium,Array|Hash Table|String,2026-12-11
+967,numbers-with-same-consecutive-differences,Medium,Backtracking|Breadth-First Search,2026-12-11
+968,binary-tree-cameras,Hard,Dynamic Programming|Tree|Depth-First Search|Binary Tree,2026-12-11
+969,pancake-sorting,Medium,Array|Two Pointers|Greedy|Sorting,2026-12-11
+970,powerful-integers,Medium,Hash Table|Math|Enumeration,2026-12-11
+971,flip-binary-tree-to-match-preorder-traversal,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+972,equal-rational-numbers,Hard,Math|String,2026-12-11
+973,k-closest-points-to-origin,Medium,Array|Math|Divide and Conquer|Geometry|Sorting|Heap (Priority Queue)|Quickselect,2026-12-11
+974,subarray-sums-divisible-by-k,Medium,Array|Hash Table|Prefix Sum,2026-12-11
+975,odd-even-jump,Hard,Array|Dynamic Programming|Stack|Monotonic Stack|Ordered Set,2026-12-11
+976,largest-perimeter-triangle,Easy,Array|Math|Greedy|Sorting,2026-12-11
+977,squares-of-a-sorted-array,Easy,Array|Two Pointers|Sorting,2026-12-11
+978,longest-turbulent-subarray,Medium,Array|Dynamic Programming|Sliding Window,2026-12-11
+979,distribute-coins-in-binary-tree,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+980,unique-paths-iii,Hard,Array|Backtracking|Bit Manipulation|Matrix,2026-12-11
+981,time-based-key-value-store,Medium,Hash Table|String|Binary Search|Design,2026-12-11
+982,triples-with-bitwise-and-equal-to-zero,Hard,Array|Hash Table|Bit Manipulation,2026-12-11
+983,minimum-cost-for-tickets,Medium,Array|Dynamic Programming,2026-12-11
+984,string-without-aaa-or-bbb,Medium,String|Greedy,2026-12-11
+985,sum-of-even-numbers-after-queries,Medium,Array|Simulation,2026-12-11
+986,interval-list-intersections,Medium,Array|Two Pointers|Line Sweep,2026-12-11
+987,vertical-order-traversal-of-a-binary-tree,Hard,Hash Table|Tree|Depth-First Search|Breadth-First Search|Sorting|Binary Tree,2026-12-11
+988,smallest-string-starting-from-leaf,Medium,String|Backtracking|Tree|Depth-First Search|Binary Tree,2026-12-11
+989,add-to-array-form-of-integer,Easy,Array|Math,2026-12-11
+990,satisfiability-of-equality-equations,Medium,Array|String|Union Find|Graph,2026-12-11
+991,broken-calculator,Medium,Math|Greedy,2026-12-11
+992,subarrays-with-k-different-integers,Hard,Array|Hash Table|Sliding Window|Counting,2026-12-11
+993,cousins-in-binary-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+994,rotting-oranges,Medium,Array|Breadth-First Search|Matrix,2026-12-11
+995,minimum-number-of-k-consecutive-bit-flips,Hard,Array|Bit Manipulation|Queue|Sliding Window|Prefix Sum,2026-12-11
+996,number-of-squareful-arrays,Hard,Array|Hash Table|Math|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-11
+997,find-the-town-judge,Easy,Array|Hash Table|Graph,2026-12-11
+998,maximum-binary-tree-ii,Medium,Tree|Binary Tree,2026-12-11
+999,available-captures-for-rook,Easy,Array|Matrix|Simulation,2026-12-11
+1000,minimum-cost-to-merge-stones,Hard,Array|Dynamic Programming|Prefix Sum,2026-12-11
+1001,grid-illumination,Hard,Array|Hash Table,2026-12-11
+1002,find-common-characters,Easy,Array|Hash Table|String,2026-12-11
+1003,check-if-word-is-valid-after-substitutions,Medium,String|Stack,2026-12-11
+1004,max-consecutive-ones-iii,Medium,Array|Binary Search|Sliding Window|Prefix Sum,2026-12-11
+1005,maximize-sum-of-array-after-k-negations,Easy,Array|Greedy|Sorting,2026-12-11
+1006,clumsy-factorial,Medium,Math|Stack|Simulation,2026-12-11
+1007,minimum-domino-rotations-for-equal-row,Medium,Array|Greedy,2026-12-11
+1008,construct-binary-search-tree-from-preorder-traversal,Medium,Array|Stack|Tree|Binary Search Tree|Monotonic Stack|Binary Tree,2026-12-11
+1009,complement-of-base-10-integer,Easy,Bit Manipulation,2026-12-11
+1010,pairs-of-songs-with-total-durations-divisible-by-60,Medium,Array|Hash Table|Counting,2026-12-11
+1011,capacity-to-ship-packages-within-d-days,Medium,Array|Binary Search,2026-12-11
+1012,numbers-with-repeated-digits,Hard,Math|Dynamic Programming,2026-12-11
+1013,partition-array-into-three-parts-with-equal-sum,Easy,Array|Greedy,2026-12-11
+1014,best-sightseeing-pair,Medium,Array|Dynamic Programming,2026-12-11
+1015,smallest-integer-divisible-by-k,Medium,Hash Table|Math,2026-12-11
+1016,binary-string-with-substrings-representing-1-to-n,Medium,String,2026-12-11
+1017,convert-to-base-2,Medium,Math,2026-12-11
+1018,binary-prefix-divisible-by-5,Easy,Array|Bit Manipulation,2026-12-11
+1019,next-greater-node-in-linked-list,Medium,Array|Linked List|Stack|Monotonic Stack,2026-12-11
+1020,number-of-enclaves,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-11
+1021,remove-outermost-parentheses,Easy,String|Stack,2026-12-11
+1022,sum-of-root-to-leaf-binary-numbers,Easy,Tree|Depth-First Search|Binary Tree,2026-12-11
+1023,camelcase-matching,Medium,Array|Two Pointers|String|Trie|String Matching,2026-12-11
+1024,video-stitching,Medium,Array|Dynamic Programming|Greedy,2026-12-11
+1025,divisor-game,Easy,Math|Dynamic Programming|Brainteaser|Game Theory,2026-12-11
+1026,maximum-difference-between-node-and-ancestor,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+1027,longest-arithmetic-subsequence,Medium,Array|Hash Table|Binary Search|Dynamic Programming,2026-12-11
+1028,recover-a-tree-from-preorder-traversal,Hard,String|Tree|Depth-First Search|Binary Tree,2026-12-11
+1029,two-city-scheduling,Medium,Array|Greedy|Sorting,2026-12-11
+1030,matrix-cells-in-distance-order,Easy,Array|Math|Geometry|Sorting|Matrix,2026-12-11
+1031,maximum-sum-of-two-non-overlapping-subarrays,Medium,Array|Dynamic Programming|Sliding Window,2026-12-11
+1032,stream-of-characters,Hard,Array|String|Design|Trie|Data Stream,2026-12-11
+1033,moving-stones-until-consecutive,Medium,Math|Brainteaser,2026-12-11
+1034,coloring-a-border,Medium,Array|Depth-First Search|Breadth-First Search|Matrix,2026-12-11
+1035,uncrossed-lines,Medium,Array|Dynamic Programming,2026-12-11
+1036,escape-a-large-maze,Hard,Array|Hash Table|Depth-First Search|Breadth-First Search,2026-12-11
+1037,valid-boomerang,Easy,Array|Math|Geometry,2026-12-11
+1038,binary-search-tree-to-greater-sum-tree,Medium,Tree|Depth-First Search|Binary Search Tree|Binary Tree,2026-12-11
+1039,minimum-score-triangulation-of-polygon,Medium,Array|Dynamic Programming,2026-12-11
+1040,moving-stones-until-consecutive-ii,Medium,Array|Math|Two Pointers|Sorting,2026-12-11
+1041,robot-bounded-in-circle,Medium,Math|String|Simulation,2026-12-11
+1042,flower-planting-with-no-adjacent,Medium,Depth-First Search|Breadth-First Search|Graph,2026-12-11
+1043,partition-array-for-maximum-sum,Medium,Array|Dynamic Programming,2026-12-11
+1044,longest-duplicate-substring,Hard,String|Binary Search|Sliding Window|Rolling Hash|Suffix Array|Hash Function,2026-12-11
+1046,last-stone-weight,Easy,Array|Heap (Priority Queue),2026-12-11
+1047,remove-all-adjacent-duplicates-in-string,Easy,String|Stack,2026-12-11
+1048,longest-string-chain,Medium,Array|Hash Table|Two Pointers|String|Dynamic Programming|Sorting,2026-12-11
+1049,last-stone-weight-ii,Medium,Array|Dynamic Programming,2026-12-11
+1051,height-checker,Easy,Array|Sorting|Counting Sort,2026-12-11
+1052,grumpy-bookstore-owner,Medium,Array|Sliding Window,2026-12-11
+1053,previous-permutation-with-one-swap,Medium,Array|Greedy,2026-12-11
+1054,distant-barcodes,Medium,Array|Hash Table|Greedy|Sorting|Heap (Priority Queue)|Counting,2026-12-11
+1061,lexicographically-smallest-equivalent-string,Medium,String|Union Find,2026-12-11
+1071,greatest-common-divisor-of-strings,Easy,Math|String,2026-12-11
+1072,flip-columns-for-maximum-number-of-equal-rows,Medium,Array|Hash Table|Matrix,2026-12-11
+1073,adding-two-negabinary-numbers,Medium,Array|Math,2026-12-11
+1074,number-of-submatrices-that-sum-to-target,Hard,Array|Hash Table|Matrix|Prefix Sum,2026-12-11
+1078,occurrences-after-bigram,Easy,String,2026-12-11
+1079,letter-tile-possibilities,Medium,Hash Table|String|Backtracking|Counting,2026-12-11
+1080,insufficient-nodes-in-root-to-leaf-paths,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+1081,smallest-subsequence-of-distinct-characters,Medium,String|Stack|Greedy|Monotonic Stack,2026-12-11
+1089,duplicate-zeros,Easy,Array|Two Pointers,2026-12-11
+1090,largest-values-from-labels,Medium,Array|Hash Table|Greedy|Sorting|Counting,2026-12-11
+1091,shortest-path-in-binary-matrix,Medium,Array|Breadth-First Search|Matrix,2026-12-11
+1092,shortest-common-supersequence,Hard,String|Dynamic Programming,2026-12-11
+1093,statistics-from-a-large-sample,Medium,Array|Math|Probability and Statistics,2026-12-11
+1094,car-pooling,Medium,Array|Sorting|Heap (Priority Queue)|Simulation|Prefix Sum,2026-12-11
+1095,find-in-mountain-array,Hard,Array|Binary Search|Interactive,2026-12-11
+1096,brace-expansion-ii,Hard,String|Backtracking|Stack|Breadth-First Search,2026-12-11
+1103,distribute-candies-to-people,Easy,Math|Simulation,2026-12-11
+1104,path-in-zigzag-labelled-binary-tree,Medium,Math|Tree|Binary Tree,2026-12-11
+1105,filling-bookcase-shelves,Medium,Array|Dynamic Programming,2026-12-11
+1106,parsing-a-boolean-expression,Hard,String|Stack|Recursion,2026-12-11
+1108,defanging-an-ip-address,Easy,String,2026-12-11
+1109,corporate-flight-bookings,Medium,Array|Prefix Sum,2026-12-11
+1110,delete-nodes-and-return-forest,Medium,Array|Hash Table|Tree|Depth-First Search|Binary Tree,2026-12-11
+1111,maximum-nesting-depth-of-two-valid-parentheses-strings,Medium,String|Stack,2026-12-11
+1114,print-in-order,Easy,Concurrency,2026-12-11
+1115,print-foobar-alternately,Medium,Concurrency,2026-12-11
+1116,print-zero-even-odd,Medium,Concurrency,2026-12-11
+1117,building-h2o,Medium,Concurrency,2026-12-11
+1122,relative-sort-array,Easy,Array|Hash Table|Sorting|Counting Sort,2026-12-11
+1123,lowest-common-ancestor-of-deepest-leaves,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1124,longest-well-performing-interval,Medium,Array|Hash Table|Stack|Monotonic Stack|Prefix Sum,2026-12-11
+1125,smallest-sufficient-team,Hard,Array|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-11
+1128,number-of-equivalent-domino-pairs,Easy,Array|Hash Table|Counting,2026-12-11
+1129,shortest-path-with-alternating-colors,Medium,Breadth-First Search|Graph,2026-12-11
+1130,minimum-cost-tree-from-leaf-values,Medium,Array|Dynamic Programming|Stack|Greedy|Monotonic Stack,2026-12-11
+1131,maximum-of-absolute-value-expression,Medium,Array|Math,2026-12-11
+1137,n-th-tribonacci-number,Easy,Math|Dynamic Programming|Memoization,2026-12-11
+1138,alphabet-board-path,Medium,Hash Table|String,2026-12-11
+1139,largest-1-bordered-square,Medium,Array|Dynamic Programming|Matrix,2026-12-11
+1140,stone-game-ii,Medium,Array|Math|Dynamic Programming|Prefix Sum|Game Theory,2026-12-11
+1143,longest-common-subsequence,Medium,String|Dynamic Programming,2026-12-11
+1144,decrease-elements-to-make-array-zigzag,Medium,Array|Greedy,2026-12-11
+1145,binary-tree-coloring-game,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+1146,snapshot-array,Medium,Array|Hash Table|Binary Search|Design,2026-12-11
+1147,longest-chunked-palindrome-decomposition,Hard,Two Pointers|String|Dynamic Programming|Greedy|Rolling Hash|Hash Function,2026-12-11
+1154,day-of-the-year,Easy,Math|String,2026-12-11
+1155,number-of-dice-rolls-with-target-sum,Medium,Dynamic Programming,2026-12-11
+1156,swap-for-longest-repeated-character-substring,Medium,Hash Table|String|Sliding Window,2026-12-11
+1157,online-majority-element-in-subarray,Hard,Array|Binary Search|Design|Binary Indexed Tree|Segment Tree,2026-12-11
+1160,find-words-that-can-be-formed-by-characters,Easy,Array|Hash Table|String|Counting,2026-12-11
+1161,maximum-level-sum-of-a-binary-tree,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1162,as-far-from-land-as-possible,Medium,Array|Dynamic Programming|Breadth-First Search|Matrix,2026-12-11
+1163,last-substring-in-lexicographical-order,Hard,Two Pointers|String,2026-12-11
+1169,invalid-transactions,Medium,Array|Hash Table|String|Sorting,2026-12-11
+1170,compare-strings-by-frequency-of-the-smallest-character,Medium,Array|Hash Table|String|Binary Search|Sorting,2026-12-11
+1171,remove-zero-sum-consecutive-nodes-from-linked-list,Medium,Hash Table|Linked List,2026-12-11
+1172,dinner-plate-stacks,Hard,Hash Table|Stack|Design|Heap (Priority Queue),2026-12-11
+1175,prime-arrangements,Easy,Math,2026-12-11
+1177,can-make-palindrome-from-substring,Medium,Array|Hash Table|String|Bit Manipulation|Prefix Sum,2026-12-11
+1178,number-of-valid-words-for-each-puzzle,Hard,Array|Hash Table|String|Bit Manipulation|Trie,2026-12-11
+1184,distance-between-bus-stops,Easy,Array,2026-12-11
+1185,day-of-the-week,Easy,Math,2026-12-11
+1186,maximum-subarray-sum-with-one-deletion,Medium,Array|Dynamic Programming,2026-12-11
+1187,make-array-strictly-increasing,Hard,Array|Binary Search|Dynamic Programming|Sorting,2026-12-11
+1189,maximum-number-of-balloons,Easy,Hash Table|String|Counting,2026-12-11
+1190,reverse-substrings-between-each-pair-of-parentheses,Medium,String|Stack,2026-12-11
+1191,k-concatenation-maximum-sum,Medium,Array|Dynamic Programming,2026-12-11
+1192,critical-connections-in-a-network,Hard,Depth-First Search|Graph|Biconnected Component,2026-12-11
+1195,fizz-buzz-multithreaded,Medium,Concurrency,2026-12-11
+1200,minimum-absolute-difference,Easy,Array|Sorting,2026-12-11
+1201,ugly-number-iii,Medium,Math|Binary Search|Combinatorics|Number Theory,2026-12-11
+1202,smallest-string-with-swaps,Medium,Array|Hash Table|String|Depth-First Search|Breadth-First Search|Union Find|Sorting,2026-12-11
+1203,sort-items-by-groups-respecting-dependencies,Hard,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2026-12-11
+1206,design-skiplist,Hard,Linked List|Design,2026-12-11
+1207,unique-number-of-occurrences,Easy,Array|Hash Table,2026-12-11
+1208,get-equal-substrings-within-budget,Medium,String|Binary Search|Sliding Window|Prefix Sum,2026-12-11
+1209,remove-all-adjacent-duplicates-in-string-ii,Medium,String|Stack,2026-12-11
+1210,minimum-moves-to-reach-target-with-rotations,Hard,Array|Breadth-First Search|Matrix,2026-12-11
+1217,minimum-cost-to-move-chips-to-the-same-position,Easy,Array|Math|Greedy,2026-12-11
+1218,longest-arithmetic-subsequence-of-given-difference,Medium,Array|Hash Table|Dynamic Programming,2026-12-11
+1219,path-with-maximum-gold,Medium,Array|Backtracking|Matrix,2026-12-11
+1220,count-vowels-permutation,Hard,Dynamic Programming,2026-12-11
+1221,split-a-string-in-balanced-strings,Easy,String|Greedy|Counting,2026-12-11
+1222,queens-that-can-attack-the-king,Medium,Array|Matrix|Simulation,2026-12-11
+1223,dice-roll-simulation,Hard,Array|Dynamic Programming,2026-12-11
+1224,maximum-equal-frequency,Hard,Array|Hash Table,2026-12-11
+1226,the-dining-philosophers,Medium,Concurrency,2026-12-11
+1227,airplane-seat-assignment-probability,Medium,Math|Dynamic Programming|Brainteaser|Probability and Statistics,2026-12-11
+1232,check-if-it-is-a-straight-line,Easy,Array|Math|Geometry,2026-12-11
+1233,remove-sub-folders-from-the-filesystem,Medium,Array|String|Depth-First Search|Trie,2026-12-11
+1234,replace-the-substring-for-balanced-string,Medium,String|Sliding Window,2026-12-11
+1235,maximum-profit-in-job-scheduling,Hard,Array|Binary Search|Dynamic Programming|Sorting,2026-12-11
+1237,find-positive-integer-solution-for-a-given-equation,Medium,Math|Two Pointers|Binary Search|Interactive,2026-12-11
+1238,circular-permutation-in-binary-representation,Medium,Math|Backtracking|Bit Manipulation,2026-12-11
+1239,maximum-length-of-a-concatenated-string-with-unique-characters,Medium,Array|String|Backtracking|Bit Manipulation,2026-12-11
+1240,tiling-a-rectangle-with-the-fewest-squares,Hard,Backtracking,2026-12-11
+1247,minimum-swaps-to-make-strings-equal,Medium,Math|String|Greedy,2026-12-11
+1248,count-number-of-nice-subarrays,Medium,Array|Hash Table|Math|Sliding Window|Prefix Sum,2026-12-11
+1249,minimum-remove-to-make-valid-parentheses,Medium,String|Stack,2026-12-11
+1250,check-if-it-is-a-good-array,Hard,Array|Math|Number Theory,2026-12-11
+1252,cells-with-odd-values-in-a-matrix,Easy,Array|Math|Simulation,2026-12-11
+1253,reconstruct-a-2-row-binary-matrix,Medium,Array|Greedy|Matrix,2026-12-11
+1254,number-of-closed-islands,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-11
+1255,maximum-score-words-formed-by-letters,Hard,Array|String|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-11
+1260,shift-2d-grid,Easy,Array|Matrix|Simulation,2026-12-11
+1261,find-elements-in-a-contaminated-binary-tree,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search|Design|Binary Tree,2026-12-11
+1262,greatest-sum-divisible-by-three,Medium,Array|Dynamic Programming|Greedy|Sorting,2026-12-11
+1263,minimum-moves-to-move-a-box-to-their-target-location,Hard,Array|Breadth-First Search|Heap (Priority Queue)|Matrix,2026-12-11
+1266,minimum-time-visiting-all-points,Easy,Array|Math|Geometry,2026-12-11
+1267,count-servers-that-communicate,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix|Counting,2026-12-11
+1268,search-suggestions-system,Medium,Array|String|Binary Search|Trie|Sorting|Heap (Priority Queue),2026-12-11
+1269,number-of-ways-to-stay-in-the-same-place-after-some-steps,Hard,Dynamic Programming,2026-12-11
+1275,find-winner-on-a-tic-tac-toe-game,Easy,Array|Hash Table|Matrix|Simulation,2026-12-11
+1276,number-of-burgers-with-no-waste-of-ingredients,Medium,Math,2026-12-11
+1277,count-square-submatrices-with-all-ones,Medium,Array|Dynamic Programming|Matrix,2026-12-11
+1278,palindrome-partitioning-iii,Hard,String|Dynamic Programming,2026-12-11
+1281,subtract-the-product-and-sum-of-digits-of-an-integer,Easy,Math,2026-12-11
+1282,group-the-people-given-the-group-size-they-belong-to,Medium,Array|Hash Table|Greedy,2026-12-11
+1283,find-the-smallest-divisor-given-a-threshold,Medium,Array|Binary Search,2026-12-11
+1284,minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix,Hard,Array|Hash Table|Bit Manipulation|Breadth-First Search|Matrix,2026-12-11
+1286,iterator-for-combination,Medium,String|Backtracking|Design|Iterator,2026-12-11
+1287,element-appearing-more-than-25-in-sorted-array,Easy,Array,2026-12-11
+1288,remove-covered-intervals,Medium,Array|Sorting,2026-12-11
+1289,minimum-falling-path-sum-ii,Hard,Array|Dynamic Programming|Matrix,2026-12-11
+1290,convert-binary-number-in-a-linked-list-to-integer,Easy,Linked List|Math,2026-12-11
+1291,sequential-digits,Medium,Enumeration,2026-12-11
+1292,maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold,Medium,Array|Binary Search|Matrix|Prefix Sum,2026-12-11
+1293,shortest-path-in-a-grid-with-obstacles-elimination,Hard,Array|Breadth-First Search|Matrix,2026-12-11
+1295,find-numbers-with-even-number-of-digits,Easy,Array|Math,2026-12-11
+1296,divide-array-in-sets-of-k-consecutive-numbers,Medium,Array|Hash Table|Greedy|Sorting,2026-12-11
+1297,maximum-number-of-occurrences-of-a-substring,Medium,Hash Table|String|Sliding Window,2026-12-11
+1298,maximum-candies-you-can-get-from-boxes,Hard,Array|Breadth-First Search|Graph,2026-12-11
+1299,replace-elements-with-greatest-element-on-right-side,Easy,Array,2026-12-11
+1300,sum-of-mutated-array-closest-to-target,Medium,Array|Binary Search|Sorting,2026-12-11
+1301,number-of-paths-with-max-score,Hard,Array|Dynamic Programming|Matrix,2026-12-11
+1302,deepest-leaves-sum,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1304,find-n-unique-integers-sum-up-to-zero,Easy,Array|Math,2026-12-11
+1305,all-elements-in-two-binary-search-trees,Medium,Tree|Depth-First Search|Binary Search Tree|Sorting|Binary Tree,2026-12-11
+1306,jump-game-iii,Medium,Array|Depth-First Search|Breadth-First Search,2026-12-11
+1307,verbal-arithmetic-puzzle,Hard,Array|Math|String|Backtracking,2026-12-11
+1309,decrypt-string-from-alphabet-to-integer-mapping,Easy,String,2026-12-11
+1310,xor-queries-of-a-subarray,Medium,Array|Bit Manipulation|Prefix Sum,2026-12-11
+1311,get-watched-videos-by-your-friends,Medium,Array|Hash Table|Breadth-First Search|Graph|Sorting,2026-12-11
+1312,minimum-insertion-steps-to-make-a-string-palindrome,Hard,String|Dynamic Programming,2026-12-11
+1313,decompress-run-length-encoded-list,Easy,Array,2026-12-11
+1314,matrix-block-sum,Medium,Array|Matrix|Prefix Sum,2026-12-11
+1315,sum-of-nodes-with-even-valued-grandparent,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1316,distinct-echo-substrings,Hard,String|Trie|Rolling Hash|Hash Function,2026-12-11
+1317,convert-integer-to-the-sum-of-two-no-zero-integers,Easy,Math,2026-12-11
+1318,minimum-flips-to-make-a-or-b-equal-to-c,Medium,Bit Manipulation,2026-12-11
+1319,number-of-operations-to-make-network-connected,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-11
+1320,minimum-distance-to-type-a-word-using-two-fingers,Hard,String|Dynamic Programming,2026-12-11
+1323,maximum-69-number,Easy,Math|Greedy,2026-12-11
+1324,print-words-vertically,Medium,Array|String|Simulation,2026-12-11
+1325,delete-leaves-with-a-given-value,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+1326,minimum-number-of-taps-to-open-to-water-a-garden,Hard,Array|Dynamic Programming|Greedy,2026-12-11
+1328,break-a-palindrome,Medium,String|Greedy,2026-12-11
+1329,sort-the-matrix-diagonally,Medium,Array|Sorting|Matrix,2026-12-11
+1330,reverse-subarray-to-maximize-array-value,Hard,Array|Math|Greedy,2026-12-11
+1331,rank-transform-of-an-array,Easy,Array|Hash Table|Sorting,2026-12-11
+1332,remove-palindromic-subsequences,Easy,Two Pointers|String,2026-12-11
+1333,filter-restaurants-by-vegan-friendly-price-and-distance,Medium,Array|Sorting,2026-12-11
+1334,find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance,Medium,Dynamic Programming|Graph|Shortest Path,2026-12-11
+1335,minimum-difficulty-of-a-job-schedule,Hard,Array|Dynamic Programming,2026-12-11
+1337,the-k-weakest-rows-in-a-matrix,Easy,Array|Binary Search|Sorting|Heap (Priority Queue)|Matrix,2026-12-11
+1338,reduce-array-size-to-the-half,Medium,Array|Hash Table|Greedy|Sorting|Heap (Priority Queue),2026-12-11
+1339,maximum-product-of-splitted-binary-tree,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+1340,jump-game-v,Hard,Array|Dynamic Programming|Sorting,2026-12-11
+1342,number-of-steps-to-reduce-a-number-to-zero,Easy,Math|Bit Manipulation,2026-12-11
+1343,number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold,Medium,Array|Sliding Window,2026-12-11
+1344,angle-between-hands-of-a-clock,Medium,Math,2026-12-11
+1345,jump-game-iv,Hard,Array|Hash Table|Breadth-First Search,2026-12-11
+1346,check-if-n-and-its-double-exist,Easy,Array|Hash Table|Two Pointers|Binary Search|Sorting,2026-12-11
+1347,minimum-number-of-steps-to-make-two-strings-anagram,Medium,Hash Table|String|Counting,2026-12-11
+1348,tweet-counts-per-frequency,Medium,Hash Table|Binary Search|Design|Sorting|Ordered Set,2026-12-11
+1349,maximum-students-taking-exam,Hard,Array|Dynamic Programming|Bit Manipulation|Matrix|Bitmask,2026-12-11
+1351,count-negative-numbers-in-a-sorted-matrix,Easy,Array|Binary Search|Matrix,2026-12-11
+1352,product-of-the-last-k-numbers,Medium,Array|Math|Design|Data Stream|Prefix Sum,2026-12-11
+1353,maximum-number-of-events-that-can-be-attended,Medium,Array|Greedy|Sorting|Heap (Priority Queue),2026-12-11
+1354,construct-target-array-with-multiple-sums,Hard,Array|Heap (Priority Queue),2026-12-11
+1356,sort-integers-by-the-number-of-1-bits,Easy,Array|Bit Manipulation|Sorting|Counting,2026-12-11
+1357,apply-discount-every-n-orders,Medium,Array|Hash Table|Design,2026-12-11
+1358,number-of-substrings-containing-all-three-characters,Medium,Hash Table|String|Sliding Window,2026-12-11
+1359,count-all-valid-pickup-and-delivery-options,Hard,Math|Dynamic Programming|Combinatorics,2026-12-11
+1360,number-of-days-between-two-dates,Easy,Math|String,2026-12-11
+1361,validate-binary-tree-nodes,Medium,Tree|Depth-First Search|Breadth-First Search|Union Find|Graph|Binary Tree,2026-12-11
+1362,closest-divisors,Medium,Math,2026-12-11
+1363,largest-multiple-of-three,Hard,Array|Math|Dynamic Programming|Greedy|Sorting,2026-12-11
+1365,how-many-numbers-are-smaller-than-the-current-number,Easy,Array|Hash Table|Sorting|Counting Sort,2026-12-11
+1366,rank-teams-by-votes,Medium,Array|Hash Table|String|Sorting|Counting,2026-12-11
+1367,linked-list-in-binary-tree,Medium,Linked List|Tree|Depth-First Search|Binary Tree,2026-12-11
+1368,minimum-cost-to-make-at-least-one-valid-path-in-a-grid,Hard,Array|Breadth-First Search|Graph|Heap (Priority Queue)|Matrix|Shortest Path,2026-12-11
+1370,increasing-decreasing-string,Easy,Hash Table|String|Counting,2026-12-11
+1371,find-the-longest-substring-containing-vowels-in-even-counts,Medium,Hash Table|String|Bit Manipulation|Prefix Sum,2026-12-11
+1372,longest-zigzag-path-in-a-binary-tree,Medium,Dynamic Programming|Tree|Depth-First Search|Binary Tree,2026-12-11
+1373,maximum-sum-bst-in-binary-tree,Hard,Dynamic Programming|Tree|Depth-First Search|Binary Search Tree|Binary Tree,2026-12-11
+1374,generate-a-string-with-characters-that-have-odd-counts,Easy,String,2026-12-11
+1375,number-of-times-binary-string-is-prefix-aligned,Medium,Array,2026-12-11
+1376,time-needed-to-inform-all-employees,Medium,Tree|Depth-First Search|Breadth-First Search,2026-12-11
+1377,frog-position-after-t-seconds,Hard,Tree|Depth-First Search|Breadth-First Search|Graph,2026-12-11
+1379,find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree,Easy,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1380,lucky-numbers-in-a-matrix,Easy,Array|Matrix,2026-12-11
+1381,design-a-stack-with-increment-operation,Medium,Array|Stack|Design,2026-12-11
+1382,balance-a-binary-search-tree,Medium,Divide and Conquer|Greedy|Tree|Depth-First Search|Binary Search Tree|Binary Tree,2026-12-11
+1383,maximum-performance-of-a-team,Hard,Array|Greedy|Sorting|Heap (Priority Queue),2026-12-11
+1385,find-the-distance-value-between-two-arrays,Easy,Array|Two Pointers|Binary Search|Sorting,2026-12-11
+1386,cinema-seat-allocation,Medium,Array|Hash Table|Greedy|Bit Manipulation,2026-12-11
+1387,sort-integers-by-the-power-value,Medium,Dynamic Programming|Memoization|Sorting,2026-12-11
+1388,pizza-with-3n-slices,Hard,Array|Dynamic Programming|Greedy|Heap (Priority Queue),2026-12-11
+1389,create-target-array-in-the-given-order,Easy,Array|Simulation,2026-12-11
+1390,four-divisors,Medium,Array|Math,2026-12-11
+1391,check-if-there-is-a-valid-path-in-a-grid,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-11
+1392,longest-happy-prefix,Hard,String|Rolling Hash|String Matching|Hash Function,2026-12-11
+1394,find-lucky-integer-in-an-array,Easy,Array|Hash Table|Counting,2026-12-11
+1395,count-number-of-teams,Medium,Array|Dynamic Programming|Binary Indexed Tree|Segment Tree,2026-12-11
+1396,design-underground-system,Medium,Hash Table|String|Design,2026-12-11
+1397,find-all-good-strings,Hard,String|Dynamic Programming|String Matching,2026-12-11
+1399,count-largest-group,Easy,Hash Table|Math,2026-12-11
+1400,construct-k-palindrome-strings,Medium,Hash Table|String|Greedy|Counting,2026-12-11
+1401,circle-and-rectangle-overlapping,Medium,Math|Geometry,2026-12-11
+1402,reducing-dishes,Hard,Array|Dynamic Programming|Greedy|Sorting,2026-12-11
+1403,minimum-subsequence-in-non-increasing-order,Easy,Array|Greedy|Sorting,2026-12-11
+1404,number-of-steps-to-reduce-a-number-in-binary-representation-to-one,Medium,String|Bit Manipulation,2026-12-11
+1405,longest-happy-string,Medium,String|Greedy|Heap (Priority Queue),2026-12-11
+1406,stone-game-iii,Hard,Array|Math|Dynamic Programming|Game Theory,2026-12-11
+1408,string-matching-in-an-array,Easy,Array|String|String Matching,2026-12-11
+1409,queries-on-a-permutation-with-key,Medium,Array|Binary Indexed Tree|Simulation,2026-12-11
+1410,html-entity-parser,Medium,Hash Table|String,2026-12-11
+1411,number-of-ways-to-paint-n-3-grid,Hard,Dynamic Programming,2026-12-11
+1413,minimum-value-to-get-positive-step-by-step-sum,Easy,Array|Prefix Sum,2026-12-11
+1414,find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k,Medium,Math|Greedy,2026-12-11
+1415,the-k-th-lexicographical-string-of-all-happy-strings-of-length-n,Medium,String|Backtracking,2026-12-11
+1416,restore-the-array,Hard,String|Dynamic Programming,2026-12-11
+1417,reformat-the-string,Easy,String,2026-12-11
+1418,display-table-of-food-orders-in-a-restaurant,Medium,Array|Hash Table|String|Sorting|Ordered Set,2026-12-11
+1419,minimum-number-of-frogs-croaking,Medium,String|Counting,2026-12-11
+1420,build-array-where-you-can-find-the-maximum-exactly-k-comparisons,Hard,Dynamic Programming|Prefix Sum,2026-12-11
+1422,maximum-score-after-splitting-a-string,Easy,String|Prefix Sum,2026-12-11
+1423,maximum-points-you-can-obtain-from-cards,Medium,Array|Sliding Window|Prefix Sum,2026-12-11
+1424,diagonal-traverse-ii,Medium,Array|Sorting|Heap (Priority Queue),2026-12-11
+1425,constrained-subsequence-sum,Hard,Array|Dynamic Programming|Queue|Sliding Window|Heap (Priority Queue)|Monotonic Queue,2026-12-11
+1431,kids-with-the-greatest-number-of-candies,Easy,Array,2026-12-11
+1432,max-difference-you-can-get-from-changing-an-integer,Medium,Math|Greedy,2026-12-11
+1433,check-if-a-string-can-break-another-string,Medium,String|Greedy|Sorting,2026-12-11
+1434,number-of-ways-to-wear-different-hats-to-each-other,Hard,Array|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-11
+1436,destination-city,Easy,Array|Hash Table|String,2026-12-11
+1437,check-if-all-1s-are-at-least-length-k-places-away,Easy,Array,2026-12-11
+1438,longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Medium,Array|Queue|Sliding Window|Heap (Priority Queue)|Ordered Set|Monotonic Queue,2026-12-11
+1439,find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows,Hard,Array|Binary Search|Heap (Priority Queue)|Matrix,2026-12-11
+1441,build-an-array-with-stack-operations,Medium,Array|Stack|Simulation,2026-12-11
+1442,count-triplets-that-can-form-two-arrays-of-equal-xor,Medium,Array|Hash Table|Math|Bit Manipulation|Prefix Sum,2026-12-11
+1443,minimum-time-to-collect-all-apples-in-a-tree,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search,2023-01-11
+1444,number-of-ways-of-cutting-a-pizza,Hard,Array|Dynamic Programming|Memoization|Matrix|Prefix Sum,2026-12-11
+1446,consecutive-characters,Easy,String,2026-12-11
+1447,simplified-fractions,Medium,Math|String|Number Theory,2026-12-11
+1448,count-good-nodes-in-binary-tree,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1449,form-largest-integer-with-digits-that-add-up-to-target,Hard,Array|Dynamic Programming,2026-12-11
+1450,number-of-students-doing-homework-at-a-given-time,Easy,Array,2026-12-11
+1451,rearrange-words-in-a-sentence,Medium,String|Sorting,2026-12-11
+1452,people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list,Medium,Array|Hash Table|String,2026-12-11
+1453,maximum-number-of-darts-inside-of-a-circular-dartboard,Hard,Array|Math|Geometry,2026-12-11
+1455,check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence,Easy,Two Pointers|String|String Matching,2026-12-11
+1456,maximum-number-of-vowels-in-a-substring-of-given-length,Medium,String|Sliding Window,2026-12-11
+1457,pseudo-palindromic-paths-in-a-binary-tree,Medium,Bit Manipulation|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-11
+1458,max-dot-product-of-two-subsequences,Hard,Array|Dynamic Programming,2026-12-11
+1460,make-two-arrays-equal-by-reversing-subarrays,Easy,Array|Hash Table|Sorting,2026-12-11
+1461,check-if-a-string-contains-all-binary-codes-of-size-k,Medium,Hash Table|String|Bit Manipulation|Rolling Hash|Hash Function,2026-12-11
+1462,course-schedule-iv,Medium,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2026-12-11
+1463,cherry-pickup-ii,Hard,Array|Dynamic Programming|Matrix,2026-12-11
+1464,maximum-product-of-two-elements-in-an-array,Easy,Array|Sorting|Heap (Priority Queue),2026-12-11
+1465,maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts,Medium,Array|Greedy|Sorting,2026-12-11
+1466,reorder-routes-to-make-all-paths-lead-to-the-city-zero,Medium,Depth-First Search|Breadth-First Search|Graph,2026-12-11
+1467,probability-of-a-two-boxes-having-the-same-number-of-distinct-balls,Hard,Array|Math|Dynamic Programming|Backtracking|Combinatorics|Probability and Statistics,2026-12-11
+1470,shuffle-the-array,Easy,Array,2026-12-11
+1471,the-k-strongest-values-in-an-array,Medium,Array|Two Pointers|Sorting,2026-12-11
+1472,design-browser-history,Medium,Array|Linked List|Stack|Design|Doubly-Linked List|Data Stream,2026-12-11
+1473,paint-house-iii,Hard,Array|Dynamic Programming,2026-12-11
+1475,final-prices-with-a-special-discount-in-a-shop,Easy,Array|Stack|Monotonic Stack,2026-12-11
+1476,subrectangle-queries,Medium,Array|Design|Matrix,2026-12-11
+1477,find-two-non-overlapping-sub-arrays-each-with-target-sum,Medium,Array|Hash Table|Binary Search|Dynamic Programming|Sliding Window,2026-12-11
+1478,allocate-mailboxes,Hard,Array|Math|Dynamic Programming|Sorting,2026-12-11
+1480,running-sum-of-1d-array,Easy,Array|Prefix Sum,2026-12-11
+1481,least-number-of-unique-integers-after-k-removals,Medium,Array|Hash Table|Greedy|Sorting|Counting,2026-12-11
+1482,minimum-number-of-days-to-make-m-bouquets,Medium,Array|Binary Search,2026-12-11
+1483,kth-ancestor-of-a-tree-node,Hard,Binary Search|Dynamic Programming|Tree|Depth-First Search|Breadth-First Search|Design,2026-12-11
+1486,xor-operation-in-an-array,Easy,Math|Bit Manipulation,2026-12-11
+1487,making-file-names-unique,Medium,Array|Hash Table|String,2026-12-11
+1488,avoid-flood-in-the-city,Medium,Array|Hash Table|Binary Search|Greedy|Heap (Priority Queue),2026-12-11
+1489,find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree,Hard,Union Find|Graph|Sorting|Minimum Spanning Tree|Strongly Connected Component,2026-12-11
+1491,average-salary-excluding-the-minimum-and-maximum-salary,Easy,Array|Sorting,2026-12-11
+1492,the-kth-factor-of-n,Medium,Math|Number Theory,2026-12-11
+1493,longest-subarray-of-1s-after-deleting-one-element,Medium,Array|Dynamic Programming|Sliding Window,2026-12-11
+1494,parallel-courses-ii,Hard,Dynamic Programming|Bit Manipulation|Graph|Bitmask,2026-12-11
+1496,path-crossing,Easy,Hash Table|String,2026-12-11
+1497,check-if-array-pairs-are-divisible-by-k,Medium,Array|Hash Table|Counting,2026-12-11
+1498,number-of-subsequences-that-satisfy-the-given-sum-condition,Medium,Array|Two Pointers|Binary Search|Sorting,2026-12-11
+1499,max-value-of-equation,Hard,Array|Queue|Sliding Window|Heap (Priority Queue)|Monotonic Queue,2026-12-11
+1502,can-make-arithmetic-progression-from-sequence,Easy,Array|Sorting,2026-12-11
+1503,last-moment-before-all-ants-fall-out-of-a-plank,Medium,Array|Brainteaser|Simulation,2026-12-11
+1504,count-submatrices-with-all-ones,Medium,Array|Dynamic Programming|Stack|Matrix|Monotonic Stack,2026-12-11
+1505,minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits,Hard,String|Greedy|Binary Indexed Tree|Segment Tree,2026-12-11
+1507,reformat-date,Easy,String,2026-12-11
+1508,range-sum-of-sorted-subarray-sums,Medium,Array|Two Pointers|Binary Search|Sorting|Prefix Sum,2026-12-11
+1509,minimum-difference-between-largest-and-smallest-value-in-three-moves,Medium,Array|Greedy|Sorting,2026-12-11
+1510,stone-game-iv,Hard,Math|Dynamic Programming|Game Theory,2026-12-11
+1512,number-of-good-pairs,Easy,Array|Hash Table|Math|Counting,2026-12-11
+1513,number-of-substrings-with-only-1s,Medium,Math|String,2026-12-11
+1514,path-with-maximum-probability,Medium,Array|Graph|Heap (Priority Queue)|Shortest Path,2026-12-11
+1515,best-position-for-a-service-centre,Hard,Array|Math|Geometry|Randomized,2026-12-11
+1518,water-bottles,Easy,Math|Simulation,2026-12-11
+1519,number-of-nodes-in-the-sub-tree-with-the-same-label,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search|Counting,2026-12-11
+1520,maximum-number-of-non-overlapping-substrings,Hard,String|Greedy,2026-12-11
+1521,find-a-value-of-a-mysterious-function-closest-to-target,Hard,Array|Binary Search|Bit Manipulation|Segment Tree,2026-12-11
+1523,count-odd-numbers-in-an-interval-range,Easy,Math,2026-12-11
+1524,number-of-sub-arrays-with-odd-sum,Medium,Array|Math|Dynamic Programming|Prefix Sum,2026-12-11
+1525,number-of-good-ways-to-split-a-string,Medium,Hash Table|String|Dynamic Programming|Bit Manipulation,2026-12-11
+1526,minimum-number-of-increments-on-subarrays-to-form-a-target-array,Hard,Array|Dynamic Programming|Stack|Greedy|Monotonic Stack,2026-12-11
+1528,shuffle-string,Easy,Array|String,2026-12-11
+1529,minimum-suffix-flips,Medium,String|Greedy,2026-12-11
+1530,number-of-good-leaf-nodes-pairs,Medium,Tree|Depth-First Search|Binary Tree,2026-12-11
+1531,string-compression-ii,Hard,String|Dynamic Programming,2026-12-11
+1534,count-good-triplets,Easy,Array|Enumeration,2026-12-11
+1535,find-the-winner-of-an-array-game,Medium,Array|Simulation,2026-12-11
+1536,minimum-swaps-to-arrange-a-binary-grid,Medium,Array|Greedy|Matrix,2026-12-11
+1537,get-the-maximum-score,Hard,Array|Two Pointers|Dynamic Programming|Greedy,2026-12-11
+1539,kth-missing-positive-number,Easy,Array|Binary Search,2026-12-11
+1540,can-convert-string-in-k-moves,Medium,Hash Table|String,2026-12-11
+1541,minimum-insertions-to-balance-a-parentheses-string,Medium,String|Stack|Greedy,2026-12-11
+1542,find-longest-awesome-substring,Hard,Hash Table|String|Bit Manipulation,2026-12-11
+1544,make-the-string-great,Easy,String|Stack,2026-12-11
+1545,find-kth-bit-in-nth-binary-string,Medium,String|Recursion|Simulation,2026-12-11
+1546,maximum-number-of-non-overlapping-subarrays-with-sum-equals-target,Medium,Array|Hash Table|Greedy|Prefix Sum,2026-12-11
+1547,minimum-cost-to-cut-a-stick,Hard,Array|Dynamic Programming|Sorting,2026-12-11
+1550,three-consecutive-odds,Easy,Array,2026-12-11
+1551,minimum-operations-to-make-array-equal,Medium,Math,2026-12-11
+1552,magnetic-force-between-two-balls,Medium,Array|Binary Search|Sorting,2026-12-11
+1553,minimum-number-of-days-to-eat-n-oranges,Hard,Dynamic Programming|Memoization,2026-12-11
+1556,thousand-separator,Easy,String,2026-12-11
+1557,minimum-number-of-vertices-to-reach-all-nodes,Medium,Graph,2026-12-11
+1558,minimum-numbers-of-function-calls-to-make-target-array,Medium,Array|Greedy|Bit Manipulation,2026-12-11
+1559,detect-cycles-in-2d-grid,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-11
+1560,most-visited-sector-in-a-circular-track,Easy,Array|Simulation,2026-12-11
+1561,maximum-number-of-coins-you-can-get,Medium,Array|Math|Greedy|Sorting|Game Theory,2026-12-11
+1562,find-latest-group-of-size-m,Medium,Array|Hash Table|Binary Search|Simulation,2026-12-11
+1563,stone-game-v,Hard,Array|Math|Dynamic Programming|Game Theory,2026-12-11
+1566,detect-pattern-of-length-m-repeated-k-or-more-times,Easy,Array|Enumeration,2026-12-11
+1567,maximum-length-of-subarray-with-positive-product,Medium,Array|Dynamic Programming|Greedy,2026-12-11
+1568,minimum-number-of-days-to-disconnect-island,Hard,Array|Depth-First Search|Breadth-First Search|Matrix|Strongly Connected Component,2026-12-11
+1569,number-of-ways-to-reorder-array-to-get-same-bst,Hard,Array|Math|Divide and Conquer|Dynamic Programming|Tree|Union Find|Binary Search Tree|Memoization|Combinatorics|Binary Tree,2026-12-11
+1572,matrix-diagonal-sum,Easy,Array|Matrix,2026-12-11
+1573,number-of-ways-to-split-a-string,Medium,Math|String,2026-12-11
+1574,shortest-subarray-to-be-removed-to-make-array-sorted,Medium,Array|Two Pointers|Binary Search|Stack|Monotonic Stack,2026-12-11
+1575,count-all-possible-routes,Hard,Array|Dynamic Programming|Memoization,2026-12-11
+1576,replace-all-s-to-avoid-consecutive-repeating-characters,Easy,String,2026-12-11
+1577,number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers,Medium,Array|Hash Table|Math|Two Pointers,2026-12-11
+1578,minimum-time-to-make-rope-colorful,Medium,Array|String|Dynamic Programming|Greedy,2026-12-11
+1579,remove-max-number-of-edges-to-keep-graph-fully-traversable,Hard,Union Find|Graph,2026-12-11
+1582,special-positions-in-a-binary-matrix,Easy,Array|Matrix,2026-12-11
+1583,count-unhappy-friends,Medium,Array|Simulation,2026-12-11
+1584,min-cost-to-connect-all-points,Medium,Array|Union Find|Graph|Minimum Spanning Tree,2026-12-11
+1585,check-if-string-is-transformable-with-substring-sort-operations,Hard,String|Greedy|Sorting,2026-12-11
+1588,sum-of-all-odd-length-subarrays,Easy,Array|Math|Prefix Sum,2026-12-11
+1589,maximum-sum-obtained-of-any-permutation,Medium,Array|Greedy|Sorting|Prefix Sum,2026-12-11
+1590,make-sum-divisible-by-p,Medium,Array|Hash Table|Prefix Sum,2026-12-11
+1591,strange-printer-ii,Hard,Array|Graph|Topological Sort|Matrix,2026-12-11
+1592,rearrange-spaces-between-words,Easy,String,2026-12-11
+1593,split-a-string-into-the-max-number-of-unique-substrings,Medium,Hash Table|String|Backtracking,2026-12-11
+1594,maximum-non-negative-product-in-a-matrix,Medium,Array|Dynamic Programming|Matrix,2026-12-11
+1595,minimum-cost-to-connect-two-groups-of-points,Hard,Array|Dynamic Programming|Bit Manipulation|Matrix|Bitmask,2026-12-11
+1598,crawler-log-folder,Easy,Array|String|Stack,2026-12-11
+1599,maximum-profit-of-operating-a-centennial-wheel,Medium,Array|Simulation,2026-12-11
+1600,throne-inheritance,Medium,Hash Table|Tree|Depth-First Search|Design,2026-12-11
+1601,maximum-number-of-achievable-transfer-requests,Hard,Array|Backtracking|Bit Manipulation|Enumeration,2026-12-11
+1603,design-parking-system,Easy,Design|Simulation|Counting,2026-12-11
+1604,alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Medium,Array|Hash Table|String|Sorting,2026-12-11
+1605,find-valid-matrix-given-row-and-column-sums,Medium,Array|Greedy|Matrix,2026-12-11
+1606,find-servers-that-handled-most-number-of-requests,Hard,Array|Greedy|Heap (Priority Queue)|Ordered Set,2026-12-11
+1608,special-array-with-x-elements-greater-than-or-equal-x,Easy,Array|Binary Search|Sorting,2026-12-11
+1609,even-odd-tree,Medium,Tree|Breadth-First Search|Binary Tree,2026-12-11
+1610,maximum-number-of-visible-points,Hard,Array|Math|Geometry|Sliding Window|Sorting,2026-12-11
+1611,minimum-one-bit-operations-to-make-integers-zero,Hard,Dynamic Programming|Bit Manipulation|Memoization,2026-12-11
+1614,maximum-nesting-depth-of-the-parentheses,Easy,String|Stack,2026-12-11
+1615,maximal-network-rank,Medium,Graph,2026-12-11
+1616,split-two-strings-to-make-palindrome,Medium,Two Pointers|String,2026-12-11
+1617,count-subtrees-with-max-distance-between-cities,Hard,Dynamic Programming|Bit Manipulation|Tree|Enumeration|Bitmask,2026-12-11
+1619,mean-of-array-after-removing-some-elements,Easy,Array|Sorting,2026-12-11
+1620,coordinate-with-maximum-network-quality,Medium,Array|Enumeration,2026-12-11
+1621,number-of-sets-of-k-non-overlapping-line-segments,Medium,Math|Dynamic Programming|Combinatorics,2026-12-11
+1622,fancy-sequence,Hard,Math|Design|Segment Tree,2026-12-11
+1624,largest-substring-between-two-equal-characters,Easy,Hash Table|String,2026-12-11
+1625,lexicographically-smallest-string-after-applying-operations,Medium,String|Depth-First Search|Breadth-First Search|Enumeration,2026-12-11
+1626,best-team-with-no-conflicts,Medium,Array|Dynamic Programming|Sorting,2026-12-11
+1627,graph-connectivity-with-threshold,Hard,Array|Math|Union Find|Number Theory,2026-12-11
+1629,slowest-key,Easy,Array|String,2026-12-11
+1630,arithmetic-subarrays,Medium,Array|Hash Table|Sorting,2026-12-11
+1631,path-with-minimum-effort,Medium,Array|Binary Search|Depth-First Search|Breadth-First Search|Union Find|Heap (Priority Queue)|Matrix,2026-12-11
+1632,rank-transform-of-a-matrix,Hard,Array|Union Find|Graph|Topological Sort|Sorting|Matrix,2026-12-11
+1636,sort-array-by-increasing-frequency,Easy,Array|Hash Table|Sorting,2026-12-11
+1637,widest-vertical-area-between-two-points-containing-no-points,Easy,Array|Sorting,2026-12-11
+1638,count-substrings-that-differ-by-one-character,Medium,Hash Table|String|Dynamic Programming|Enumeration,2026-12-11
+1639,number-of-ways-to-form-a-target-string-given-a-dictionary,Hard,Array|String|Dynamic Programming,2026-12-11
+1640,check-array-formation-through-concatenation,Easy,Array|Hash Table,2026-12-11
+1641,count-sorted-vowel-strings,Medium,Math|Dynamic Programming|Combinatorics,2026-12-11
+1642,furthest-building-you-can-reach,Medium,Array|Greedy|Heap (Priority Queue),2026-12-11
+1643,kth-smallest-instructions,Hard,Array|Math|Dynamic Programming|Combinatorics,2026-12-11
+1646,get-maximum-in-generated-array,Easy,Array|Simulation,2026-12-11
+1647,minimum-deletions-to-make-character-frequencies-unique,Medium,Hash Table|String|Greedy|Sorting,2026-12-11
+1648,sell-diminishing-valued-colored-balls,Medium,Array|Math|Binary Search|Greedy|Sorting|Heap (Priority Queue),2026-12-11
+1649,create-sorted-array-through-instructions,Hard,Array|Binary Search|Divide and Conquer|Binary Indexed Tree|Segment Tree|Merge Sort|Ordered Set,2026-12-11
+1652,defuse-the-bomb,Easy,Array|Sliding Window,2026-12-11
+1653,minimum-deletions-to-make-string-balanced,Medium,String|Dynamic Programming|Stack,2026-12-11
+1654,minimum-jumps-to-reach-home,Medium,Array|Dynamic Programming|Breadth-First Search,2026-12-11
+1655,distribute-repeating-integers,Hard,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-11
+1656,design-an-ordered-stream,Easy,Array|Hash Table|Design|Data Stream,2026-12-11
+1657,determine-if-two-strings-are-close,Medium,Hash Table|String|Sorting|Counting,2026-12-11
+1658,minimum-operations-to-reduce-x-to-zero,Medium,Array|Hash Table|Binary Search|Sliding Window|Prefix Sum,2026-12-11
+1659,maximize-grid-happiness,Hard,Dynamic Programming|Bit Manipulation|Memoization|Bitmask,2026-12-11
+1662,check-if-two-string-arrays-are-equivalent,Easy,Array|String,2026-12-11
+1663,smallest-string-with-a-given-numeric-value,Medium,String|Greedy,2026-12-11
+1664,ways-to-make-a-fair-array,Medium,Array|Prefix Sum,2026-12-11
+1665,minimum-initial-energy-to-finish-tasks,Hard,Array|Greedy|Sorting,2026-12-11
+1668,maximum-repeating-substring,Easy,String|Dynamic Programming|String Matching,2026-12-11
+1669,merge-in-between-linked-lists,Medium,Linked List,2026-12-11
+1670,design-front-middle-back-queue,Medium,Array|Linked List|Design|Queue|Data Stream,2026-12-11
+1671,minimum-number-of-removals-to-make-mountain-array,Hard,Array|Binary Search|Dynamic Programming|Greedy,2026-12-11
+1672,richest-customer-wealth,Easy,Array|Matrix,2026-12-11
+1673,find-the-most-competitive-subsequence,Medium,Array|Stack|Greedy|Monotonic Stack,2026-12-11
+1674,minimum-moves-to-make-array-complementary,Medium,Array|Hash Table|Prefix Sum,2026-12-11
+1675,minimize-deviation-in-array,Hard,Array|Greedy|Heap (Priority Queue)|Ordered Set,2026-12-11
+1678,goal-parser-interpretation,Easy,String,2026-12-11
+1679,max-number-of-k-sum-pairs,Medium,Array|Hash Table|Two Pointers|Sorting,2026-12-11
+1680,concatenation-of-consecutive-binary-numbers,Medium,Math|Bit Manipulation|Simulation,2026-12-11
+1681,minimum-incompatibility,Hard,Array|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-11
+1684,count-the-number-of-consistent-strings,Easy,Array|Hash Table|String|Bit Manipulation|Counting,2026-12-11
+1685,sum-of-absolute-differences-in-a-sorted-array,Medium,Array|Math|Prefix Sum,2026-12-11
+1686,stone-game-vi,Medium,Array|Math|Greedy|Sorting|Heap (Priority Queue)|Game Theory,2026-12-11
+1687,delivering-boxes-from-storage-to-ports,Hard,Array|Dynamic Programming|Segment Tree|Queue|Heap (Priority Queue)|Prefix Sum|Monotonic Queue,2026-12-11
+1688,count-of-matches-in-tournament,Easy,Math|Simulation,2026-12-11
+1689,partitioning-into-minimum-number-of-deci-binary-numbers,Medium,String|Greedy,2026-12-11
+1690,stone-game-vii,Medium,Array|Math|Dynamic Programming|Game Theory,2026-12-11
+1691,maximum-height-by-stacking-cuboids,Hard,Array|Dynamic Programming|Sorting,2026-12-11
+1694,reformat-phone-number,Easy,String,2026-12-11
+1695,maximum-erasure-value,Medium,Array|Hash Table|Sliding Window,2026-12-11
+1696,jump-game-vi,Medium,Array|Dynamic Programming|Queue|Heap (Priority Queue)|Monotonic Queue,2026-12-11
+1697,checking-existence-of-edge-length-limited-paths,Hard,Array|Two Pointers|Union Find|Graph|Sorting,2026-12-11
+1700,number-of-students-unable-to-eat-lunch,Easy,Array|Stack|Queue|Simulation,2026-12-11
+1701,average-waiting-time,Medium,Array|Simulation,2026-12-11
+1702,maximum-binary-string-after-change,Medium,String|Greedy,2026-12-11
+1703,minimum-adjacent-swaps-for-k-consecutive-ones,Hard,Array|Greedy|Sliding Window|Prefix Sum,2026-12-11
+1704,determine-if-string-halves-are-alike,Easy,String|Counting,2026-12-11
+1705,maximum-number-of-eaten-apples,Medium,Array|Greedy|Heap (Priority Queue),2026-12-11
+1706,where-will-the-ball-fall,Medium,Array|Matrix|Simulation,2026-12-11
+1707,maximum-xor-with-an-element-from-array,Hard,Array|Bit Manipulation|Trie,2026-12-11
+1710,maximum-units-on-a-truck,Easy,Array|Greedy|Sorting,2026-12-11
+1711,count-good-meals,Medium,Array|Hash Table,2026-12-11
+1712,ways-to-split-array-into-three-subarrays,Medium,Array|Two Pointers|Binary Search|Prefix Sum,2026-12-11
+1713,minimum-operations-to-make-a-subsequence,Hard,Array|Hash Table|Binary Search|Greedy,2026-12-11
+1716,calculate-money-in-leetcode-bank,Easy,Math,2026-12-11
+1717,maximum-score-from-removing-substrings,Medium,String|Stack|Greedy,2026-12-11
+1718,construct-the-lexicographically-largest-valid-sequence,Medium,Array|Backtracking,2026-12-11
+1719,number-of-ways-to-reconstruct-a-tree,Hard,Tree|Graph,2026-12-11
+1720,decode-xored-array,Easy,Array|Bit Manipulation,2026-12-11
+1721,swapping-nodes-in-a-linked-list,Medium,Linked List|Two Pointers,2026-12-11
+1722,minimize-hamming-distance-after-swap-operations,Medium,Array|Depth-First Search|Union Find,2026-12-11
+1723,find-minimum-time-to-finish-all-jobs,Hard,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-11
+1725,number-of-rectangles-that-can-form-the-largest-square,Easy,Array,2026-12-11
+1726,tuple-with-same-product,Medium,Array|Hash Table|Counting,2026-12-11
+1727,largest-submatrix-with-rearrangements,Medium,Array|Greedy|Sorting|Matrix,2026-12-11
+1728,cat-and-mouse-ii,Hard,Array|Math|Dynamic Programming|Graph|Topological Sort|Memoization|Matrix|Game Theory,2026-12-11
+1732,find-the-highest-altitude,Easy,Array|Prefix Sum,2026-12-11
+1733,minimum-number-of-people-to-teach,Medium,Array|Hash Table|Greedy,2026-12-11
+1734,decode-xored-permutation,Medium,Array|Bit Manipulation,2026-12-11
+1735,count-ways-to-make-array-with-product,Hard,Array|Math|Dynamic Programming|Combinatorics|Number Theory,2026-12-11
+1736,latest-time-by-replacing-hidden-digits,Easy,String|Greedy,2026-12-11
+1737,change-minimum-characters-to-satisfy-one-of-three-conditions,Medium,Hash Table|String|Counting|Prefix Sum,2026-12-11
+1738,find-kth-largest-xor-coordinate-value,Medium,Array|Divide and Conquer|Bit Manipulation|Sorting|Heap (Priority Queue)|Matrix|Prefix Sum|Quickselect,2026-12-11
+1739,building-boxes,Hard,Math|Binary Search|Greedy,2026-12-11
+1742,maximum-number-of-balls-in-a-box,Easy,Hash Table|Math|Counting,2026-12-11
+1743,restore-the-array-from-adjacent-pairs,Medium,Array|Hash Table|Depth-First Search,2026-12-11
+1744,can-you-eat-your-favorite-candy-on-your-favorite-day,Medium,Array|Prefix Sum,2026-12-11
+1745,palindrome-partitioning-iv,Hard,String|Dynamic Programming,2026-12-11
+1748,sum-of-unique-elements,Easy,Array|Hash Table|Counting,2026-12-11
+1749,maximum-absolute-sum-of-any-subarray,Medium,Array|Dynamic Programming,2026-12-11
+1750,minimum-length-of-string-after-deleting-similar-ends,Medium,Two Pointers|String,2026-12-11
+1751,maximum-number-of-events-that-can-be-attended-ii,Hard,Array|Binary Search|Dynamic Programming|Sorting,2026-12-11
+1752,check-if-array-is-sorted-and-rotated,Easy,Array,2026-12-11
+1753,maximum-score-from-removing-stones,Medium,Math|Greedy|Heap (Priority Queue),2026-12-11
+1754,largest-merge-of-two-strings,Medium,Two Pointers|String|Greedy,2026-12-11
+1755,closest-subsequence-sum,Hard,Array|Two Pointers|Dynamic Programming|Bit Manipulation|Sorting|Bitmask,2026-12-11
+1758,minimum-changes-to-make-alternating-binary-string,Easy,String,2026-12-11
+1759,count-number-of-homogenous-substrings,Medium,Math|String,2026-12-11
+1760,minimum-limit-of-balls-in-a-bag,Medium,Array|Binary Search,2026-12-11
+1761,minimum-degree-of-a-connected-trio-in-a-graph,Hard,Graph,2026-12-11
+1763,longest-nice-substring,Easy,Hash Table|String|Divide and Conquer|Bit Manipulation|Sliding Window,2026-12-11
+1764,form-array-by-concatenating-subarrays-of-another-array,Medium,Array|Two Pointers|Greedy|String Matching,2026-12-11
+1765,map-of-highest-peak,Medium,Array|Breadth-First Search|Matrix,2026-12-11
+1766,tree-of-coprimes,Hard,Array|Math|Tree|Depth-First Search|Number Theory,2026-12-11
+1768,merge-strings-alternately,Easy,Two Pointers|String,2026-12-11
+1769,minimum-number-of-operations-to-move-all-balls-to-each-box,Medium,Array|String|Prefix Sum,2026-12-11
+1770,maximum-score-from-performing-multiplication-operations,Hard,Array|Dynamic Programming,2026-12-11
+1771,maximize-palindrome-length-from-subsequences,Hard,String|Dynamic Programming,2026-12-11
+1773,count-items-matching-a-rule,Easy,Array|String,2026-12-11
+1774,closest-dessert-cost,Medium,Array|Dynamic Programming|Backtracking,2026-12-11
+1775,equal-sum-arrays-with-minimum-number-of-operations,Medium,Array|Hash Table|Greedy|Counting,2026-12-11
+1776,car-fleet-ii,Hard,Array|Math|Stack|Heap (Priority Queue)|Monotonic Stack,2026-12-11
+1779,find-nearest-point-that-has-the-same-x-or-y-coordinate,Easy,Array,2026-12-11
+1780,check-if-number-is-a-sum-of-powers-of-three,Medium,Math,2026-12-11
+1781,sum-of-beauty-of-all-substrings,Medium,Hash Table|String|Counting,2026-12-11
+1782,count-pairs-of-nodes,Hard,Array|Two Pointers|Binary Search|Graph|Sorting,2026-12-11
+1784,check-if-binary-string-has-at-most-one-segment-of-ones,Easy,String,2026-12-11
+1785,minimum-elements-to-add-to-form-a-given-sum,Medium,Array|Greedy,2026-12-11
+1786,number-of-restricted-paths-from-first-to-last-node,Medium,Dynamic Programming|Graph|Topological Sort|Heap (Priority Queue)|Shortest Path,2026-12-11
+1787,make-the-xor-of-all-segments-equal-to-zero,Hard,Array|Dynamic Programming|Bit Manipulation,2026-12-11
+1790,check-if-one-string-swap-can-make-strings-equal,Easy,Hash Table|String|Counting,2026-12-11
+1791,find-center-of-star-graph,Easy,Graph,2026-12-11
+1792,maximum-average-pass-ratio,Medium,Array|Greedy|Heap (Priority Queue),2026-12-11
+1793,maximum-score-of-a-good-subarray,Hard,Array|Two Pointers|Binary Search|Stack|Monotonic Stack,2026-12-11
+1796,second-largest-digit-in-a-string,Easy,Hash Table|String,2026-12-11
+1797,design-authentication-manager,Medium,Hash Table|Linked List|Design|Doubly-Linked List,2026-12-11
+1798,maximum-number-of-consecutive-values-you-can-make,Medium,Array|Greedy|Sorting,2026-12-11
+1799,maximize-score-after-n-operations,Hard,Array|Math|Dynamic Programming|Backtracking|Bit Manipulation|Number Theory|Bitmask,2026-12-11
+1800,maximum-ascending-subarray-sum,Easy,Array,2026-12-11
+1801,number-of-orders-in-the-backlog,Medium,Array|Heap (Priority Queue)|Simulation,2026-12-11
+1802,maximum-value-at-a-given-index-in-a-bounded-array,Medium,Binary Search|Greedy,2026-12-11
+1803,count-pairs-with-xor-in-a-range,Hard,Array|Bit Manipulation|Trie,2026-12-11
+1805,number-of-different-integers-in-a-string,Easy,Hash Table|String,2026-12-11
+1806,minimum-number-of-operations-to-reinitialize-a-permutation,Medium,Array|Math|Simulation,2026-12-11
+1807,evaluate-the-bracket-pairs-of-a-string,Medium,Array|Hash Table|String,2026-12-11
+1808,maximize-number-of-nice-divisors,Hard,Math|Recursion|Number Theory,2026-12-11
+1812,determine-color-of-a-chessboard-square,Easy,Math|String,2026-12-11
+1813,sentence-similarity-iii,Medium,Array|Two Pointers|String,2026-12-11
+1814,count-nice-pairs-in-an-array,Medium,Array|Hash Table|Math|Counting,2026-12-11
+1815,maximum-number-of-groups-getting-fresh-donuts,Hard,Array|Dynamic Programming|Bit Manipulation|Memoization|Bitmask,2026-12-11
+1816,truncate-sentence,Easy,Array|String,2026-12-11
+1817,finding-the-users-active-minutes,Medium,Array|Hash Table,2026-12-11
+1818,minimum-absolute-sum-difference,Medium,Array|Binary Search|Sorting|Ordered Set,2026-12-11
+1819,number-of-different-subsequences-gcds,Hard,Array|Math|Counting|Number Theory,2026-12-11
+1822,sign-of-the-product-of-an-array,Easy,Array|Math,2026-12-11
+1823,find-the-winner-of-the-circular-game,Medium,Array|Math|Recursion|Queue|Simulation,2026-12-11
+1824,minimum-sideway-jumps,Medium,Array|Dynamic Programming|Greedy,2026-12-11
+1825,finding-mk-average,Hard,Design|Queue|Heap (Priority Queue)|Data Stream|Ordered Set,2026-12-11
+1827,minimum-operations-to-make-the-array-increasing,Easy,Array|Greedy,2026-12-11
+1828,queries-on-number-of-points-inside-a-circle,Medium,Array|Math|Geometry,2026-12-11
+1829,maximum-xor-for-each-query,Medium,Array|Bit Manipulation|Prefix Sum,2026-12-11
+1830,minimum-number-of-operations-to-make-string-sorted,Hard,Math|String|Combinatorics,2026-12-11
+1832,check-if-the-sentence-is-pangram,Easy,Hash Table|String,2026-12-11
+1833,maximum-ice-cream-bars,Medium,Array|Greedy|Sorting|Counting Sort,2023-01-06
+1834,single-threaded-cpu,Medium,Array|Sorting|Heap (Priority Queue),2026-12-11
+1835,find-xor-sum-of-all-pairs-bitwise-and,Hard,Array|Math|Bit Manipulation,2026-12-11
+1837,sum-of-digits-in-base-k,Easy,Math,2026-12-11
+1838,frequency-of-the-most-frequent-element,Medium,Array|Binary Search|Greedy|Sliding Window|Sorting|Prefix Sum,2026-12-11
+1839,longest-substring-of-all-vowels-in-order,Medium,String|Sliding Window,2026-12-11
+1840,maximum-building-height,Hard,Array|Math|Sorting,2026-12-11
+1844,replace-all-digits-with-characters,Easy,String,2026-12-11
+1845,seat-reservation-manager,Medium,Design|Heap (Priority Queue),2026-12-11
+1846,maximum-element-after-decreasing-and-rearranging,Medium,Array|Greedy|Sorting,2026-12-11
+1847,closest-room,Hard,Array|Binary Search|Sorting|Ordered Set,2026-12-11
+1848,minimum-distance-to-the-target-element,Easy,Array,2026-12-11
+1849,splitting-a-string-into-descending-consecutive-values,Medium,String|Backtracking,2026-12-11
+1850,minimum-adjacent-swaps-to-reach-the-kth-smallest-number,Medium,Two Pointers|String|Greedy,2026-12-11
+1851,minimum-interval-to-include-each-query,Hard,Array|Binary Search|Line Sweep|Sorting|Heap (Priority Queue),2026-12-11
+1854,maximum-population-year,Easy,Array|Counting|Prefix Sum,2026-12-11
+1855,maximum-distance-between-a-pair-of-values,Medium,Array|Two Pointers|Binary Search,2026-12-11
+1856,maximum-subarray-min-product,Medium,Array|Stack|Monotonic Stack|Prefix Sum,2026-12-11
+1857,largest-color-value-in-a-directed-graph,Hard,Hash Table|Dynamic Programming|Graph|Topological Sort|Memoization|Counting,2026-12-11
+1859,sorting-the-sentence,Easy,String|Sorting,2026-12-11
+1860,incremental-memory-leak,Medium,Math|Simulation,2026-12-11
+1861,rotating-the-box,Medium,Array|Two Pointers|Matrix,2026-12-11
+1862,sum-of-floored-pairs,Hard,Array|Math|Binary Search|Prefix Sum,2026-12-11
+1863,sum-of-all-subset-xor-totals,Easy,Array|Math|Backtracking|Bit Manipulation|Combinatorics|Enumeration,2026-12-11
+1864,minimum-number-of-swaps-to-make-the-binary-string-alternating,Medium,String|Greedy,2026-12-11
+1865,finding-pairs-with-a-certain-sum,Medium,Array|Hash Table|Design,2026-12-11
+1866,number-of-ways-to-rearrange-sticks-with-k-sticks-visible,Hard,Math|Dynamic Programming|Combinatorics,2026-12-11
+1869,longer-contiguous-segments-of-ones-than-zeros,Easy,String,2026-12-11
+1870,minimum-speed-to-arrive-on-time,Medium,Array|Binary Search,2026-12-11
+1871,jump-game-vii,Medium,String|Dynamic Programming|Sliding Window|Prefix Sum,2026-12-11
+1872,stone-game-viii,Hard,Array|Math|Dynamic Programming|Prefix Sum|Game Theory,2026-12-11
+1876,substrings-of-size-three-with-distinct-characters,Easy,Hash Table|String|Sliding Window|Counting,2026-12-11
+1877,minimize-maximum-pair-sum-in-array,Medium,Array|Two Pointers|Greedy|Sorting,2026-12-11
+1878,get-biggest-three-rhombus-sums-in-a-grid,Medium,Array|Math|Sorting|Heap (Priority Queue)|Matrix|Prefix Sum,2026-12-11
+1879,minimum-xor-sum-of-two-arrays,Hard,Array|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-11
+1880,check-if-word-equals-summation-of-two-words,Easy,String,2026-12-11
+1881,maximum-value-after-insertion,Medium,String|Greedy,2026-12-11
+1882,process-tasks-using-servers,Medium,Array|Heap (Priority Queue),2026-12-11
+1883,minimum-skips-to-arrive-at-meeting-on-time,Hard,Array|Dynamic Programming,2026-12-11
+1884,egg-drop-with-2-eggs-and-n-floors,Medium,Math|Dynamic Programming,2026-12-11
+1886,determine-whether-matrix-can-be-obtained-by-rotation,Easy,Array|Matrix,2026-12-11
+1887,reduction-operations-to-make-the-array-elements-equal,Medium,Array|Sorting,2026-12-11
+1888,minimum-number-of-flips-to-make-the-binary-string-alternating,Medium,String|Dynamic Programming|Greedy|Sliding Window,2026-12-11
+1889,minimum-space-wasted-from-packaging,Hard,Array|Binary Search|Sorting|Prefix Sum,2026-12-11
+1893,check-if-all-the-integers-in-a-range-are-covered,Easy,Array|Hash Table|Prefix Sum,2026-12-11
+1894,find-the-student-that-will-replace-the-chalk,Medium,Array|Binary Search|Simulation|Prefix Sum,2026-12-11
+1895,largest-magic-square,Medium,Array|Matrix|Prefix Sum,2026-12-11
+1896,minimum-cost-to-change-the-final-value-of-expression,Hard,Math|String|Dynamic Programming|Stack,2026-12-11
+1897,redistribute-characters-to-make-all-strings-equal,Easy,Hash Table|String|Counting,2026-12-11
+1898,maximum-number-of-removable-characters,Medium,Array|Two Pointers|String|Binary Search,2026-12-12
+1899,merge-triplets-to-form-target-triplet,Medium,Array|Greedy,2026-12-12
+1900,the-earliest-and-latest-rounds-where-players-compete,Hard,Dynamic Programming|Memoization,2026-12-12
+1901,find-a-peak-element-ii,Medium,Array|Binary Search|Matrix,2026-12-12
+1903,largest-odd-number-in-string,Easy,Math|String|Greedy,2026-12-12
+1904,the-number-of-full-rounds-you-have-played,Medium,Math|String,2026-12-12
+1905,count-sub-islands,Medium,Array|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-12
+1906,minimum-absolute-difference-queries,Medium,Array|Hash Table,2026-12-12
+1909,remove-one-element-to-make-the-array-strictly-increasing,Easy,Array,2026-12-12
+1910,remove-all-occurrences-of-a-substring,Medium,String|Stack|Simulation,2026-12-12
+1911,maximum-alternating-subsequence-sum,Medium,Array|Dynamic Programming,2026-12-12
+1912,design-movie-rental-system,Hard,Array|Hash Table|Design|Heap (Priority Queue)|Ordered Set,2026-12-12
+1913,maximum-product-difference-between-two-pairs,Easy,Array|Sorting,2026-12-12
+1914,cyclically-rotating-a-grid,Medium,Array|Matrix|Simulation,2026-12-12
+1915,number-of-wonderful-substrings,Medium,Hash Table|String|Bit Manipulation|Prefix Sum,2026-12-12
+1916,count-ways-to-build-rooms-in-an-ant-colony,Hard,Math|Dynamic Programming|Tree|Graph|Topological Sort|Combinatorics,2026-12-12
+1920,build-array-from-permutation,Easy,Array|Simulation,2026-12-12
+1921,eliminate-maximum-number-of-monsters,Medium,Array|Greedy|Sorting,2026-12-12
+1922,count-good-numbers,Medium,Math|Recursion,2026-12-12
+1923,longest-common-subpath,Hard,Array|Binary Search|Rolling Hash|Suffix Array|Hash Function,2026-12-12
+1925,count-square-sum-triples,Easy,Math|Enumeration,2026-12-12
+1926,nearest-exit-from-entrance-in-maze,Medium,Array|Breadth-First Search|Matrix,2026-12-12
+1927,sum-game,Medium,Math|String|Greedy|Game Theory,2026-12-12
+1928,minimum-cost-to-reach-destination-in-time,Hard,Array|Dynamic Programming|Graph,2026-12-12
+1929,concatenation-of-array,Easy,Array|Simulation,2026-12-12
+1930,unique-length-3-palindromic-subsequences,Medium,Hash Table|String|Bit Manipulation|Prefix Sum,2026-12-12
+1931,painting-a-grid-with-three-different-colors,Hard,Dynamic Programming,2026-12-12
+1932,merge-bsts-to-create-single-bst,Hard,Hash Table|Binary Search|Tree|Depth-First Search|Binary Tree,2026-12-12
+1935,maximum-number-of-words-you-can-type,Easy,Hash Table|String,2026-12-12
+1936,add-minimum-number-of-rungs,Medium,Array|Greedy,2026-12-12
+1937,maximum-number-of-points-with-cost,Medium,Array|Dynamic Programming|Matrix,2026-12-12
+1938,maximum-genetic-difference-query,Hard,Array|Hash Table|Bit Manipulation|Depth-First Search|Trie,2026-12-12
+1941,check-if-all-characters-have-equal-number-of-occurrences,Easy,Hash Table|String|Counting,2026-12-12
+1942,the-number-of-the-smallest-unoccupied-chair,Medium,Array|Hash Table|Heap (Priority Queue),2026-12-12
+1943,describe-the-painting,Medium,Array|Hash Table|Sorting|Prefix Sum,2026-12-12
+1944,number-of-visible-people-in-a-queue,Hard,Array|Stack|Monotonic Stack,2026-12-12
+1945,sum-of-digits-of-string-after-convert,Easy,String|Simulation,2026-12-12
+1946,largest-number-after-mutating-substring,Medium,Array|String|Greedy,2026-12-12
+1947,maximum-compatibility-score-sum,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-12
+1948,delete-duplicate-folders-in-system,Hard,Array|Hash Table|String|Trie|Hash Function,2026-12-12
+1952,three-divisors,Easy,Math|Enumeration|Number Theory,2026-12-12
+1953,maximum-number-of-weeks-for-which-you-can-work,Medium,Array|Greedy,2026-12-12
+1954,minimum-garden-perimeter-to-collect-enough-apples,Medium,Math|Binary Search,2026-12-12
+1955,count-number-of-special-subsequences,Hard,Array|Dynamic Programming,2026-12-12
+1957,delete-characters-to-make-fancy-string,Easy,String,2026-12-12
+1958,check-if-move-is-legal,Medium,Array|Matrix|Enumeration,2026-12-12
+1959,minimum-total-space-wasted-with-k-resizing-operations,Medium,Array|Dynamic Programming,2026-12-12
+1960,maximum-product-of-the-length-of-two-palindromic-substrings,Hard,String|Rolling Hash|Hash Function,2026-12-12
+1961,check-if-string-is-a-prefix-of-array,Easy,Array|Two Pointers|String,2026-12-12
+1962,remove-stones-to-minimize-the-total,Medium,Array|Greedy|Heap (Priority Queue),2026-12-12
+1963,minimum-number-of-swaps-to-make-the-string-balanced,Medium,Two Pointers|String|Stack|Greedy,2026-12-12
+1964,find-the-longest-valid-obstacle-course-at-each-position,Hard,Array|Binary Search|Binary Indexed Tree,2026-12-12
+1967,number-of-strings-that-appear-as-substrings-in-word,Easy,Array|String,2026-12-12
+1968,array-with-elements-not-equal-to-average-of-neighbors,Medium,Array|Greedy|Sorting,2026-12-12
+1969,minimum-non-zero-product-of-the-array-elements,Medium,Math|Greedy|Recursion,2026-12-12
+1970,last-day-where-you-can-still-cross,Hard,Array|Binary Search|Depth-First Search|Breadth-First Search|Union Find|Matrix,2026-12-12
+1971,find-if-path-exists-in-graph,Easy,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-12
+1974,minimum-time-to-type-word-using-special-typewriter,Easy,String|Greedy,2026-12-12
+1975,maximum-matrix-sum,Medium,Array|Greedy|Matrix,2026-12-12
+1976,number-of-ways-to-arrive-at-destination,Medium,Dynamic Programming|Graph|Topological Sort|Shortest Path,2026-12-12
+1977,number-of-ways-to-separate-numbers,Hard,String|Dynamic Programming|Suffix Array,2026-12-12
+1979,find-greatest-common-divisor-of-array,Easy,Array|Math|Number Theory,2026-12-12
+1980,find-unique-binary-string,Medium,Array|Hash Table|String|Backtracking,2026-12-12
+1981,minimize-the-difference-between-target-and-chosen-elements,Medium,Array|Dynamic Programming|Matrix,2026-12-12
+1982,find-array-given-subset-sums,Hard,Array|Divide and Conquer,2026-12-12
+1984,minimum-difference-between-highest-and-lowest-of-k-scores,Easy,Array|Sliding Window|Sorting,2026-12-12
+1985,find-the-kth-largest-integer-in-the-array,Medium,Array|String|Divide and Conquer|Sorting|Heap (Priority Queue)|Quickselect,2026-12-12
+1986,minimum-number-of-work-sessions-to-finish-the-tasks,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-12
+1987,number-of-unique-good-subsequences,Hard,String|Dynamic Programming,2026-12-12
+1991,find-the-middle-index-in-array,Easy,Array|Prefix Sum,2026-12-12
+1992,find-all-groups-of-farmland,Medium,Array|Depth-First Search|Breadth-First Search|Matrix,2026-12-12
+1993,operations-on-tree,Medium,Array|Hash Table|Tree|Depth-First Search|Breadth-First Search|Design,2026-12-12
+1994,the-number-of-good-subsets,Hard,Array|Math|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-12
+1995,count-special-quadruplets,Easy,Array|Hash Table|Enumeration,2026-12-12
+1996,the-number-of-weak-characters-in-the-game,Medium,Array|Stack|Greedy|Sorting|Monotonic Stack,2026-12-12
+1997,first-day-where-you-have-been-in-all-the-rooms,Medium,Array|Dynamic Programming,2026-12-12
+1998,gcd-sort-of-an-array,Hard,Array|Math|Union Find|Sorting|Number Theory,2026-12-12
+2000,reverse-prefix-of-word,Easy,Two Pointers|String|Stack,2026-12-12
+2001,number-of-pairs-of-interchangeable-rectangles,Medium,Array|Hash Table|Math|Counting|Number Theory,2026-12-12
+2002,maximum-product-of-the-length-of-two-palindromic-subsequences,Medium,String|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-12
+2003,smallest-missing-genetic-value-in-each-subtree,Hard,Dynamic Programming|Tree|Depth-First Search|Union Find,2026-12-12
+2006,count-number-of-pairs-with-absolute-difference-k,Easy,Array|Hash Table|Counting,2026-12-12
+2007,find-original-array-from-doubled-array,Medium,Array|Hash Table|Greedy|Sorting,2026-12-12
+2008,maximum-earnings-from-taxi,Medium,Array|Hash Table|Binary Search|Dynamic Programming|Sorting,2026-12-12
+2009,minimum-number-of-operations-to-make-array-continuous,Hard,Array|Hash Table|Binary Search|Sliding Window,2026-12-12
+2011,final-value-of-variable-after-performing-operations,Easy,Array|String|Simulation,2026-12-12
+2012,sum-of-beauty-in-the-array,Medium,Array,2026-12-12
+2013,detect-squares,Medium,Array|Hash Table|Design|Counting,2026-12-12
+2014,longest-subsequence-repeated-k-times,Hard,String|Backtracking|Greedy|Counting|Enumeration,2026-12-12
+2016,maximum-difference-between-increasing-elements,Easy,Array,2026-12-12
+2017,grid-game,Medium,Array|Matrix|Prefix Sum,2026-12-12
+2018,check-if-word-can-be-placed-in-crossword,Medium,Array|Matrix|Enumeration,2026-12-12
+2019,the-score-of-students-solving-math-expression,Hard,Array|Math|String|Dynamic Programming|Stack|Memoization,2026-12-12
+2022,convert-1d-array-into-2d-array,Easy,Array|Matrix|Simulation,2026-12-12
+2023,number-of-pairs-of-strings-with-concatenation-equal-to-target,Medium,Array|Hash Table|String|Counting,2026-12-12
+2024,maximize-the-confusion-of-an-exam,Medium,String|Binary Search|Sliding Window|Prefix Sum,2026-12-12
+2025,maximum-number-of-ways-to-partition-an-array,Hard,Array|Hash Table|Counting|Enumeration|Prefix Sum,2026-12-12
+2027,minimum-moves-to-convert-string,Easy,String|Greedy,2026-12-12
+2028,find-missing-observations,Medium,Array|Math|Simulation,2026-12-12
+2029,stone-game-ix,Medium,Array|Math|Greedy|Counting|Game Theory,2026-12-12
+2030,smallest-k-length-subsequence-with-occurrences-of-a-letter,Hard,String|Stack|Greedy|Monotonic Stack,2026-12-12
+2032,two-out-of-three,Easy,Array|Hash Table|Bit Manipulation,2026-12-12
+2033,minimum-operations-to-make-a-uni-value-grid,Medium,Array|Math|Sorting|Matrix,2026-12-12
+2034,stock-price-fluctuation,Medium,Hash Table|Design|Heap (Priority Queue)|Data Stream|Ordered Set,2026-12-12
+2035,partition-array-into-two-arrays-to-minimize-sum-difference,Hard,Array|Two Pointers|Binary Search|Dynamic Programming|Bit Manipulation|Ordered Set|Bitmask,2026-12-12
+2037,minimum-number-of-moves-to-seat-everyone,Easy,Array|Greedy|Sorting|Counting Sort,2026-12-12
+2038,remove-colored-pieces-if-both-neighbors-are-the-same-color,Medium,Math|String|Greedy|Game Theory,2026-12-12
+2039,the-time-when-the-network-becomes-idle,Medium,Array|Breadth-First Search|Graph,2026-12-12
+2040,kth-smallest-product-of-two-sorted-arrays,Hard,Array|Binary Search,2026-12-12
+2042,check-if-numbers-are-ascending-in-a-sentence,Easy,String,2026-12-12
+2043,simple-bank-system,Medium,Array|Hash Table|Design|Simulation,2026-12-12
+2044,count-number-of-maximum-bitwise-or-subsets,Medium,Array|Backtracking|Bit Manipulation|Enumeration,2026-12-12
+2045,second-minimum-time-to-reach-destination,Hard,Breadth-First Search|Graph|Shortest Path,2026-12-12
+2047,number-of-valid-words-in-a-sentence,Easy,String,2026-12-12
+2048,next-greater-numerically-balanced-number,Medium,Hash Table|Math|Backtracking|Counting|Enumeration,2026-12-12
+2049,count-nodes-with-the-highest-score,Medium,Array|Tree|Depth-First Search|Binary Tree,2026-12-12
+2050,parallel-courses-iii,Hard,Array|Dynamic Programming|Graph|Topological Sort,2026-12-12
+2053,kth-distinct-string-in-an-array,Easy,Array|Hash Table|String|Counting,2026-12-12
+2054,two-best-non-overlapping-events,Medium,Array|Binary Search|Dynamic Programming|Sorting|Heap (Priority Queue),2026-12-12
+2055,plates-between-candles,Medium,Array|String|Binary Search|Prefix Sum,2026-12-12
+2056,number-of-valid-move-combinations-on-chessboard,Hard,Array|String|Backtracking|Simulation,2026-12-12
+2057,smallest-index-with-equal-value,Easy,Array,2026-12-12
+2058,find-the-minimum-and-maximum-number-of-nodes-between-critical-points,Medium,Linked List,2026-12-12
+2059,minimum-operations-to-convert-number,Medium,Array|Breadth-First Search,2026-12-12
+2060,check-if-an-original-string-exists-given-two-encoded-strings,Hard,String|Dynamic Programming,2026-12-12
+2062,count-vowel-substrings-of-a-string,Easy,Hash Table|String,2026-12-12
+2063,vowels-of-all-substrings,Medium,Math|String|Dynamic Programming|Combinatorics,2026-12-12
+2064,minimized-maximum-of-products-distributed-to-any-store,Medium,Array|Binary Search|Greedy,2026-12-12
+2065,maximum-path-quality-of-a-graph,Hard,Array|Backtracking|Graph,2026-12-12
+2068,check-whether-two-strings-are-almost-equivalent,Easy,Hash Table|String|Counting,2026-12-12
+2069,walking-robot-simulation-ii,Medium,Design|Simulation,2026-12-12
+2070,most-beautiful-item-for-each-query,Medium,Array|Binary Search|Sorting,2026-12-12
+2071,maximum-number-of-tasks-you-can-assign,Hard,Array|Binary Search|Greedy|Queue|Sorting|Monotonic Queue,2026-12-12
+2073,time-needed-to-buy-tickets,Easy,Array|Queue|Simulation,2026-12-12
+2074,reverse-nodes-in-even-length-groups,Medium,Linked List,2026-12-12
+2075,decode-the-slanted-ciphertext,Medium,String|Simulation,2026-12-12
+2076,process-restricted-friend-requests,Hard,Union Find|Graph,2026-12-12
+2078,two-furthest-houses-with-different-colors,Easy,Array|Greedy,2026-12-12
+2079,watering-plants,Medium,Array|Simulation,2026-12-12
+2080,range-frequency-queries,Medium,Array|Hash Table|Binary Search|Design|Segment Tree,2026-12-12
+2081,sum-of-k-mirror-numbers,Hard,Math|Enumeration,2026-12-12
+2085,count-common-words-with-one-occurrence,Easy,Array|Hash Table|String|Counting,2026-12-12
+2086,minimum-number-of-food-buckets-to-feed-the-hamsters,Medium,String|Dynamic Programming|Greedy,2026-12-12
+2087,minimum-cost-homecoming-of-a-robot-in-a-grid,Medium,Array|Greedy,2026-12-12
+2088,count-fertile-pyramids-in-a-land,Hard,Array|Dynamic Programming|Matrix,2026-12-12
+2089,find-target-indices-after-sorting-array,Easy,Array|Binary Search|Sorting,2026-12-12
+2090,k-radius-subarray-averages,Medium,Array|Sliding Window,2026-12-12
+2091,removing-minimum-and-maximum-from-array,Medium,Array|Greedy,2026-12-12
+2092,find-all-people-with-secret,Hard,Depth-First Search|Breadth-First Search|Union Find|Graph|Sorting,2026-12-12
+2094,finding-3-digit-even-numbers,Easy,Array|Hash Table|Sorting|Enumeration,2026-12-12
+2095,delete-the-middle-node-of-a-linked-list,Medium,Linked List|Two Pointers,2026-12-12
+2096,step-by-step-directions-from-a-binary-tree-node-to-another,Medium,String|Tree|Depth-First Search|Binary Tree,2026-12-12
+2097,valid-arrangement-of-pairs,Hard,Depth-First Search|Graph|Eulerian Circuit,2026-12-12
+2099,find-subsequence-of-length-k-with-the-largest-sum,Easy,Array|Hash Table|Sorting|Heap (Priority Queue),2026-12-12
+2100,find-good-days-to-rob-the-bank,Medium,Array|Dynamic Programming|Prefix Sum,2026-12-12
+2101,detonate-the-maximum-bombs,Medium,Array|Math|Depth-First Search|Breadth-First Search|Graph|Geometry,2026-12-12
+2102,sequentially-ordinal-rank-tracker,Hard,Design|Heap (Priority Queue)|Data Stream|Ordered Set,2026-12-12
+2103,rings-and-rods,Easy,Hash Table|String,2026-12-12
+2104,sum-of-subarray-ranges,Medium,Array|Stack|Monotonic Stack,2026-12-12
+2105,watering-plants-ii,Medium,Array|Two Pointers|Simulation,2026-12-12
+2106,maximum-fruits-harvested-after-at-most-k-steps,Hard,Array|Binary Search|Sliding Window|Prefix Sum,2026-12-12
+2108,find-first-palindromic-string-in-the-array,Easy,Array|Two Pointers|String,2026-12-12
+2109,adding-spaces-to-a-string,Medium,Array|Two Pointers|String|Simulation,2026-12-12
+2110,number-of-smooth-descent-periods-of-a-stock,Medium,Array|Math|Dynamic Programming,2026-12-12
+2111,minimum-operations-to-make-the-array-k-increasing,Hard,Array|Binary Search,2026-12-12
+2114,maximum-number-of-words-found-in-sentences,Easy,Array|String,2026-12-12
+2115,find-all-possible-recipes-from-given-supplies,Medium,Array|Hash Table|String|Graph|Topological Sort,2026-12-12
+2116,check-if-a-parentheses-string-can-be-valid,Medium,String|Stack|Greedy,2026-12-12
+2117,abbreviating-the-product-of-a-range,Hard,Math,2026-12-12
+2119,a-number-after-a-double-reversal,Easy,Math,2026-12-12
+2120,execution-of-all-suffix-instructions-staying-in-a-grid,Medium,String|Simulation,2026-12-12
+2121,intervals-between-identical-elements,Medium,Array|Hash Table|Prefix Sum,2026-12-12
+2122,recover-the-original-array,Hard,Array|Hash Table|Two Pointers|Sorting|Enumeration,2026-12-12
+2124,check-if-all-as-appears-before-all-bs,Easy,String,2026-12-12
+2125,number-of-laser-beams-in-a-bank,Medium,Array|Math|String|Matrix,2026-12-12
+2126,destroying-asteroids,Medium,Array|Greedy|Sorting,2026-12-12
+2127,maximum-employees-to-be-invited-to-a-meeting,Hard,Depth-First Search|Graph|Topological Sort,2026-12-12
+2129,capitalize-the-title,Easy,String,2026-12-12
+2130,maximum-twin-sum-of-a-linked-list,Medium,Linked List|Two Pointers|Stack,2026-12-12
+2131,longest-palindrome-by-concatenating-two-letter-words,Medium,Array|Hash Table|String|Greedy|Counting,2026-12-12
+2132,stamping-the-grid,Hard,Array|Greedy|Matrix|Prefix Sum,2026-12-12
+2133,check-if-every-row-and-column-contains-all-numbers,Easy,Array|Hash Table|Matrix,2026-12-12
+2134,minimum-swaps-to-group-all-1s-together-ii,Medium,Array|Sliding Window,2026-12-12
+2135,count-words-obtained-after-adding-a-letter,Medium,Array|Hash Table|String|Bit Manipulation|Sorting,2026-12-12
+2136,earliest-possible-day-of-full-bloom,Hard,Array|Greedy|Sorting,2026-12-12
+2138,divide-a-string-into-groups-of-size-k,Easy,String|Simulation,2026-12-12
+2139,minimum-moves-to-reach-target-score,Medium,Math|Greedy,2026-12-12
+2140,solving-questions-with-brainpower,Medium,Array|Dynamic Programming,2026-12-12
+2141,maximum-running-time-of-n-computers,Hard,Array|Binary Search|Greedy|Sorting,2026-12-12
+2144,minimum-cost-of-buying-candies-with-discount,Easy,Array|Greedy|Sorting,2026-12-12
+2145,count-the-hidden-sequences,Medium,Array|Prefix Sum,2026-12-12
+2146,k-highest-ranked-items-within-a-price-range,Medium,Array|Breadth-First Search|Sorting|Heap (Priority Queue)|Matrix,2026-12-12
+2147,number-of-ways-to-divide-a-long-corridor,Hard,Math|String|Dynamic Programming,2026-12-12
+2148,count-elements-with-strictly-smaller-and-greater-elements,Easy,Array|Sorting|Counting,2026-12-12
+2149,rearrange-array-elements-by-sign,Medium,Array|Two Pointers|Simulation,2026-12-12
+2150,find-all-lonely-numbers-in-the-array,Medium,Array|Hash Table|Counting,2026-12-12
+2151,maximum-good-people-based-on-statements,Hard,Array|Backtracking|Bit Manipulation|Enumeration,2026-12-12
+2154,keep-multiplying-found-values-by-two,Easy,Array|Hash Table|Sorting|Simulation,2026-12-12
+2155,all-divisions-with-the-highest-score-of-a-binary-array,Medium,Array,2026-12-12
+2156,find-substring-with-given-hash-value,Hard,String|Sliding Window|Rolling Hash|Hash Function,2026-12-12
+2157,groups-of-strings,Hard,String|Bit Manipulation|Union Find,2026-12-12
+2160,minimum-sum-of-four-digit-number-after-splitting-digits,Easy,Math|Greedy|Sorting,2026-12-12
+2161,partition-array-according-to-given-pivot,Medium,Array|Two Pointers|Simulation,2026-12-12
+2162,minimum-cost-to-set-cooking-time,Medium,Math|Enumeration,2026-12-12
+2163,minimum-difference-in-sums-after-removal-of-elements,Hard,Array|Dynamic Programming|Heap (Priority Queue),2026-12-12
+2164,sort-even-and-odd-indices-independently,Easy,Array|Sorting,2026-12-12
+2165,smallest-value-of-the-rearranged-number,Medium,Math|Sorting,2026-12-12
+2166,design-bitset,Medium,Array|Hash Table|String|Design,2026-12-12
+2167,minimum-time-to-remove-all-cars-containing-illegal-goods,Hard,String|Dynamic Programming,2026-12-12
+2169,count-operations-to-obtain-zero,Easy,Math|Simulation,2026-12-12
+2170,minimum-operations-to-make-the-array-alternating,Medium,Array|Hash Table|Greedy|Counting,2026-12-12
+2171,removing-minimum-number-of-magic-beans,Medium,Array|Greedy|Sorting|Enumeration|Prefix Sum,2026-12-12
+2172,maximum-and-sum-of-array,Hard,Array|Dynamic Programming|Bit Manipulation|Bitmask,2026-12-12
+2176,count-equal-and-divisible-pairs-in-an-array,Easy,Array,2026-12-12
+2177,find-three-consecutive-integers-that-sum-to-a-given-number,Medium,Math|Simulation,2026-12-12
+2178,maximum-split-of-positive-even-integers,Medium,Math|Backtracking|Greedy,2026-12-12
+2179,count-good-triplets-in-an-array,Hard,Array|Binary Search|Divide and Conquer|Binary Indexed Tree|Segment Tree|Merge Sort|Ordered Set,2026-12-12
+2180,count-integers-with-even-digit-sum,Easy,Math|Simulation,2026-12-12
+2181,merge-nodes-in-between-zeros,Medium,Linked List|Simulation,2026-12-12
+2182,construct-string-with-repeat-limit,Medium,Hash Table|String|Greedy|Heap (Priority Queue)|Counting,2026-12-12
+2183,count-array-pairs-divisible-by-k,Hard,Array|Math|Number Theory,2026-12-12
+2185,counting-words-with-a-given-prefix,Easy,Array|String|String Matching,2026-12-12
+2186,minimum-number-of-steps-to-make-two-strings-anagram-ii,Medium,Hash Table|String|Counting,2026-12-12
+2187,minimum-time-to-complete-trips,Medium,Array|Binary Search,2026-12-12
+2188,minimum-time-to-finish-the-race,Hard,Array|Dynamic Programming,2026-12-12
+2190,most-frequent-number-following-key-in-an-array,Easy,Array|Hash Table|Counting,2026-12-12
+2191,sort-the-jumbled-numbers,Medium,Array|Sorting,2026-12-12
+2192,all-ancestors-of-a-node-in-a-directed-acyclic-graph,Medium,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2026-12-12
+2193,minimum-number-of-moves-to-make-palindrome,Hard,Two Pointers|String|Greedy|Binary Indexed Tree,2026-12-12
+2194,cells-in-a-range-on-an-excel-sheet,Easy,String,2026-12-12
+2195,append-k-integers-with-minimal-sum,Medium,Array|Math|Greedy|Sorting,2026-12-12
+2196,create-binary-tree-from-descriptions,Medium,Array|Hash Table|Tree|Binary Tree,2026-12-12
+2197,replace-non-coprime-numbers-in-array,Hard,Array|Math|Stack|Number Theory,2026-12-12
+2200,find-all-k-distant-indices-in-an-array,Easy,Array|Two Pointers,2026-12-12
+2201,count-artifacts-that-can-be-extracted,Medium,Array|Hash Table|Simulation,2026-12-12
+2202,maximize-the-topmost-element-after-k-moves,Medium,Array|Greedy,2026-12-12
+2203,minimum-weighted-subgraph-with-the-required-paths,Hard,Graph|Shortest Path,2026-12-12
+2206,divide-array-into-equal-pairs,Easy,Array|Hash Table|Bit Manipulation|Counting,2026-12-12
+2207,maximize-number-of-subsequences-in-a-string,Medium,String|Greedy|Prefix Sum,2026-12-12
+2208,minimum-operations-to-halve-array-sum,Medium,Array|Greedy|Heap (Priority Queue),2026-12-12
+2209,minimum-white-tiles-after-covering-with-carpets,Hard,String|Dynamic Programming|Prefix Sum,2026-12-12
+2210,count-hills-and-valleys-in-an-array,Easy,Array,2026-12-12
+2211,count-collisions-on-a-road,Medium,String|Stack|Simulation,2026-12-12
+2212,maximum-points-in-an-archery-competition,Medium,Array|Backtracking|Bit Manipulation|Enumeration,2026-12-12
+2213,longest-substring-of-one-repeating-character,Hard,Array|String|Segment Tree|Ordered Set,2026-12-12
+2215,find-the-difference-of-two-arrays,Easy,Array|Hash Table,2026-12-12
+2216,minimum-deletions-to-make-array-beautiful,Medium,Array|Stack|Greedy,2026-12-12
+2217,find-palindrome-with-fixed-length,Medium,Array|Math,2026-12-12
+2218,maximum-value-of-k-coins-from-piles,Hard,Array|Dynamic Programming|Prefix Sum,2026-12-12
+2220,minimum-bit-flips-to-convert-number,Easy,Bit Manipulation,2026-12-12
+2221,find-triangular-sum-of-an-array,Medium,Array|Math|Simulation|Combinatorics,2026-12-12
+2222,number-of-ways-to-select-buildings,Medium,String|Dynamic Programming|Prefix Sum,2026-12-12
+2223,sum-of-scores-of-built-strings,Hard,String|Binary Search|Rolling Hash|Suffix Array|String Matching|Hash Function,2026-12-12
+2224,minimum-number-of-operations-to-convert-time,Easy,String|Greedy,2026-12-12
+2225,find-players-with-zero-or-one-losses,Medium,Array|Hash Table|Sorting|Counting,2026-12-12
+2226,maximum-candies-allocated-to-k-children,Medium,Array|Binary Search,2026-12-12
+2227,encrypt-and-decrypt-strings,Hard,Array|Hash Table|String|Design|Trie,2026-12-12
+2231,largest-number-after-digit-swaps-by-parity,Easy,Sorting|Heap (Priority Queue),2026-12-12
+2232,minimize-result-by-adding-parentheses-to-expression,Medium,String|Enumeration,2026-12-12
+2233,maximum-product-after-k-increments,Medium,Array|Greedy|Heap (Priority Queue),2026-12-12
+2234,maximum-total-beauty-of-the-gardens,Hard,Array|Two Pointers|Binary Search|Greedy|Sorting|Enumeration|Prefix Sum,2026-12-12
+2235,add-two-integers,Easy,Math,2026-12-12
+2236,root-equals-sum-of-children,Easy,Tree|Binary Tree,2026-12-12
+2239,find-closest-number-to-zero,Easy,Array,2026-12-12
+2240,number-of-ways-to-buy-pens-and-pencils,Medium,Math|Enumeration,2026-12-12
+2241,design-an-atm-machine,Medium,Array|Greedy|Design,2026-12-12
+2242,maximum-score-of-a-node-sequence,Hard,Array|Graph|Sorting|Enumeration,2026-12-12
+2243,calculate-digit-sum-of-a-string,Easy,String|Simulation,2026-12-12
+2244,minimum-rounds-to-complete-all-tasks,Medium,Array|Hash Table|Greedy|Counting,2026-12-12
+2245,maximum-trailing-zeros-in-a-cornered-path,Medium,Array|Matrix|Prefix Sum,2026-12-12
+2246,longest-path-with-different-adjacent-characters,Hard,Array|String|Tree|Depth-First Search|Graph|Topological Sort,2026-12-12
+2248,intersection-of-multiple-arrays,Easy,Array|Hash Table|Sorting|Counting,2026-12-12
+2249,count-lattice-points-inside-a-circle,Medium,Array|Hash Table|Math|Geometry|Enumeration,2026-12-12
+2250,count-number-of-rectangles-containing-each-point,Medium,Array|Hash Table|Binary Search|Binary Indexed Tree|Sorting,2026-12-12
+2251,number-of-flowers-in-full-bloom,Hard,Array|Hash Table|Binary Search|Sorting|Prefix Sum|Ordered Set,2026-12-12
+2255,count-prefixes-of-a-given-string,Easy,Array|String,2026-12-12
+2256,minimum-average-difference,Medium,Array|Prefix Sum,2026-12-12
+2257,count-unguarded-cells-in-the-grid,Medium,Array|Matrix|Simulation,2026-12-12
+2258,escape-the-spreading-fire,Hard,Array|Binary Search|Breadth-First Search|Matrix,2026-12-12
+2259,remove-digit-from-number-to-maximize-result,Easy,String|Greedy|Enumeration,2026-12-12
+2260,minimum-consecutive-cards-to-pick-up,Medium,Array|Hash Table|Sliding Window,2026-12-12
+2261,k-divisible-elements-subarrays,Medium,Array|Hash Table|Trie|Rolling Hash|Hash Function|Enumeration,2026-12-12
+2262,total-appeal-of-a-string,Hard,Hash Table|String|Dynamic Programming,2026-12-12
+2264,largest-3-same-digit-number-in-string,Easy,String,2026-12-12
+2265,count-nodes-equal-to-average-of-subtree,Medium,Tree|Depth-First Search|Binary Tree,2026-12-12
+2266,count-number-of-texts,Medium,Hash Table|Math|String|Dynamic Programming,2026-12-12
+2267,check-if-there-is-a-valid-parentheses-string-path,Hard,Array|Dynamic Programming|Matrix,2026-12-12
+2269,find-the-k-beauty-of-a-number,Easy,Math|String|Sliding Window,2026-12-12
+2270,number-of-ways-to-split-array,Medium,Array|Prefix Sum,2026-12-12
+2271,maximum-white-tiles-covered-by-a-carpet,Medium,Array|Binary Search|Greedy|Sliding Window|Sorting|Prefix Sum,2026-12-12
+2272,substring-with-largest-variance,Hard,Array|Dynamic Programming,2026-12-12
+2273,find-resultant-array-after-removing-anagrams,Easy,Array|Hash Table|String|Sorting,2026-12-12
+2274,maximum-consecutive-floors-without-special-floors,Medium,Array|Sorting,2026-12-12
+2275,largest-combination-with-bitwise-and-greater-than-zero,Medium,Array|Hash Table|Bit Manipulation|Counting,2026-12-12
+2276,count-integers-in-intervals,Hard,Design|Segment Tree|Ordered Set,2026-12-12
+2278,percentage-of-letter-in-string,Easy,String,2026-12-12
+2279,maximum-bags-with-full-capacity-of-rocks,Medium,Array|Greedy|Sorting,2026-12-12
+2280,minimum-lines-to-represent-a-line-chart,Medium,Array|Math|Geometry|Sorting|Number Theory,2026-12-12
+2281,sum-of-total-strength-of-wizards,Hard,Array|Stack|Monotonic Stack|Prefix Sum,2026-12-12
+2283,check-if-number-has-equal-digit-count-and-digit-value,Easy,Hash Table|String|Counting,2026-12-12
+2284,sender-with-largest-word-count,Medium,Array|Hash Table|String|Counting,2026-12-12
+2285,maximum-total-importance-of-roads,Medium,Greedy|Graph|Sorting|Heap (Priority Queue),2026-12-12
+2286,booking-concert-tickets-in-groups,Hard,Binary Search|Design|Binary Indexed Tree|Segment Tree,2026-12-12
+2287,rearrange-characters-to-make-target-string,Easy,Hash Table|String|Counting,2026-12-12
+2288,apply-discount-to-prices,Medium,String,2026-12-12
+2289,steps-to-make-array-non-decreasing,Medium,Array|Linked List|Stack|Monotonic Stack,2026-12-12
+2290,minimum-obstacle-removal-to-reach-corner,Hard,Array|Breadth-First Search|Graph|Heap (Priority Queue)|Matrix|Shortest Path,2026-12-12
+2293,min-max-game,Easy,Array|Simulation,2026-12-12
+2294,partition-array-such-that-maximum-difference-is-k,Medium,Array|Greedy|Sorting,2026-12-12
+2295,replace-elements-in-an-array,Medium,Array|Hash Table|Simulation,2026-12-12
+2296,design-a-text-editor,Hard,Linked List|String|Stack|Design|Simulation|Doubly-Linked List,2026-12-12
+2299,strong-password-checker-ii,Easy,String,2026-12-12
+2300,successful-pairs-of-spells-and-potions,Medium,Array|Two Pointers|Binary Search|Sorting,2026-12-12
+2301,match-substring-after-replacement,Hard,Array|Hash Table|String|String Matching,2026-12-12
+2302,count-subarrays-with-score-less-than-k,Hard,Array|Binary Search|Sliding Window|Prefix Sum,2026-12-12
+2303,calculate-amount-paid-in-taxes,Easy,Array|Simulation,2026-12-12
+2304,minimum-path-cost-in-a-grid,Medium,Array|Dynamic Programming|Matrix,2026-12-12
+2305,fair-distribution-of-cookies,Medium,Array|Dynamic Programming|Backtracking|Bit Manipulation|Bitmask,2026-12-12
+2306,naming-a-company,Hard,Array|Hash Table|String|Bit Manipulation|Enumeration,2026-12-12
+2309,greatest-english-letter-in-upper-and-lower-case,Easy,Hash Table|String|Enumeration,2026-12-12
+2310,sum-of-numbers-with-units-digit-k,Medium,Math|Dynamic Programming|Greedy|Enumeration,2026-12-12
+2311,longest-binary-subsequence-less-than-or-equal-to-k,Medium,String|Dynamic Programming|Greedy|Memoization,2026-12-12
+2312,selling-pieces-of-wood,Hard,Array|Dynamic Programming|Memoization,2026-12-12
+2315,count-asterisks,Easy,String,2026-12-12
+2316,count-unreachable-pairs-of-nodes-in-an-undirected-graph,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-12
+2317,maximum-xor-after-operations,Medium,Array|Math|Bit Manipulation,2026-12-12
+2318,number-of-distinct-roll-sequences,Hard,Dynamic Programming|Memoization,2026-12-12
+2319,check-if-matrix-is-x-matrix,Easy,Array|Matrix,2026-12-12
+2320,count-number-of-ways-to-place-houses,Medium,Dynamic Programming,2026-12-12
+2321,maximum-score-of-spliced-array,Hard,Array|Dynamic Programming,2026-12-12
+2322,minimum-score-after-removals-on-a-tree,Hard,Array|Bit Manipulation|Tree|Depth-First Search,2026-12-12
+2325,decode-the-message,Easy,Hash Table|String,2026-12-12
+2326,spiral-matrix-iv,Medium,Array|Linked List|Matrix|Simulation,2026-12-12
+2327,number-of-people-aware-of-a-secret,Medium,Dynamic Programming|Queue|Simulation,2026-12-12
+2328,number-of-increasing-paths-in-a-grid,Hard,Array|Dynamic Programming|Depth-First Search|Breadth-First Search|Graph|Topological Sort|Memoization|Matrix,2026-12-12
+2331,evaluate-boolean-binary-tree,Easy,Tree|Depth-First Search|Binary Tree,2026-12-12
+2332,the-latest-time-to-catch-a-bus,Medium,Array|Two Pointers|Binary Search|Sorting,2026-12-12
+2333,minimum-sum-of-squared-difference,Medium,Array|Binary Search|Greedy|Sorting|Heap (Priority Queue),2026-12-12
+2334,subarray-with-elements-greater-than-varying-threshold,Hard,Array|Stack|Union Find|Monotonic Stack,2026-12-12
+2335,minimum-amount-of-time-to-fill-cups,Easy,Array|Greedy|Sorting|Heap (Priority Queue),2026-12-12
+2336,smallest-number-in-infinite-set,Medium,Hash Table|Design|Heap (Priority Queue)|Ordered Set,2026-12-12
+2337,move-pieces-to-obtain-a-string,Medium,Two Pointers|String,2026-12-12
+2338,count-the-number-of-ideal-arrays,Hard,Math|Dynamic Programming|Combinatorics|Number Theory,2026-12-12
+2341,maximum-number-of-pairs-in-array,Easy,Array|Hash Table|Counting,2026-12-12
+2342,max-sum-of-a-pair-with-equal-sum-of-digits,Medium,Array|Hash Table|Sorting|Heap (Priority Queue),2026-12-12
+2343,query-kth-smallest-trimmed-number,Medium,Array|String|Divide and Conquer|Sorting|Heap (Priority Queue)|Radix Sort|Quickselect,2026-12-12
+2344,minimum-deletions-to-make-array-divisible,Hard,Array|Math|Sorting|Heap (Priority Queue)|Number Theory,2026-12-12
+2347,best-poker-hand,Easy,Array|Hash Table|Counting,2026-12-12
+2348,number-of-zero-filled-subarrays,Medium,Array|Math,2026-12-12
+2349,design-a-number-container-system,Medium,Hash Table|Design|Heap (Priority Queue)|Ordered Set,2026-12-12
+2350,shortest-impossible-sequence-of-rolls,Hard,Array|Hash Table|Greedy,2026-12-12
+2351,first-letter-to-appear-twice,Easy,Hash Table|String|Bit Manipulation|Counting,2026-12-12
+2352,equal-row-and-column-pairs,Medium,Array|Hash Table|Matrix|Simulation,2026-12-12
+2353,design-a-food-rating-system,Medium,Array|Hash Table|String|Design|Heap (Priority Queue)|Ordered Set,2026-12-12
+2354,number-of-excellent-pairs,Hard,Array|Hash Table|Binary Search|Bit Manipulation,2026-12-12
+2357,make-array-zero-by-subtracting-equal-amounts,Easy,Array|Hash Table|Greedy|Sorting|Heap (Priority Queue)|Simulation,2026-12-12
+2358,maximum-number-of-groups-entering-a-competition,Medium,Array|Math|Binary Search|Greedy,2026-12-12
+2359,find-closest-node-to-given-two-nodes,Medium,Depth-First Search|Graph,2023-01-26
+2360,longest-cycle-in-a-graph,Hard,Depth-First Search|Breadth-First Search|Graph|Topological Sort,2026-12-12
+2363,merge-similar-items,Easy,Array|Hash Table|Sorting|Ordered Set,2026-12-12
+2364,count-number-of-bad-pairs,Medium,Array|Hash Table|Math|Counting,2026-12-12
+2365,task-scheduler-ii,Medium,Array|Hash Table|Simulation,2026-12-12
+2366,minimum-replacements-to-sort-the-array,Hard,Array|Math|Greedy,2026-12-12
+2367,number-of-arithmetic-triplets,Easy,Array|Hash Table|Two Pointers|Enumeration,2026-12-12
+2368,reachable-nodes-with-restrictions,Medium,Array|Hash Table|Tree|Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-12
+2369,check-if-there-is-a-valid-partition-for-the-array,Medium,Array|Dynamic Programming,2026-12-12
+2370,longest-ideal-subsequence,Medium,Hash Table|String|Dynamic Programming,2026-12-12
+2373,largest-local-values-in-a-matrix,Easy,Array|Matrix,2026-12-12
+2374,node-with-highest-edge-score,Medium,Hash Table|Graph,2026-12-12
+2375,construct-smallest-number-from-di-string,Medium,String|Backtracking|Stack|Greedy,2026-12-12
+2376,count-special-integers,Hard,Math|Dynamic Programming,2026-12-12
+2379,minimum-recolors-to-get-k-consecutive-black-blocks,Easy,String|Sliding Window,2026-12-12
+2380,time-needed-to-rearrange-a-binary-string,Medium,String|Dynamic Programming|Simulation,2026-12-12
+2381,shifting-letters-ii,Medium,Array|String|Prefix Sum,2026-12-12
+2382,maximum-segment-sum-after-removals,Hard,Array|Union Find|Prefix Sum|Ordered Set,2026-12-12
+2383,minimum-hours-of-training-to-win-a-competition,Easy,Array|Greedy,2026-12-12
+2384,largest-palindromic-number,Medium,Hash Table|String|Greedy|Counting,2026-12-12
+2385,amount-of-time-for-binary-tree-to-be-infected,Medium,Hash Table|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-12
+2386,find-the-k-sum-of-an-array,Hard,Array|Sorting|Heap (Priority Queue),2026-12-12
+2389,longest-subsequence-with-limited-sum,Easy,Array|Binary Search|Greedy|Sorting|Prefix Sum,2026-12-12
+2390,removing-stars-from-a-string,Medium,String|Stack|Simulation,2026-12-12
+2391,minimum-amount-of-time-to-collect-garbage,Medium,Array|String|Prefix Sum,2026-12-12
+2392,build-a-matrix-with-conditions,Hard,Array|Graph|Topological Sort|Matrix,2026-12-12
+2395,find-subarrays-with-equal-sum,Easy,Array|Hash Table,2026-12-12
+2396,strictly-palindromic-number,Medium,Math|Two Pointers|Brainteaser,2026-12-12
+2397,maximum-rows-covered-by-columns,Medium,Array|Backtracking|Bit Manipulation|Matrix|Enumeration,2026-12-12
+2398,maximum-number-of-robots-within-budget,Hard,Array|Binary Search|Queue|Sliding Window|Heap (Priority Queue)|Prefix Sum|Monotonic Queue,2026-12-12
+2399,check-distances-between-same-letters,Easy,Array|Hash Table|String,2026-12-12
+2400,number-of-ways-to-reach-a-position-after-exactly-k-steps,Medium,Math|Dynamic Programming|Combinatorics,2026-12-12
+2401,longest-nice-subarray,Medium,Array|Bit Manipulation|Sliding Window,2026-12-12
+2402,meeting-rooms-iii,Hard,Array|Hash Table|Sorting|Heap (Priority Queue)|Simulation,2026-12-12
+2404,most-frequent-even-element,Easy,Array|Hash Table|Counting,2026-12-12
+2405,optimal-partition-of-string,Medium,Hash Table|String|Greedy,2026-12-12
+2406,divide-intervals-into-minimum-number-of-groups,Medium,Array|Two Pointers|Greedy|Sorting|Heap (Priority Queue)|Prefix Sum,2026-12-12
+2407,longest-increasing-subsequence-ii,Hard,Array|Divide and Conquer|Dynamic Programming|Binary Indexed Tree|Segment Tree|Queue|Monotonic Queue,2026-12-12
+2408,design-sql,Medium,Array|Hash Table|String|Design,2026-12-12
+2409,count-days-spent-together,Easy,Math|String,2026-12-12
+2410,maximum-matching-of-players-with-trainers,Medium,Array|Two Pointers|Greedy|Sorting,2026-12-12
+2411,smallest-subarrays-with-maximum-bitwise-or,Medium,Array|Binary Search|Bit Manipulation|Sliding Window,2026-12-12
+2412,minimum-money-required-before-transactions,Hard,Array|Greedy|Sorting,2026-12-12
+2413,smallest-even-multiple,Easy,Math|Number Theory,2026-12-12
+2414,length-of-the-longest-alphabetical-continuous-substring,Medium,String,2026-12-12
+2415,reverse-odd-levels-of-binary-tree,Medium,Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-12
+2416,sum-of-prefix-scores-of-strings,Hard,Array|String|Trie|Counting,2026-12-12
+2418,sort-the-people,Easy,Array|Hash Table|String|Sorting,2026-12-12
+2419,longest-subarray-with-maximum-bitwise-and,Medium,Array|Bit Manipulation|Brainteaser,2026-12-12
+2420,find-all-good-indices,Medium,Array|Dynamic Programming|Prefix Sum,2026-12-12
+2421,number-of-good-paths,Hard,Array|Hash Table|Tree|Union Find|Graph|Sorting,2026-12-12
+2423,remove-letter-to-equalize-frequency,Easy,Hash Table|String|Counting,2026-12-12
+2424,longest-uploaded-prefix,Medium,Binary Search|Union Find|Design|Binary Indexed Tree|Segment Tree|Heap (Priority Queue)|Ordered Set,2026-12-12
+2425,bitwise-xor-of-all-pairings,Medium,Array|Bit Manipulation|Brainteaser,2026-12-12
+2426,number-of-pairs-satisfying-inequality,Hard,Array|Binary Search|Divide and Conquer|Binary Indexed Tree|Segment Tree|Merge Sort|Ordered Set,2026-12-12
+2427,number-of-common-factors,Easy,Math|Enumeration|Number Theory,2026-12-12
+2428,maximum-sum-of-an-hourglass,Medium,Array|Matrix|Prefix Sum,2026-12-12
+2429,minimize-xor,Medium,Greedy|Bit Manipulation,2026-12-12
+2430,maximum-deletions-on-a-string,Hard,String|Dynamic Programming|Rolling Hash|String Matching|Hash Function,2026-12-12
+2432,the-employee-that-worked-on-the-longest-task,Easy,Array,2026-12-12
+2433,find-the-original-array-of-prefix-xor,Medium,Array|Bit Manipulation,2026-12-12
+2434,using-a-robot-to-print-the-lexicographically-smallest-string,Medium,Hash Table|String|Stack|Greedy,2026-12-12
+2435,paths-in-matrix-whose-sum-is-divisible-by-k,Hard,Array|Dynamic Programming|Matrix,2026-12-12
+2437,number-of-valid-clock-times,Easy,String|Enumeration,2026-12-12
+2438,range-product-queries-of-powers,Medium,Array|Bit Manipulation|Prefix Sum,2026-12-12
+2439,minimize-maximum-of-array,Medium,Array|Binary Search|Dynamic Programming|Greedy|Prefix Sum,2026-12-12
+2440,create-components-with-same-value,Hard,Array|Math|Tree|Depth-First Search|Enumeration,2026-12-12
+2441,largest-positive-integer-that-exists-with-its-negative,Easy,Array|Hash Table|Two Pointers|Sorting,2026-12-12
+2442,count-number-of-distinct-integers-after-reverse-operations,Medium,Array|Hash Table|Math|Counting,2026-12-12
+2443,sum-of-number-and-its-reverse,Medium,Math|Enumeration,2026-12-12
+2444,count-subarrays-with-fixed-bounds,Hard,Array|Queue|Sliding Window|Monotonic Queue,2026-12-12
+2446,determine-if-two-events-have-conflict,Easy,Array|String,2026-12-12
+2447,number-of-subarrays-with-gcd-equal-to-k,Medium,Array|Math|Number Theory,2026-12-12
+2448,minimum-cost-to-make-array-equal,Hard,Array|Binary Search|Greedy|Sorting|Prefix Sum,2026-12-12
+2449,minimum-number-of-operations-to-make-arrays-similar,Hard,Array|Greedy|Sorting,2026-12-12
+2451,odd-string-difference,Easy,Array|Hash Table|String,2026-12-12
+2452,words-within-two-edits-of-dictionary,Medium,Array|String|Trie,2026-12-12
+2453,destroy-sequential-targets,Medium,Array|Hash Table|Counting,2026-12-12
+2454,next-greater-element-iv,Hard,Array|Binary Search|Stack|Sorting|Heap (Priority Queue)|Monotonic Stack,2026-12-12
+2455,average-value-of-even-numbers-that-are-divisible-by-three,Easy,Array|Math,2026-12-12
+2456,most-popular-video-creator,Medium,Array|Hash Table|String|Sorting|Heap (Priority Queue),2026-12-12
+2457,minimum-addition-to-make-integer-beautiful,Medium,Math|Greedy,2026-12-12
+2458,height-of-binary-tree-after-subtree-removal-queries,Hard,Array|Tree|Depth-First Search|Breadth-First Search|Binary Tree,2026-12-12
+2460,apply-operations-to-an-array,Easy,Array|Two Pointers|Simulation,2026-12-12
+2461,maximum-sum-of-distinct-subarrays-with-length-k,Medium,Array|Hash Table|Sliding Window,2026-12-12
+2462,total-cost-to-hire-k-workers,Medium,Array|Two Pointers|Heap (Priority Queue)|Simulation,2026-12-12
+2463,minimum-total-distance-traveled,Hard,Array|Dynamic Programming|Sorting,2026-12-12
+2465,number-of-distinct-averages,Easy,Array|Hash Table|Two Pointers|Sorting,2026-12-12
+2466,count-ways-to-build-good-strings,Medium,Dynamic Programming,2026-12-12
+2467,most-profitable-path-in-a-tree,Medium,Array|Tree|Depth-First Search|Breadth-First Search|Graph,2026-12-12
+2468,split-message-based-on-limit,Hard,String|Binary Search|Enumeration,2026-12-12
+2469,convert-the-temperature,Easy,Math,2026-12-12
+2470,number-of-subarrays-with-lcm-equal-to-k,Medium,Array|Math|Number Theory,2026-12-12
+2471,minimum-number-of-operations-to-sort-a-binary-tree-by-level,Medium,Tree|Breadth-First Search|Binary Tree,2026-12-12
+2472,maximum-number-of-non-overlapping-palindrome-substrings,Hard,Two Pointers|String|Dynamic Programming|Greedy,2026-12-12
+2475,number-of-unequal-triplets-in-array,Easy,Array|Hash Table|Sorting,2026-12-12
+2476,closest-nodes-queries-in-a-binary-search-tree,Medium,Array|Binary Search|Tree|Depth-First Search|Binary Search Tree|Binary Tree,2026-12-12
+2477,minimum-fuel-cost-to-report-to-the-capital,Medium,Tree|Depth-First Search|Breadth-First Search|Graph,2026-12-12
+2478,number-of-beautiful-partitions,Hard,String|Dynamic Programming,2026-12-12
+2481,minimum-cuts-to-divide-a-circle,Easy,Math|Geometry,2026-12-12
+2482,difference-between-ones-and-zeros-in-row-and-column,Medium,Array|Matrix|Simulation,2026-12-12
+2483,minimum-penalty-for-a-shop,Medium,String|Prefix Sum,2026-12-12
+2484,count-palindromic-subsequences,Hard,String|Dynamic Programming,2026-12-12
+2485,find-the-pivot-integer,Easy,Math|Prefix Sum,2026-12-12
+2486,append-characters-to-string-to-make-subsequence,Medium,Two Pointers|String|Greedy,2026-12-12
+2487,remove-nodes-from-linked-list,Medium,Linked List|Stack|Recursion|Monotonic Stack,2026-12-12
+2488,count-subarrays-with-median-k,Hard,Array|Hash Table|Prefix Sum,2026-12-12
+2490,circular-sentence,Easy,String,2026-12-12
+2491,divide-players-into-teams-of-equal-skill,Medium,Array|Hash Table|Two Pointers|Sorting,2026-12-12
+2492,minimum-score-of-a-path-between-two-cities,Medium,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-12
+2493,divide-nodes-into-the-maximum-number-of-groups,Hard,Depth-First Search|Breadth-First Search|Union Find|Graph,2026-12-12
+2496,maximum-value-of-a-string-in-an-array,Easy,Array|String,2026-12-12
+2497,maximum-star-sum-of-a-graph,Medium,Array|Greedy|Graph|Sorting|Heap (Priority Queue),2026-12-12
+2498,frog-jump-ii,Medium,Array|Binary Search|Greedy,2026-12-12
+2499,minimum-total-cost-to-make-arrays-unequal,Hard,Array|Hash Table|Greedy|Counting,2026-12-12
+2500,delete-greatest-value-in-each-row,Easy,Array|Sorting|Heap (Priority Queue)|Matrix|Simulation,2026-12-12
+2501,longest-square-streak-in-an-array,Medium,Array|Hash Table|Binary Search|Dynamic Programming|Sorting,2026-12-12
+2502,design-memory-allocator,Medium,Array|Hash Table|Design|Simulation,2026-12-12
+2503,maximum-number-of-points-from-grid-queries,Hard,Array|Two Pointers|Breadth-First Search|Union Find|Sorting|Heap (Priority Queue)|Matrix,2026-12-12
+2506,count-pairs-of-similar-strings,Easy,Array|Hash Table|String|Bit Manipulation|Counting,2026-12-12
+2507,smallest-value-after-replacing-with-sum-of-prime-factors,Medium,Math|Simulation|Number Theory,2026-12-12
+2508,add-edges-to-make-degrees-of-all-nodes-even,Hard,Hash Table|Graph,2026-12-12
+2509,cycle-length-queries-in-a-tree,Hard,Array|Tree|Binary Tree,2026-12-12
+2511,maximum-enemy-forts-that-can-be-captured,Easy,Array|Two Pointers,2026-12-12
+2512,reward-top-k-students,Medium,Array|Hash Table|String|Sorting|Heap (Priority Queue),2026-12-12
+2513,minimize-the-maximum-of-two-arrays,Medium,Math|Binary Search|Number Theory,2026-12-12
+2514,count-anagrams,Hard,Hash Table|Math|String|Combinatorics|Counting,2026-12-12
+2515,shortest-distance-to-target-string-in-a-circular-array,Easy,Array|String,2026-12-12
+2516,take-k-of-each-character-from-left-and-right,Medium,Hash Table|String|Sliding Window,2026-12-12
+2517,maximum-tastiness-of-candy-basket,Medium,Array|Binary Search|Greedy|Sorting,2026-12-12
+2518,number-of-great-partitions,Hard,Array|Dynamic Programming,2026-12-12
+2520,count-the-digits-that-divide-a-number,Easy,Math,2023-01-11
+2521,distinct-prime-factors-of-product-of-array,Medium,Array|Hash Table|Math|Number Theory,2026-12-12
+2522,partition-string-into-substrings-with-values-at-most-k,Medium,String|Dynamic Programming|Greedy,2026-12-12
+2523,closest-prime-numbers-in-range,Medium,Math|Number Theory,2026-12-12
+2525,categorize-box-according-to-criteria,Easy,Math,2023-01-10
+2526,find-consecutive-integers-from-a-data-stream,Medium,Hash Table|Design|Queue|Counting|Data Stream,2026-12-12
+2527,find-xor-beauty-of-array,Medium,Array|Math|Bit Manipulation,2026-12-12
+2528,maximize-the-minimum-powered-city,Hard,Array|Binary Search|Greedy|Queue|Sliding Window|Prefix Sum,2026-12-12
+2529,maximum-count-of-positive-integer-and-negative-integer,Easy,Array|Binary Search|Counting,2023-01-09
+2530,maximal-score-after-applying-k-operations,Medium,Array|Greedy|Heap (Priority Queue),2023-01-09
+2531,make-number-of-distinct-characters-equal,Medium,Hash Table|String|Counting,2026-12-12
+2532,time-to-cross-a-bridge,Hard,Array|Heap (Priority Queue)|Simulation,2026-12-12
+2610,convert-an-array-into-a-2d-array-with-conditions,Medium,Array|Hash Table,2023-04-06

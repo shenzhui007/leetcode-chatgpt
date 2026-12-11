@@ -9,7 +9,7 @@
 | [1865. Finding Pairs With a Certain Sum](https://leetcode.com/problems/finding-pairs-with-a-certain-sum/) | Medium | Frequency counters with incremental updates to second array | O(u1) count; O(1) add | O(n+m) |
 | [1866. Number of Ways to Rearrange Sticks With K Sticks Visible](https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard | Unsigned Stirling recurrence with rolling DP | O(nk) | O(k) |
 | [1869. Longer Contiguous Segments of Ones than Zeros](https://leetcode.com/problems/longer-contiguous-segments-of-ones-than-zeros/) | Easy | Compare maximal one and zero runs | O(n) | O(n) |
-| [1870. Minimum Speed to Arrive on Time](https://leetcode.com/problems/minimum-speed-to-arrive-on-time/) | Medium | Binary search speed with exact hundredth-hour arithmetic | O(n log 10^7) | O(1) |
+| [1870. Minimum Speed to Arrive on Time](https://leetcode.com/problems/minimum-speed-to-arrive-on-time/) | Medium | Binary search speed with exact hundredth-hour arithmetic | O(n log 10^7) | O(n) for the input slice |
 
 - [1867](https://leetcode.com/problems/orders-with-maximum-quantity-above-average/) requires Premium.
 - [1868](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) requires Premium.

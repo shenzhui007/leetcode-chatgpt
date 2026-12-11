@@ -1,26 +1,29 @@
+from random import randint
+from typing import List
+
+
 class Solution:
     def findKthLargest(self, nums: List[int], k: int) -> int:
-        def partition(left, right, pivot_index) -> int:
-            pivot = nums[pivot_index]
-            nums[pivot_index], nums[right] = nums[right], nums[pivot_index]
-            store_index = left
-            for i in range(left, right):
-                if nums[i] < pivot:
-                    nums[store_index], nums[i] = nums[i], nums[store_index]
-                    store_index += 1
-            nums[right], nums[store_index] = nums[store_index], nums[right]
-            return store_index
-
-        def select(left, right, k_smallest) -> int:
-            if left == right:
-                return nums[left]
-            pivot_index = left
-            pivot_index = partition(left, right, pivot_index)
-            if k_smallest == pivot_index:
-                return nums[k_smallest]
-            elif k_smallest < pivot_index:
-                return select(left, pivot_index - 1, k_smallest)
+        target = len(nums) - k
+        left, right = 0, len(nums) - 1
+        while left < right:
+            pivot = nums[randint(left, right)]
+            # Partition into values below, equal to and above the pivot.
+            low, current, high = left, left, right
+            while current <= high:
+                if nums[current] < pivot:
+                    nums[low], nums[current] = nums[current], nums[low]
+                    low += 1
+                    current += 1
+                elif nums[current] > pivot:
+                    nums[current], nums[high] = nums[high], nums[current]
+                    high -= 1
+                else:
+                    current += 1
+            if target < low:
+                right = low - 1
+            elif target > high:
+                left = high + 1
             else:
-                return select(pivot_index + 1, right, k_smallest)
-
-        return select(0, len(nums) - 1, len(nums) - k)
+                return pivot
+        return nums[left]

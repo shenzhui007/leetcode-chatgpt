@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- |
 | [1822. Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Easy | Track sign without multiplication overflow | O(n) | O(1) |
 | [1823. Find the Winner of the Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) | Medium | Josephus recurrence in zero-based indexing | O(n) | O(1) |
-| [1824. Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) | Medium | Three-lane dynamic programming with obstacle transitions | O(n) | O(1) |
+| [1824. Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) | Medium | Three-lane dynamic programming with obstacle transitions | O(n) | O(n) for the input slice |
 | [1825. Finding MK Average](https://leetcode.com/problems/finding-mk-average/) | Hard | Sliding window with Fenwick counts and weighted sums | O(log M) each operation | O(m+M) |
 | [1827. Minimum Operations to Make the Array Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/) | Easy | Greedy minimum next value greater than previous | O(n) | O(1) |
 | [1828. Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | Medium | Compare squared Euclidean distance with squared radius | O(nq) | O(1) |

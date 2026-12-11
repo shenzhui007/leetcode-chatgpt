@@ -1,18 +1,23 @@
-# Definition for a binary tree node.
-# class TreeNode:
-#     def __init__(self, val=0, left=None, right=None):
-#         self.val = val
-#         self.left = left
-#         self.right = right
+from typing import List, Optional
+
+
 class Solution:
     def buildTree(self, preorder: List[int], inorder: List[int]) -> Optional[TreeNode]:
-        if not preorder or not inorder:
+        if not preorder:
             return None
-        
+
         root = TreeNode(preorder[0])
-        root_index = inorder.index(root.val)
-        
-        root.left = self.buildTree(preorder[1:1+root_index], inorder[:root_index])
-        root.right = self.buildTree(preorder[1+root_index:], inorder[root_index+1:])
-        
+        stack = [root]
+        index = 0
+        for i in range(1, len(preorder)):
+            node = TreeNode(preorder[i])
+            if stack[-1].val != inorder[index]:
+                stack[-1].left = node
+            else:
+                # Inorder visits each parent just before its right subtree.
+                while stack and stack[-1].val == inorder[index]:
+                    parent = stack.pop()
+                    index += 1
+                parent.right = node
+            stack.append(node)
         return root

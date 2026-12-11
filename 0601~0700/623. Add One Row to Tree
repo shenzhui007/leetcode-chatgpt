@@ -1,3 +1,7 @@
+from collections import deque
+from typing import Optional
+
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -11,10 +15,10 @@ class Solution:
             new_root.left = root
             return new_root
         
-        queue = [(root, 1)]
+        queue = deque([(root, 1)])
         
         while queue:
-            cur, cur_depth = queue.pop(0)
+            cur, cur_depth = queue.popleft()
             
             if cur_depth == depth - 1:
                 left_child = cur.left

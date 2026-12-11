@@ -2,7 +2,7 @@
 
 | Problem | Difficulty | Approach | Time | Auxiliary space |
 | --- | --- | --- | --- | --- |
-| [466. Count The Repetitions](https://leetcode.com/problems/count-the-repetitions/) | Hard | Cycle detection over ending subsequence pointer | O(|s1|·|s2|) | O(|s2|) |
+| [466. Count The Repetitions](https://leetcode.com/problems/count-the-repetitions/) | Hard | Cycle detection over ending subsequence pointer | O(\|s1\|·\|s2\|) | O(\|s2\|) |
 | [488. Zuma Game](https://leetcode.com/problems/zuma-game/) | Hard | Memoized insertion search with equivalent-move pruning | Exponential in hand size | State cache |
 | [519. Random Flip Matrix](https://leetcode.com/problems/random-flip-matrix/) | Medium | Sparse Fisher-Yates index replacement | O(1) expected per flip | O(number of flips) |
 | [552. Student Attendance Record II](https://leetcode.com/problems/student-attendance-record-ii/) | Hard | Six-state attendance and trailing-late DP | O(n) | O(1) |

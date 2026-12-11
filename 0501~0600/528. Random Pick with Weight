@@ -1,3 +1,6 @@
+import random
+from typing import List
+
 class Solution:
 
     def __init__(self, w: List[int]):
@@ -13,7 +16,7 @@ class Solution:
         left, right = 0, len(self.prefix_sum) - 1
         while left < right:
             mid = (left + right) // 2
-            if target > self.prefix_sum[mid]:
+            if target >= self.prefix_sum[mid]:
                 left = mid + 1
             else:
                 right = mid

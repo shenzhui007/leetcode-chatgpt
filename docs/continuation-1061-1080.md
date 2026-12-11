@@ -4,7 +4,7 @@ Original Python3 solutions based on the official public descriptions.
 
 | Problem | Difficulty | Approach | Time | Auxiliary space |
 | --- | --- | --- | --- | --- |
-| [1061. Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | Medium | Union-find rooted at smallest character | O(n+m) on fixed alphabet | O(1) excluding output |
+| [1061. Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | Medium | Union-find rooted at smallest character | O(n+m) on fixed alphabet | O(len(baseStr)) for joining characters |
 | [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | Commutative concatenation test and gcd lengths | O(n+m) | O(n+m) |
 | [1072. Flip Columns For Maximum Number of Equal Rows](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/) | Medium | Normalize each row relative to first bit | O(mn) | O(mn) |
 | [1073. Adding Two Negabinary Numbers](https://leetcode.com/problems/adding-two-negabinary-numbers/) | Medium | Add least-significant bits with negative-base carry | O(n+m) | O(n+m) including output |

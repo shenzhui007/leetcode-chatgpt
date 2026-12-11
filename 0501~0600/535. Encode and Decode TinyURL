@@ -1,3 +1,6 @@
+import random
+import string
+
 class Codec:
 
     alphabet = string.ascii_letters + '0123456789'
@@ -11,11 +14,12 @@ class Codec:
         if longUrl in self.url_to_code:
             return self.url_to_code[longUrl]
 
-        code = ''.join(random.choice(Codec.alphabet) for _ in range(6))
-        while code in self.code_to_url:
-            code = ''.join(random.choice(Codec.alphabet) for _ in range(6))
+        while True:
+            code = ''.join(random.choice(self.alphabet) for _ in range(6))
+            shortUrl = 'http://tinyurl.com/' + code
+            if shortUrl not in self.code_to_url:
+                break
 
-        shortUrl = 'http://tinyurl.com/' + code
         self.url_to_code[longUrl] = shortUrl
         self.code_to_url[shortUrl] = longUrl
 

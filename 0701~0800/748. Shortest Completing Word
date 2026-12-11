@@ -1,3 +1,7 @@
+import collections
+import re
+from typing import List
+
 class Solution:
     def shortestCompletingWord(self, licensePlate: str, words: List[str]) -> str:
         # Remove non-alphabetic characters and convert to lowercase

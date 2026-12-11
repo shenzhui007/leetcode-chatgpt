@@ -1,3 +1,7 @@
+import random
+from bisect import bisect_left
+from typing import List
+
 class Solution:
 
     def __init__(self, rects: List[List[int]]):

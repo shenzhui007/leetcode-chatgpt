@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import math
 import os
 import re
 import tempfile
@@ -10,8 +11,10 @@ from datetime import date
 from pathlib import Path
 
 if __package__:
+    from .catalog import load_catalog, test_groups
     from .solutions import ROOT
 else:
+    from catalog import load_catalog, test_groups
     from solutions import ROOT
 
 
@@ -59,24 +62,49 @@ def judge_lock(root):
         yield
 
 
+def _distinct_keys(items):
+    result = {}
+    for key, value in items:
+        if key in result:
+            raise ValueError(f"Duplicate verdict key: {key}")
+        result[key] = value
+    return result
+
+
 def load_accepted(root=ROOT):
     path = root / "judgments.json"
     if not path.is_file():
         raise ValueError("Missing judgments.json. Restore the tracked verdicts before continuing.")
-    data = json.loads(path.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_distinct_keys)
     if not isinstance(data, dict):
         raise ValueError("Expected a verdict index keyed by problem ID")
     for number, entry in data.items():
         if not re.fullmatch(r"[1-9][0-9]*", number) or not isinstance(entry, dict):
             raise ValueError(f"Invalid verdict for {number}")
-        if set(entry) != {"date", "testcases", "source_sha256"}:
+        required = {"date", "testcases", "source_sha256"}
+        optional = {"attempts", "fixes", "runtime_ms", "memory_mb"}
+        if not required <= set(entry) <= required | optional:
             raise ValueError(f"Unexpected public verdict fields for {number}")
         if type(entry["testcases"]) is not int or entry["testcases"] <= 0:
             raise ValueError(f"Invalid test count for {number}")
-        if not re.fullmatch(r"[0-9a-f]{64}", str(entry["source_sha256"])):
+        if not isinstance(entry["source_sha256"], str) or not re.fullmatch(r"[0-9a-f]{64}", entry["source_sha256"]):
             raise ValueError(f"Invalid source digest for {number}")
-        date.fromisoformat(entry["date"])
+        if not isinstance(entry["date"], str) or date.fromisoformat(entry["date"]).isoformat() != entry["date"]:
+            raise ValueError(f"Invalid verdict date for {number}")
+        validate_metrics(entry, number)
     return data
+
+
+def validate_metrics(entry, number):
+    if "attempts" in entry or "fixes" in entry:
+        attempts, fixes = entry.get("attempts"), entry.get("fixes")
+        if type(attempts) is not int or type(fixes) is not int or not 0 <= fixes < attempts:
+            raise ValueError(f"Invalid attempt counts for {number}")
+    for key in ("runtime_ms", "memory_mb"):
+        if key in entry:
+            value = entry[key]
+            if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
+                raise ValueError(f"Invalid {key} for {number}")
 
 
 def current_accepted(data, problems):
@@ -106,12 +134,28 @@ def render_report(current):
         total = entry["testcases"]
         report.append(f"| {number} | Accepted | {total}/{total} | {entry['date']} | `{entry['source_sha256']}` |")
     report += ["", "Other locally tested solutions do not yet have an online verdict recorded here."]
+    fields = ("attempts", "fixes", "runtime_ms", "memory_mb")
+    measured = [(n, row) for n, row in sorted(current.items()) if set(fields) & row.keys()]
+    if measured:
+        report += [
+            "", "## Observed submissions and performance", "",
+            "Counts cover tracked judge verdicts only. A dash indicates an unavailable measurement.", "",
+            "| Problem ID | Attempts | Fixes | Runtime (ms) | Memory (MB) |",
+            "| ---: | ---: | ---: | ---: | ---: |",
+        ]
+        for number, row in measured:
+            values = " | ".join(str(row.get(field, "—")) for field in fields)
+            report.append(f"| {number} | {values} |")
     return "\n".join(report) + "\n"
 
 
 def problem_slugs(root, progress):
     slugs = {}
-    for batch in progress["batches"]:
+    if (root / "catalog.csv").is_file():
+        slugs = {number: entry["slug"] for number, entry in load_catalog(root).items()}
+    for batch in test_groups(progress):
+        if not batch.get("notes"):
+            continue
         notes = (root / batch["notes"]).read_text(encoding="utf-8")
         for number, slug in re.findall(r"\[(\d+)\. [^\]]+\]\(https://leetcode\.com/problems/([a-z0-9-]+)/?\)", notes):
             number = int(number)

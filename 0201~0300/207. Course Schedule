@@ -1,3 +1,5 @@
+from collections import defaultdict, deque
+
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
         graph = defaultdict(list)
@@ -7,10 +9,10 @@ class Solution:
             graph[y].append(x)
             in_degree[x] += 1
         
-        q = [i for i in range(numCourses) if in_degree[i] == 0]
+        q = deque(i for i in range(numCourses) if in_degree[i] == 0)
         
         while q:
-            curr = q.pop(0)
+            curr = q.popleft()
             for neighbor in graph[curr]:
                 in_degree[neighbor] -= 1
                 if in_degree[neighbor] == 0:

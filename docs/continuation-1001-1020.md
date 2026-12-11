@@ -5,7 +5,7 @@ Original Python3 solutions based on the official public descriptions.
 | Problem | Difficulty | Approach | Time | Auxiliary space |
 | --- | --- | --- | --- | --- |
 | [1001. Grid Illumination](https://leetcode.com/problems/grid-illumination/) | Hard | Sparse row, column and diagonal counters | O(l+q) expected | O(l) |
-| [1002. Find Common Characters](https://leetcode.com/problems/find-common-characters/) | Easy | Intersect character multisets | O(total text length) | O(1) excluding output |
+| [1002. Find Common Characters](https://leetcode.com/problems/find-common-characters/) | Easy | Intersect character multisets | O(total text length) | O(number of words) for the input slice |
 | [1003. Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/) | Medium | Stack cancellation of abc | O(n) | O(n) |
 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | Sliding window with zero budget | O(n) | O(1) |
 | [1005. Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Easy | Flip negative values greedily then use parity | O(n log n) | O(n) for sort |

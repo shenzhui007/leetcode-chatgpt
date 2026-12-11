@@ -28,7 +28,7 @@ def _solution_paths():
     return paths
 
 
-def load_solution(number, class_name="Solution"):
+def load_solution(number, class_name="Solution", **bindings):
     paths = _solution_paths().get(number, [])
     if len(paths) != 1:
         raise ValueError(f"Expected one solution for {number}, found {len(paths)}")
@@ -40,6 +40,7 @@ def load_solution(number, class_name="Solution"):
         "Optional": Optional,
         "ListNode": ListNode,
         "TreeNode": TreeNode,
+        **bindings,
     }
     # Execute only explicitly selected solutions from this trusted checkout.
     exec(compile(path.read_bytes(), str(path), "exec"), namespace)

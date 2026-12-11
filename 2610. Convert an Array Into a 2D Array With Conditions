@@ -1,16 +1,14 @@
+from typing import List
+
+
 class Solution:
     def findMatrix(self, nums: List[int]) -> List[List[int]]:
-        num_set = set(nums)
-        num_count = len(num_set)
+        counts = {}
         result = []
-
-        while num_set:
-            row = []
-            for num in num_set:
-                if num in nums:
-                    row.append(num)
-                    nums.remove(num)
-            result.append(row)
-            num_set = set(nums)
-
+        for value in nums:
+            row = counts.get(value, 0)
+            if row == len(result):
+                result.append([])
+            result[row].append(value)
+            counts[value] = row + 1
         return result

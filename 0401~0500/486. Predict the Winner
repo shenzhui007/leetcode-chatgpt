@@ -1,17 +1,16 @@
+from typing import List
+
+
 class Solution:
-    def PredictTheWinner(self, nums: List[int]) -> bool:
-        def helper(left, right, memo):
-            if left == right:
-                return nums[left]
-            
-            if (left, right) in memo:
-                return memo[(left, right)]
-            
-            score_left = nums[left] - helper(left+1, right, memo)
-            score_right = nums[right] - helper(left, right-1, memo)
-            memo[(left, right)] = max(score_left, score_right)
-            
-            return memo[(left, right)]
-        
-        memo = {}
-        return helper(0, len(nums)-1, memo) >= 0
+    def predictTheWinner(self, nums: List[int]) -> bool:
+        # The best score difference for [left, right] uses the two shorter intervals.
+        advantage = nums.copy()
+        for left in range(len(nums) - 2, -1, -1):
+            for right in range(left + 1, len(nums)):
+                take_left = nums[left] - advantage[right]
+                take_right = nums[right] - advantage[right - 1]
+                advantage[right] = max(take_left, take_right)
+        return advantage[-1] >= 0
+
+    # Previous versions of the judge used an uppercase initial.
+    PredictTheWinner = predictTheWinner

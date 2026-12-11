@@ -1,12 +1,19 @@
+from typing import List
+
+
 class Solution:
     def countSmaller(self, nums: List[int]) -> List[int]:
-        n = len(nums)
-        result = [0] * n
-        sorted_nums = []
-
-        for i in range(n-1, -1, -1):
-            idx = bisect.bisect_left(sorted_nums, nums[i])
-            result[i] = idx
-            sorted_nums.insert(idx, nums[i])
-
-        return result
+        ranks = {value: i for i, value in enumerate(sorted(set(nums)), 1)}
+        tree = [0] * (len(ranks) + 1)
+        answer = [0] * len(nums)
+        for index in range(len(nums) - 1, -1, -1):
+            # The Fenwick tree counts only the suffix already visited.
+            rank = ranks[nums[index]]
+            prefix = rank - 1
+            while prefix:
+                answer[index] += tree[prefix]
+                prefix -= prefix & -prefix
+            while rank < len(tree):
+                tree[rank] += 1
+                rank += rank & -rank
+        return answer

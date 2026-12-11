@@ -1,3 +1,5 @@
+import math
+
 class Solution:
     def smallestGoodBase(self, n: str) -> str:
         n = int(n)

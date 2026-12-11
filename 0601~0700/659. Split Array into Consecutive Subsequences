@@ -1,3 +1,6 @@
+from collections import defaultdict
+from typing import List
+
 class Solution:
     def isPossible(self, nums: List[int]) -> bool:
         count_map = defaultdict(int)

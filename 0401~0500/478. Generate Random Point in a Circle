@@ -1,3 +1,7 @@
+import math
+import random
+from typing import List
+
 class Solution:
 
     def __init__(self, radius: float, x_center: float, y_center: float):

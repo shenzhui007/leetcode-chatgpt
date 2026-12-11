@@ -1,6 +1,12 @@
+from collections import deque
+from typing import List
+
+
 class Solution:
     def cutOffTree(self, forest: List[List[int]]) -> int:
         # Create a list of all the trees and their locations
+        if forest[0][0] == 0:
+            return -1
         trees = []
         for i in range(len(forest)):
             for j in range(len(forest[0])):
@@ -34,11 +40,11 @@ class Solution:
     
     # Helper function to perform BFS to find the shortest path from (x1, y1) to (x2, y2)
     def bfs(self, forest, x1, y1, x2, y2):
-        queue = [(x1, y1, 0)]
-        visited = set((x1, y1))
+        queue = deque([(x1, y1, 0)])
+        visited = {(x1, y1)}
         
         while queue:
-            x, y, steps = queue.pop(0)
+            x, y, steps = queue.popleft()
             
             # If we have reached the destination, return the number of steps
             if x == x2 and y == y2:

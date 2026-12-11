@@ -6,14 +6,8 @@ class Solution:
                 stack.pop()
                 k -= 1
             stack.append(digit)
-        
-        # If k is still non-zero, remove k digits from the end of the stack
-        while k:
-            stack.pop()
-            k -= 1
-        
-        # Remove leading zeros from the stack
-        while stack and stack[0] == '0':
-            stack.pop(0)
-        
-        return ''.join(stack) if stack else '0'
+
+        # If removals remain, the retained digits are nondecreasing.
+        if k:
+            del stack[-k:]
+        return "".join(stack).lstrip("0") or "0"

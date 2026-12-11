@@ -1,3 +1,5 @@
+from collections import defaultdict, deque
+
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:
         graph = defaultdict(list)
@@ -6,11 +8,11 @@ class Solution:
             graph[y].append(x)
             in_degree[x] += 1
         
-        q = [i for i in range(numCourses) if in_degree[i] == 0]
+        q = deque(i for i in range(numCourses) if in_degree[i] == 0)
         result = []
         
         while q:
-            curr = q.pop(0)
+            curr = q.popleft()
             result.append(curr)
             for neighbor in graph[curr]:
                 in_degree[neighbor] -= 1

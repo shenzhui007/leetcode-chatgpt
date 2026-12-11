@@ -1,54 +1,25 @@
+from typing import List
+
+
 class Solution:
     def pacificAtlantic(self, heights: List[List[int]]) -> List[List[int]]:
-        if not heights:
+        if not heights or not heights[0]:
             return []
-        
-        rows = len(heights)
-        cols = len(heights[0])
-        
-        p_visited = [[False] * cols for _ in range(rows)]
-        a_visited = [[False] * cols for _ in range(rows)]
-        
-        # DFS for cells that can reach Pacific Ocean
-        def dfs_pacific(r, c):
-            p_visited[r][c] = True
-            
-            if r-1 >= 0 and not p_visited[r-1][c] and heights[r-1][c] >= heights[r][c]:
-                dfs_pacific(r-1, c)
-            if r+1 < rows and not p_visited[r+1][c] and heights[r+1][c] >= heights[r][c]:
-                dfs_pacific(r+1, c)
-            if c-1 >= 0 and not p_visited[r][c-1] and heights[r][c-1] >= heights[r][c]:
-                dfs_pacific(r, c-1)
-            if c+1 < cols and not p_visited[r][c+1] and heights[r][c+1] >= heights[r][c]:
-                dfs_pacific(r, c+1)
-        
-        # DFS for cells that can reach Atlantic Ocean
-        def dfs_atlantic(r, c):
-            a_visited[r][c] = True
-            
-            if r-1 >= 0 and not a_visited[r-1][c] and heights[r-1][c] >= heights[r][c]:
-                dfs_atlantic(r-1, c)
-            if r+1 < rows and not a_visited[r+1][c] and heights[r+1][c] >= heights[r][c]:
-                dfs_atlantic(r+1, c)
-            if c-1 >= 0 and not a_visited[r][c-1] and heights[r][c-1] >= heights[r][c]:
-                dfs_atlantic(r, c-1)
-            if c+1 < cols and not a_visited[r][c+1] and heights[r][c+1] >= heights[r][c]:
-                dfs_atlantic(r, c+1)
-        
-        # Start DFS from cells at the edges of the matrix
-        for r in range(rows):
-            dfs_pacific(r, 0)
-            dfs_atlantic(r, cols-1)
-        
-        for c in range(cols):
-            dfs_pacific(0, c)
-            dfs_atlantic(rows-1, c)
-        
-        # Cells that can reach both oceans
-        res = []
-        for r in range(rows):
-            for c in range(cols):
-                if p_visited[r][c] and a_visited[r][c]:
-                    res.append([r, c])
-        
-        return res
+        rows, cols = len(heights), len(heights[0])
+
+        def reachable(edge_row, edge_col):
+            stack = [(edge_row, c) for c in range(cols)] + [(r, edge_col) for r in range(rows)]
+            seen = set(stack)
+            while stack:
+                row, col = stack.pop()
+                for r, c in ((row - 1, col), (row + 1, col), (row, col - 1), (row, col + 1)):
+                    if (0 <= r < rows and 0 <= c < cols and (r, c) not in seen
+                            and heights[r][c] >= heights[row][col]):
+                        seen.add((r, c))
+                        stack.append((r, c))
+            return seen
+
+        pacific = reachable(0, 0)
+        atlantic = reachable(rows - 1, cols - 1)
+        return [[r, c] for r in range(rows) for c in range(cols)
+                if (r, c) in pacific and (r, c) in atlantic]

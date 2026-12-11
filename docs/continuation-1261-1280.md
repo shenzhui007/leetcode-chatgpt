@@ -7,7 +7,7 @@ Original Python3 solutions based on official public descriptions.
 | [1261. Find Elements in a Contaminated Binary Tree](https://leetcode.com/problems/find-elements-in-a-contaminated-binary-tree/) | Medium | Recover values by traversal and cache membership | O(n) initialization; O(1) query | O(n) |
 | [1262. Greatest Sum Divisible by Three](https://leetcode.com/problems/greatest-sum-divisible-by-three/) | Medium | DP on residue modulo three | O(n) | O(1) |
 | [1263. Minimum Moves to Move a Box to Their Target Location](https://leetcode.com/problems/minimum-moves-to-move-a-box-to-their-target-location/) | Hard | Zero-one BFS over player and box positions | O((mn)^2) | O((mn)^2) |
-| [1266. Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy | Sum Chebyshev distances of consecutive points | O(n) | O(1) |
+| [1266. Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy | Sum Chebyshev distances of consecutive points | O(n) | O(n) for the input slice |
 | [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | Medium | Count occupied cells per row and column | O(mn) | O(m+n) |
 | [1268. Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/) | Medium | Sorted products and binary search for each prefix | O(p log p + q² + q log p·L) | O(p) excluding output |
 | [1269. Number of Ways to Stay in the Same Place After Some Steps](https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/) | Hard | Rolling position DP bounded by round-trip distance | O(steps·min(arrLen,steps)) | O(min(arrLen,steps)) |
