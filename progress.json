@@ -1,7 +1,7 @@
 {
   "historical_solution_count": 578,
   "forward_start": 800,
-  "reviewed_through": 1897,
+  "reviewed_through": 2532,
   "excluded": {
     "800": {
       "reason": "premium",
@@ -1754,6 +1754,546 @@
     "1892": {
       "reason": "premium",
       "source": "https://leetcode.com/problems/page-recommendations-ii/"
+    },
+    "1902": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/depth-of-bst-given-insertion-order/"
+    },
+    "1907": {
+      "reason": "non-python",
+      "source": "https://leetcode.com/problems/count-salary-categories/"
+    },
+    "1908": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/game-of-nim/"
+    },
+    "1917": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/leetcodify-friends-recommendations/"
+    },
+    "1918": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/kth-smallest-subarray-sum/"
+    },
+    "1919": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/leetcodify-similar-friends/"
+    },
+    "1924": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/erect-the-fence-ii/"
+    },
+    "1933": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/"
+    },
+    "1934": {
+      "reason": "non-python",
+      "source": "https://leetcode.com/problems/confirmation-rate/"
+    },
+    "1939": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/users-that-actively-request-confirmation-messages/"
+    },
+    "1940": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/longest-common-subsequence-between-sorted-arrays/"
+    },
+    "1949": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/strong-friendship/"
+    },
+    "1950": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/"
+    },
+    "1951": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/all-the-pairs-with-the-maximum-number-of-common-followers/"
+    },
+    "1956": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/"
+    },
+    "1965": {
+      "reason": "non-python",
+      "source": "https://leetcode.com/problems/employees-with-missing-information/"
+    },
+    "1966": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/"
+    },
+    "1972": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/first-and-last-call-on-the-same-day/"
+    },
+    "1973": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/"
+    },
+    "1978": {
+      "reason": "non-python",
+      "source": "https://leetcode.com/problems/employees-whose-manager-left-the-company/"
+    },
+    "1983": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/"
+    },
+    "1988": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/find-cutoff-score-for-each-school/"
+    },
+    "1989": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/"
+    },
+    "1990": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/count-the-number-of-experiments/"
+    },
+    "1999": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/"
+    },
+    "2004": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-number-of-seniors-and-juniors-to-join-the-company/"
+    },
+    "2005": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/"
+    },
+    "2010": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-number-of-seniors-and-juniors-to-join-the-company-ii/"
+    },
+    "2015": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/average-height-of-buildings-in-each-segment/"
+    },
+    "2020": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-accounts-that-did-not-stream/"
+    },
+    "2021": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/brightest-position-on-street/"
+    },
+    "2026": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/low-quality-problems/"
+    },
+    "2031": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/"
+    },
+    "2036": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-alternating-subarray-sum/"
+    },
+    "2041": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/accepted-candidates-from-the-interviews/"
+    },
+    "2046": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/"
+    },
+    "2051": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-category-of-each-member-in-the-store/"
+    },
+    "2052": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/"
+    },
+    "2061": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/"
+    },
+    "2066": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/account-balance/"
+    },
+    "2067": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-equal-count-substrings/"
+    },
+    "2072": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-winner-university/"
+    },
+    "2077": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/"
+    },
+    "2082": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-number-of-rich-customers/"
+    },
+    "2083": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/substrings-that-begin-and-end-with-the-same-letter/"
+    },
+    "2084": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/drop-type-1-orders-for-customers-with-type-0-orders/"
+    },
+    "2093": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/"
+    },
+    "2098": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/"
+    },
+    "2107": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/"
+    },
+    "2112": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-airport-with-the-most-traffic/"
+    },
+    "2113": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/"
+    },
+    "2118": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/build-the-equation/"
+    },
+    "2123": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/"
+    },
+    "2128": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/"
+    },
+    "2137": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/pour-water-between-buckets-to-make-water-levels-equal/"
+    },
+    "2142": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-number-of-passengers-in-each-bus-i/"
+    },
+    "2143": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/"
+    },
+    "2152": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/"
+    },
+    "2153": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-number-of-passengers-in-each-bus-ii/"
+    },
+    "2158": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/amount-of-new-area-painted-each-day/"
+    },
+    "2159": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/order-two-columns-independently/"
+    },
+    "2168": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/"
+    },
+    "2173": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/longest-winning-streak/"
+    },
+    "2174": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/"
+    },
+    "2175": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-change-in-global-rankings/"
+    },
+    "2184": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/"
+    },
+    "2189": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/"
+    },
+    "2198": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-single-divisor-triplets/"
+    },
+    "2199": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/finding-the-topic-of-each-post/"
+    },
+    "2204": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/"
+    },
+    "2205": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-number-of-users-that-are-eligible-for-discount/"
+    },
+    "2214": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-health-to-beat-game/"
+    },
+    "2219": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-sum-score-of-array/"
+    },
+    "2228": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/users-with-two-purchases-within-seven-days/"
+    },
+    "2229": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/check-if-an-array-is-consecutive/"
+    },
+    "2230": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-users-that-are-eligible-for-discount/"
+    },
+    "2237": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/count-positions-on-street-with-required-brightness/"
+    },
+    "2238": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-times-a-driver-was-a-passenger/"
+    },
+    "2247": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/"
+    },
+    "2252": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/dynamic-pivoting-of-a-table/"
+    },
+    "2253": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/dynamic-unpivoting-of-a-table/"
+    },
+    "2254": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/design-video-sharing-platform/"
+    },
+    "2263": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/"
+    },
+    "2268": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-number-of-keypresses/"
+    },
+    "2277": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/closest-node-to-path-in-tree/"
+    },
+    "2282": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/"
+    },
+    "2291": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-profit-from-trading-stocks/"
+    },
+    "2292": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/products-with-three-or-more-orders-in-two-consecutive-years/"
+    },
+    "2297": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/jump-game-viii/"
+    },
+    "2298": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/tasks-count-in-the-weekend/"
+    },
+    "2307": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/check-for-contradictions-in-equations/"
+    },
+    "2308": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/arrange-table-by-gender/"
+    },
+    "2313": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-flips-in-binary-tree-to-get-result/"
+    },
+    "2314": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/the-first-day-of-the-maximum-recorded-degree-in-each-city/"
+    },
+    "2323": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs-ii/"
+    },
+    "2324": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/product-sales-analysis-iv/"
+    },
+    "2329": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/product-sales-analysis-v/"
+    },
+    "2330": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/valid-palindrome-iv/"
+    },
+    "2339": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/all-the-matches-of-the-league/"
+    },
+    "2340": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-adjacent-swaps-to-make-a-valid-array/"
+    },
+    "2345": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/finding-the-number-of-visible-mountains/"
+    },
+    "2346": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/compute-the-rank-as-a-percentage/"
+    },
+    "2355": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-number-of-books-you-can-take/"
+    },
+    "2356": {
+      "reason": "non-python",
+      "source": "https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/"
+    },
+    "2361": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-costs-using-the-train-line/"
+    },
+    "2362": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/generate-the-invoice/"
+    },
+    "2371": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimize-maximum-value-in-a-grid/"
+    },
+    "2372": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/calculate-the-influence-of-each-salesperson/"
+    },
+    "2377": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/sort-the-olympic-table/"
+    },
+    "2378": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/choose-edges-to-maximize-score-in-a-tree/"
+    },
+    "2387": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/"
+    },
+    "2388": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/change-null-values-in-a-table-to-the-previous-value/"
+    },
+    "2393": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/count-strictly-increasing-subarrays/"
+    },
+    "2394": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/employees-with-deductions/"
+    },
+    "2403": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-time-to-kill-all-monsters/"
+    },
+    "2417": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/closest-fair-integer/"
+    },
+    "2422": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome/"
+    },
+    "2431": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximize-total-tastiness-of-purchased-fruits/"
+    },
+    "2436": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-split-into-subarrays-with-gcd-greater-than-one/"
+    },
+    "2445": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-nodes-with-value-one/"
+    },
+    "2450": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-distinct-binary-strings-after-applying-operations/"
+    },
+    "2459": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/sort-array-by-moving-items-to-empty-space/"
+    },
+    "2464": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-subarrays-in-a-valid-split/"
+    },
+    "2473": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/minimum-cost-to-buy-apples/"
+    },
+    "2474": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/customers-with-strictly-increasing-purchases/"
+    },
+    "2479": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-xor-of-two-non-overlapping-subtrees/"
+    },
+    "2480": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/form-a-chemical-bond/"
+    },
+    "2489": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-substrings-with-fixed-ratio/"
+    },
+    "2494": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/merge-overlapping-events-in-the-same-hall/"
+    },
+    "2495": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/number-of-subarrays-having-even-product/"
+    },
+    "2504": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/concatenate-the-name-and-the-profession/"
+    },
+    "2505": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/bitwise-or-of-all-subsequence-sums/"
+    },
+    "2510": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/"
+    },
+    "2519": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/count-the-number-of-k-big-indices/"
+    },
+    "2524": {
+      "reason": "premium",
+      "source": "https://leetcode.com/problems/maximum-frequency-score-of-a-subarray/"
     }
   },
   "batches": [
@@ -3157,11 +3697,923 @@
       "ranges": [
         [
           1893,
-          1897
+          1900
         ]
       ],
       "notes": "docs/continuation-1891-1900.md",
       "tests": "tests/test_batch_1891_1900.py"
+    },
+    {
+      "ranges": [
+        [
+          1901,
+          1901
+        ],
+        [
+          1903,
+          1906
+        ],
+        [
+          1909,
+          1910
+        ]
+      ],
+      "notes": "docs/continuation-1901-1910.md",
+      "tests": "tests/test_batch_1901_1910.py"
+    },
+    {
+      "ranges": [
+        [
+          1911,
+          1916
+        ],
+        [
+          1920,
+          1920
+        ]
+      ],
+      "notes": "docs/continuation-1911-1920.md",
+      "tests": "tests/test_batch_1911_1920.py"
+    },
+    {
+      "ranges": [
+        [
+          1921,
+          1923
+        ],
+        [
+          1925,
+          1930
+        ]
+      ],
+      "notes": "docs/continuation-1921-1930.md",
+      "tests": "tests/test_batch_1921_1930.py"
+    },
+    {
+      "ranges": [
+        [
+          1931,
+          1932
+        ],
+        [
+          1935,
+          1938
+        ]
+      ],
+      "notes": "docs/continuation-1931-1940.md",
+      "tests": "tests/test_batch_1931_1940.py"
+    },
+    {
+      "ranges": [
+        [
+          1941,
+          1948
+        ]
+      ],
+      "notes": "docs/continuation-1941-1950.md",
+      "tests": "tests/test_batch_1941_1950.py"
+    },
+    {
+      "ranges": [
+        [
+          1952,
+          1955
+        ],
+        [
+          1957,
+          1960
+        ]
+      ],
+      "notes": "docs/continuation-1951-1960.md",
+      "tests": "tests/test_batch_1951_1960.py"
+    },
+    {
+      "ranges": [
+        [
+          1961,
+          1964
+        ],
+        [
+          1967,
+          1970
+        ]
+      ],
+      "notes": "docs/continuation-1961-1970.md",
+      "tests": "tests/test_batch_1961_1970.py"
+    },
+    {
+      "ranges": [
+        [
+          1971,
+          1971
+        ],
+        [
+          1974,
+          1977
+        ],
+        [
+          1979,
+          1980
+        ]
+      ],
+      "notes": "docs/continuation-1971-1980.md",
+      "tests": "tests/test_batch_1971_1980.py"
+    },
+    {
+      "ranges": [
+        [
+          1981,
+          1982
+        ],
+        [
+          1984,
+          1987
+        ]
+      ],
+      "notes": "docs/continuation-1981-1990.md",
+      "tests": "tests/test_batch_1981_1990.py"
+    },
+    {
+      "ranges": [
+        [
+          1991,
+          1998
+        ],
+        [
+          2000,
+          2000
+        ]
+      ],
+      "notes": "docs/continuation-1991-2000.md",
+      "tests": "tests/test_batch_1991_2000.py"
+    },
+    {
+      "ranges": [
+        [
+          2001,
+          2003
+        ],
+        [
+          2006,
+          2009
+        ]
+      ],
+      "notes": "docs/continuation-2001-2010.md",
+      "tests": "tests/test_batch_2001_2010.py"
+    },
+    {
+      "ranges": [
+        [
+          2011,
+          2014
+        ],
+        [
+          2016,
+          2019
+        ]
+      ],
+      "notes": "docs/continuation-2011-2020.md",
+      "tests": "tests/test_batch_2011_2020.py"
+    },
+    {
+      "ranges": [
+        [
+          2022,
+          2025
+        ],
+        [
+          2027,
+          2030
+        ]
+      ],
+      "notes": "docs/continuation-2021-2030.md",
+      "tests": "tests/test_batch_2021_2030.py"
+    },
+    {
+      "ranges": [
+        [
+          2032,
+          2035
+        ],
+        [
+          2037,
+          2040
+        ]
+      ],
+      "notes": "docs/continuation-2031-2040.md",
+      "tests": "tests/test_batch_2031_2040.py"
+    },
+    {
+      "ranges": [
+        [
+          2042,
+          2045
+        ],
+        [
+          2047,
+          2050
+        ]
+      ],
+      "notes": "docs/continuation-2041-2050.md",
+      "tests": "tests/test_batch_2041_2050.py"
+    },
+    {
+      "ranges": [
+        [
+          2053,
+          2060
+        ]
+      ],
+      "notes": "docs/continuation-2051-2060.md",
+      "tests": "tests/test_batch_2051_2060.py"
+    },
+    {
+      "ranges": [
+        [
+          2062,
+          2065
+        ],
+        [
+          2068,
+          2070
+        ]
+      ],
+      "notes": "docs/continuation-2061-2070.md",
+      "tests": "tests/test_batch_2061_2070.py"
+    },
+    {
+      "ranges": [
+        [
+          2071,
+          2071
+        ],
+        [
+          2073,
+          2076
+        ],
+        [
+          2078,
+          2080
+        ]
+      ],
+      "notes": "docs/continuation-2071-2080.md",
+      "tests": "tests/test_batch_2071_2080.py"
+    },
+    {
+      "ranges": [
+        [
+          2081,
+          2081
+        ],
+        [
+          2085,
+          2090
+        ]
+      ],
+      "notes": "docs/continuation-2081-2090.md",
+      "tests": "tests/test_batch_2081_2090.py"
+    },
+    {
+      "ranges": [
+        [
+          2091,
+          2092
+        ],
+        [
+          2094,
+          2097
+        ],
+        [
+          2099,
+          2100
+        ]
+      ],
+      "notes": "docs/continuation-2091-2100.md",
+      "tests": "tests/test_batch_2091_2100.py"
+    },
+    {
+      "ranges": [
+        [
+          2101,
+          2106
+        ],
+        [
+          2108,
+          2110
+        ]
+      ],
+      "notes": "docs/continuation-2101-2110.md",
+      "tests": "tests/test_batch_2101_2110.py"
+    },
+    {
+      "ranges": [
+        [
+          2111,
+          2111
+        ],
+        [
+          2114,
+          2117
+        ],
+        [
+          2119,
+          2120
+        ]
+      ],
+      "notes": "docs/continuation-2111-2120.md",
+      "tests": "tests/test_batch_2111_2120.py"
+    },
+    {
+      "ranges": [
+        [
+          2121,
+          2122
+        ],
+        [
+          2124,
+          2127
+        ],
+        [
+          2129,
+          2130
+        ]
+      ],
+      "notes": "docs/continuation-2121-2130.md",
+      "tests": "tests/test_batch_2121_2130.py"
+    },
+    {
+      "ranges": [
+        [
+          2131,
+          2136
+        ],
+        [
+          2138,
+          2140
+        ]
+      ],
+      "notes": "docs/continuation-2131-2140.md",
+      "tests": "tests/test_batch_2131_2140.py"
+    },
+    {
+      "ranges": [
+        [
+          2141,
+          2141
+        ],
+        [
+          2144,
+          2150
+        ]
+      ],
+      "notes": "docs/continuation-2141-2150.md",
+      "tests": "tests/test_batch_2141_2150.py"
+    },
+    {
+      "ranges": [
+        [
+          2151,
+          2151
+        ],
+        [
+          2154,
+          2157
+        ],
+        [
+          2160,
+          2160
+        ]
+      ],
+      "notes": "docs/continuation-2151-2160.md",
+      "tests": "tests/test_batch_2151_2160.py"
+    },
+    {
+      "ranges": [
+        [
+          2161,
+          2167
+        ],
+        [
+          2169,
+          2170
+        ]
+      ],
+      "notes": "docs/continuation-2161-2170.md",
+      "tests": "tests/test_batch_2161_2170.py"
+    },
+    {
+      "ranges": [
+        [
+          2171,
+          2172
+        ],
+        [
+          2176,
+          2180
+        ]
+      ],
+      "notes": "docs/continuation-2171-2180.md",
+      "tests": "tests/test_batch_2171_2180.py"
+    },
+    {
+      "ranges": [
+        [
+          2181,
+          2183
+        ],
+        [
+          2185,
+          2188
+        ],
+        [
+          2190,
+          2190
+        ]
+      ],
+      "notes": "docs/continuation-2181-2190.md",
+      "tests": "tests/test_batch_2181_2190.py"
+    },
+    {
+      "ranges": [
+        [
+          2191,
+          2197
+        ],
+        [
+          2200,
+          2200
+        ]
+      ],
+      "notes": "docs/continuation-2191-2200.md",
+      "tests": "tests/test_batch_2191_2200.py"
+    },
+    {
+      "ranges": [
+        [
+          2201,
+          2203
+        ],
+        [
+          2206,
+          2210
+        ]
+      ],
+      "notes": "docs/continuation-2201-2210.md",
+      "tests": "tests/test_batch_2201_2210.py"
+    },
+    {
+      "ranges": [
+        [
+          2211,
+          2213
+        ],
+        [
+          2215,
+          2218
+        ],
+        [
+          2220,
+          2220
+        ]
+      ],
+      "notes": "docs/continuation-2211-2220.md",
+      "tests": "tests/test_batch_2211_2220.py"
+    },
+    {
+      "ranges": [
+        [
+          2221,
+          2227
+        ]
+      ],
+      "notes": "docs/continuation-2221-2230.md",
+      "tests": "tests/test_batch_2221_2230.py"
+    },
+    {
+      "ranges": [
+        [
+          2231,
+          2236
+        ],
+        [
+          2239,
+          2240
+        ]
+      ],
+      "notes": "docs/continuation-2231-2240.md",
+      "tests": "tests/test_batch_2231_2240.py"
+    },
+    {
+      "ranges": [
+        [
+          2241,
+          2246
+        ],
+        [
+          2248,
+          2250
+        ]
+      ],
+      "notes": "docs/continuation-2241-2250.md",
+      "tests": "tests/test_batch_2241_2250.py"
+    },
+    {
+      "ranges": [
+        [
+          2251,
+          2251
+        ],
+        [
+          2255,
+          2260
+        ]
+      ],
+      "notes": "docs/continuation-2251-2260.md",
+      "tests": "tests/test_batch_2251_2260.py"
+    },
+    {
+      "ranges": [
+        [
+          2261,
+          2262
+        ],
+        [
+          2264,
+          2267
+        ],
+        [
+          2269,
+          2270
+        ]
+      ],
+      "notes": "docs/continuation-2261-2270.md",
+      "tests": "tests/test_batch_2261_2270.py"
+    },
+    {
+      "ranges": [
+        [
+          2271,
+          2276
+        ],
+        [
+          2278,
+          2280
+        ]
+      ],
+      "notes": "docs/continuation-2271-2280.md",
+      "tests": "tests/test_batch_2271_2280.py"
+    },
+    {
+      "ranges": [
+        [
+          2281,
+          2281
+        ],
+        [
+          2283,
+          2290
+        ]
+      ],
+      "notes": "docs/continuation-2281-2290.md",
+      "tests": "tests/test_batch_2281_2290.py"
+    },
+    {
+      "ranges": [
+        [
+          2293,
+          2296
+        ],
+        [
+          2299,
+          2300
+        ]
+      ],
+      "notes": "docs/continuation-2291-2300.md",
+      "tests": "tests/test_batch_2291_2300.py"
+    },
+    {
+      "ranges": [
+        [
+          2301,
+          2306
+        ],
+        [
+          2309,
+          2310
+        ]
+      ],
+      "notes": "docs/continuation-2301-2310.md",
+      "tests": "tests/test_batch_2301_2310.py"
+    },
+    {
+      "ranges": [
+        [
+          2311,
+          2312
+        ],
+        [
+          2315,
+          2320
+        ]
+      ],
+      "notes": "docs/continuation-2311-2320.md",
+      "tests": "tests/test_batch_2311_2320.py"
+    },
+    {
+      "ranges": [
+        [
+          2321,
+          2322
+        ],
+        [
+          2325,
+          2328
+        ]
+      ],
+      "notes": "docs/continuation-2321-2330.md",
+      "tests": "tests/test_batch_2321_2330.py"
+    },
+    {
+      "ranges": [
+        [
+          2331,
+          2338
+        ]
+      ],
+      "notes": "docs/continuation-2331-2340.md",
+      "tests": "tests/test_batch_2331_2340.py"
+    },
+    {
+      "ranges": [
+        [
+          2341,
+          2344
+        ],
+        [
+          2347,
+          2350
+        ]
+      ],
+      "notes": "docs/continuation-2341-2350.md",
+      "tests": "tests/test_batch_2341_2350.py"
+    },
+    {
+      "ranges": [
+        [
+          2351,
+          2354
+        ],
+        [
+          2357,
+          2360
+        ]
+      ],
+      "notes": "docs/continuation-2351-2360.md",
+      "tests": "tests/test_batch_2351_2360.py"
+    },
+    {
+      "ranges": [
+        [
+          2363,
+          2370
+        ]
+      ],
+      "notes": "docs/continuation-2361-2370.md",
+      "tests": "tests/test_batch_2361_2370.py"
+    },
+    {
+      "ranges": [
+        [
+          2373,
+          2376
+        ],
+        [
+          2379,
+          2380
+        ]
+      ],
+      "notes": "docs/continuation-2371-2380.md",
+      "tests": "tests/test_batch_2371_2380.py"
+    },
+    {
+      "ranges": [
+        [
+          2381,
+          2386
+        ],
+        [
+          2389,
+          2390
+        ]
+      ],
+      "notes": "docs/continuation-2381-2390.md",
+      "tests": "tests/test_batch_2381_2390.py"
+    },
+    {
+      "ranges": [
+        [
+          2391,
+          2392
+        ],
+        [
+          2395,
+          2400
+        ]
+      ],
+      "notes": "docs/continuation-2391-2400.md",
+      "tests": "tests/test_batch_2391_2400.py"
+    },
+    {
+      "ranges": [
+        [
+          2401,
+          2402
+        ],
+        [
+          2404,
+          2410
+        ]
+      ],
+      "notes": "docs/continuation-2401-2410.md",
+      "tests": "tests/test_batch_2401_2410.py"
+    },
+    {
+      "ranges": [
+        [
+          2411,
+          2416
+        ],
+        [
+          2418,
+          2420
+        ]
+      ],
+      "notes": "docs/continuation-2411-2420.md",
+      "tests": "tests/test_batch_2411_2420.py"
+    },
+    {
+      "ranges": [
+        [
+          2421,
+          2421
+        ],
+        [
+          2423,
+          2430
+        ]
+      ],
+      "notes": "docs/continuation-2421-2430.md",
+      "tests": "tests/test_batch_2421_2430.py"
+    },
+    {
+      "ranges": [
+        [
+          2432,
+          2435
+        ],
+        [
+          2437,
+          2440
+        ]
+      ],
+      "notes": "docs/continuation-2431-2440.md",
+      "tests": "tests/test_batch_2431_2440.py"
+    },
+    {
+      "ranges": [
+        [
+          2441,
+          2444
+        ],
+        [
+          2446,
+          2449
+        ]
+      ],
+      "notes": "docs/continuation-2441-2450.md",
+      "tests": "tests/test_batch_2441_2450.py"
+    },
+    {
+      "ranges": [
+        [
+          2451,
+          2458
+        ],
+        [
+          2460,
+          2460
+        ]
+      ],
+      "notes": "docs/continuation-2451-2460.md",
+      "tests": "tests/test_batch_2451_2460.py"
+    },
+    {
+      "ranges": [
+        [
+          2461,
+          2463
+        ],
+        [
+          2465,
+          2470
+        ]
+      ],
+      "notes": "docs/continuation-2461-2470.md",
+      "tests": "tests/test_batch_2461_2470.py"
+    },
+    {
+      "ranges": [
+        [
+          2471,
+          2472
+        ],
+        [
+          2475,
+          2478
+        ]
+      ],
+      "notes": "docs/continuation-2471-2480.md",
+      "tests": "tests/test_batch_2471_2480.py"
+    },
+    {
+      "ranges": [
+        [
+          2481,
+          2488
+        ],
+        [
+          2490,
+          2490
+        ]
+      ],
+      "notes": "docs/continuation-2481-2490.md",
+      "tests": "tests/test_batch_2481_2490.py"
+    },
+    {
+      "ranges": [
+        [
+          2491,
+          2493
+        ],
+        [
+          2496,
+          2500
+        ]
+      ],
+      "notes": "docs/continuation-2491-2500.md",
+      "tests": "tests/test_batch_2491_2500.py"
+    },
+    {
+      "ranges": [
+        [
+          2501,
+          2503
+        ],
+        [
+          2506,
+          2509
+        ]
+      ],
+      "notes": "docs/continuation-2501-2510.md",
+      "tests": "tests/test_batch_2501_2510.py"
+    },
+    {
+      "ranges": [
+        [
+          2511,
+          2518
+        ],
+        [
+          2520,
+          2520
+        ]
+      ],
+      "notes": "docs/continuation-2511-2520.md",
+      "tests": "tests/test_batch_2511_2520.py"
+    },
+    {
+      "ranges": [
+        [
+          2521,
+          2523
+        ],
+        [
+          2525,
+          2530
+        ]
+      ],
+      "notes": "docs/continuation-2521-2530.md",
+      "tests": "tests/test_batch_2521_2530.py"
+    },
+    {
+      "ranges": [
+        [
+          2531,
+          2532
+        ]
+      ],
+      "notes": "docs/continuation-2531-2540.md",
+      "tests": "tests/test_batch_2531_2540.py"
     }
   ]
 }

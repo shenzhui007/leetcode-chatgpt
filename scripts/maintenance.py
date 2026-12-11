@@ -8,8 +8,10 @@ from collections import Counter
 from pathlib import Path
 
 if __package__:
+    from . import judgments
     from .solutions import ROOT, check as check_solutions, discover, group_name
 else:
+    import judgments
     from solutions import ROOT, check as check_solutions, discover, group_name
 
 BEGIN = "<!-- PROGRESS:START -->"
@@ -138,6 +140,20 @@ def main(argv=None):
         return 0
 
     errors = check_solutions(problems) + validate_progress(progress, problems)
+    try:
+        data = judgments.load_accepted()
+        unknown = set(map(int, data)) - set(batch_ids(progress))
+        if unknown:
+            errors.append(f"Verdicts outside the tested catalog: {sorted(unknown)}")
+        current = judgments.current_accepted(data, problems)
+        report = judgments.render_report(current)
+        report_path = ROOT / "docs/online-judge.md"
+        if args.command == "check" and (not report_path.exists() or report_path.read_text(encoding="utf-8") != report):
+            errors.append("Online report is stale. Run maintenance.py sync-readme to refresh source hashes.")
+        if (ROOT / ".judge/pending.json").exists():
+            errors.append("Incomplete verdict update. Retry record_judgments.py first.")
+    except (ValueError, OSError, TypeError) as exc:
+        errors.append(str(exc))
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
@@ -146,8 +162,11 @@ def main(argv=None):
     new = updated_readme(previous, progress, problems)
 
     if args.command == "sync-readme":
-        if previous != new:
-            path.write_text(new, encoding="utf-8")
+        with judgments.judge_lock(ROOT):
+            current = judgments.current_accepted(judgments.load_accepted(), problems)
+            judgments.atomic_write(report_path, judgments.render_report(current))
+            if previous != new:
+                judgments.atomic_write(path, new)
         print(f"README synchronized: {len(numbers)} solution IDs.")
     elif previous != new:
         print("README progress is stale. Run maintenance.py sync-readme.", file=sys.stderr)

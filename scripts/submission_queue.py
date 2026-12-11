@@ -3,29 +3,25 @@
 import argparse
 import hashlib
 import json
-import re
 
 if __package__:
     from .solutions import ROOT, discover
     from .maintenance import load_progress, batch_ids
-    from .record_judgments import fnv1a
+    from .judgments import fnv1a, load_accepted, problem_slugs
 else:
     from solutions import ROOT, discover
     from maintenance import load_progress, batch_ids
-    from record_judgments import fnv1a
+    from judgments import fnv1a, load_accepted, problem_slugs
 
 
 def submission_queue(start, end, root=ROOT):
     progress = load_progress(root)
     tested = set(batch_ids(progress))
     files = {p.number: p.path for p in discover(root)}
-    latest = root / "judge-results.local.json"
-    accepted = json.loads(latest.read_text(encoding="utf-8")) if latest.is_file() else {}
-    slugs = {}
-    for batch in progress["batches"]:
-        notes = (root / batch["notes"]).read_text(encoding="utf-8")
-        for id_, slug in re.findall(r"\[(\d+)\. [^\]]+\]\(https://leetcode\.com/problems/([a-z0-9-]+)/?\)", notes):
-            slugs[int(id_)] = slug
+    if (root / ".judge/pending.json").exists():
+        raise ValueError("Incomplete verdict update. Retry record_judgments.py first.")
+    accepted = load_accepted(root)
+    slugs = problem_slugs(root, progress)
     entries = []
     for number in range(start, end + 1):
         if number not in tested:
@@ -34,7 +30,7 @@ def submission_queue(start, end, root=ROOT):
             raise ValueError(f"No verified official link for problem {number}")
         raw = files[number].read_bytes()
         previous = accepted.get(str(number), {})
-        if previous.get("status") == "Accepted" and previous.get("source_sha256") == hashlib.sha256(raw).hexdigest():
+        if previous.get("source_sha256") == hashlib.sha256(raw).hexdigest():
             continue
         entries.append([number, slugs[number], len(raw), fnv1a(raw), raw.decode("utf-8")])
     return entries

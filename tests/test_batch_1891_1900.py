@@ -24,3 +24,16 @@ class Batch1891To1900Tests(unittest.TestCase):
         solve=load_solution(1897)().makeEqual
         self.assertTrue(solve(['abc','aabc','bc']))
         self.assertFalse(solve(['ab','a']))
+    def test_1898(self):
+        solve=load_solution(1898)().maximumRemovals
+        self.assertEqual(solve('abcacb','ab',[3,1,0]),2)
+        self.assertEqual(solve('abcbddddd','abcd',[3,2,1,4,5,6]),1)
+    def test_1899(self):
+        solve=load_solution(1899)().mergeTriplets
+        self.assertTrue(solve([[2,5,3],[1,8,4],[1,7,5]],[2,7,5]))
+        self.assertFalse(solve([[3,4,5],[4,5,6]],[3,2,5]))
+    def test_1900(self):
+        solve=load_solution(1900)().earliestAndLatest
+        self.assertEqual(solve(11,2,4),[3,4])
+        self.assertEqual(solve(5,1,5),[1,1])
+        self.assertEqual(solve(2,1,2),[1,1])

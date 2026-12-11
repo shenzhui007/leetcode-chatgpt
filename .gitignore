@@ -3,3 +3,5 @@ __pycache__/
 
 # Account-linked online judge receipts
 judge-results.local.json
+.judge/
+.judge-tmp-*

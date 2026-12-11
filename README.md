@@ -8,9 +8,9 @@ coding problems in Python 3.
 ## Progress
 
 <!-- PROGRESS:START -->
-**1465 distinct Python solutions** stored in this repository.
-The forward review has reached problem **1897**.
-New local-test batches contain **889 solutions**.
+**1960 distinct Python solutions** stored in this repository.
+The forward review has reached problem **2532**.
+New local-test batches contain **1389 solutions**.
 
 | Problem IDs | Solutions |
 | --- | ---: |
@@ -32,11 +32,16 @@ New local-test batches contain **889 solutions**.
 | 1501–1600 | 75 |
 | 1601–1700 | 74 |
 | 1701–1800 | 76 |
-| 1801–1900 | 73 |
-| 2301–2400 | 1 |
-| 2501–2600 | 4 |
+| 1801–1900 | 76 |
+| 1901–2000 | 75 |
+| 2001–2100 | 77 |
+| 2101–2200 | 79 |
+| 2201–2300 | 79 |
+| 2301–2400 | 76 |
+| 2401–2500 | 84 |
+| 2501–2600 | 27 |
 | 2601–2700 | 1 |
-| **Total** | **1465** |
+| **Total** | **1960** |
 
 Batch notes:
 - [792, 801–820](docs/continuation-2026-12.md)
@@ -127,7 +132,71 @@ Batch notes:
 - [1861–1866, 1869–1870](docs/continuation-1861-1870.md)
 - [1871–1872, 1876–1880](docs/continuation-1871-1880.md)
 - [1881–1884, 1886–1889](docs/continuation-1881-1890.md)
-- [1893–1897](docs/continuation-1891-1900.md)
+- [1893–1900](docs/continuation-1891-1900.md)
+- [1901, 1903–1906, 1909–1910](docs/continuation-1901-1910.md)
+- [1911–1916, 1920](docs/continuation-1911-1920.md)
+- [1921–1923, 1925–1930](docs/continuation-1921-1930.md)
+- [1931–1932, 1935–1938](docs/continuation-1931-1940.md)
+- [1941–1948](docs/continuation-1941-1950.md)
+- [1952–1955, 1957–1960](docs/continuation-1951-1960.md)
+- [1961–1964, 1967–1970](docs/continuation-1961-1970.md)
+- [1971, 1974–1977, 1979–1980](docs/continuation-1971-1980.md)
+- [1981–1982, 1984–1987](docs/continuation-1981-1990.md)
+- [1991–1998, 2000](docs/continuation-1991-2000.md)
+- [2001–2003, 2006–2009](docs/continuation-2001-2010.md)
+- [2011–2014, 2016–2019](docs/continuation-2011-2020.md)
+- [2022–2025, 2027–2030](docs/continuation-2021-2030.md)
+- [2032–2035, 2037–2040](docs/continuation-2031-2040.md)
+- [2042–2045, 2047–2050](docs/continuation-2041-2050.md)
+- [2053–2060](docs/continuation-2051-2060.md)
+- [2062–2065, 2068–2070](docs/continuation-2061-2070.md)
+- [2071, 2073–2076, 2078–2080](docs/continuation-2071-2080.md)
+- [2081, 2085–2090](docs/continuation-2081-2090.md)
+- [2091–2092, 2094–2097, 2099–2100](docs/continuation-2091-2100.md)
+- [2101–2106, 2108–2110](docs/continuation-2101-2110.md)
+- [2111, 2114–2117, 2119–2120](docs/continuation-2111-2120.md)
+- [2121–2122, 2124–2127, 2129–2130](docs/continuation-2121-2130.md)
+- [2131–2136, 2138–2140](docs/continuation-2131-2140.md)
+- [2141, 2144–2150](docs/continuation-2141-2150.md)
+- [2151, 2154–2157, 2160](docs/continuation-2151-2160.md)
+- [2161–2167, 2169–2170](docs/continuation-2161-2170.md)
+- [2171–2172, 2176–2180](docs/continuation-2171-2180.md)
+- [2181–2183, 2185–2188, 2190](docs/continuation-2181-2190.md)
+- [2191–2197, 2200](docs/continuation-2191-2200.md)
+- [2201–2203, 2206–2210](docs/continuation-2201-2210.md)
+- [2211–2213, 2215–2218, 2220](docs/continuation-2211-2220.md)
+- [2221–2227](docs/continuation-2221-2230.md)
+- [2231–2236, 2239–2240](docs/continuation-2231-2240.md)
+- [2241–2246, 2248–2250](docs/continuation-2241-2250.md)
+- [2251, 2255–2260](docs/continuation-2251-2260.md)
+- [2261–2262, 2264–2267, 2269–2270](docs/continuation-2261-2270.md)
+- [2271–2276, 2278–2280](docs/continuation-2271-2280.md)
+- [2281, 2283–2290](docs/continuation-2281-2290.md)
+- [2293–2296, 2299–2300](docs/continuation-2291-2300.md)
+- [2301–2306, 2309–2310](docs/continuation-2301-2310.md)
+- [2311–2312, 2315–2320](docs/continuation-2311-2320.md)
+- [2321–2322, 2325–2328](docs/continuation-2321-2330.md)
+- [2331–2338](docs/continuation-2331-2340.md)
+- [2341–2344, 2347–2350](docs/continuation-2341-2350.md)
+- [2351–2354, 2357–2360](docs/continuation-2351-2360.md)
+- [2363–2370](docs/continuation-2361-2370.md)
+- [2373–2376, 2379–2380](docs/continuation-2371-2380.md)
+- [2381–2386, 2389–2390](docs/continuation-2381-2390.md)
+- [2391–2392, 2395–2400](docs/continuation-2391-2400.md)
+- [2401–2402, 2404–2410](docs/continuation-2401-2410.md)
+- [2411–2416, 2418–2420](docs/continuation-2411-2420.md)
+- [2421, 2423–2430](docs/continuation-2421-2430.md)
+- [2432–2435, 2437–2440](docs/continuation-2431-2440.md)
+- [2441–2444, 2446–2449](docs/continuation-2441-2450.md)
+- [2451–2458, 2460](docs/continuation-2451-2460.md)
+- [2461–2463, 2465–2470](docs/continuation-2461-2470.md)
+- [2471–2472, 2475–2478](docs/continuation-2471-2480.md)
+- [2481–2488, 2490](docs/continuation-2481-2490.md)
+- [2491–2493, 2496–2500](docs/continuation-2491-2500.md)
+- [2501–2503, 2506–2509](docs/continuation-2501-2510.md)
+- [2511–2518, 2520](docs/continuation-2511-2520.md)
+- [2521–2523, 2525–2530](docs/continuation-2521-2530.md)
+- [2531–2532](docs/continuation-2531-2540.md)
 <!-- PROGRESS:END -->
 
 The historical solutions were reported as accepted in the original README; this
