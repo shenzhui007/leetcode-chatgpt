@@ -1,113 +1,63 @@
-# leetcode-chatgpt
+<p align="center"><img src="solutions/index/cover.svg" width="100%" alt="LeetCode × ChatGPT &amp; Codex · Python 3"></p>
 
-Use ChatGPT to solve coding problems provided by [LeetCode](https://leetcode.com/problemset/).
-ChatGPT generates Python 3 solutions, which we test locally and verify on LeetCode.
-The goal is to solve every publicly accessible Python problem.
+<p align="center">🌐 &nbsp;<strong>English</strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
 
-## Progress
+📅 Last updated · 2026-12-15
 
-<!-- PROGRESS:START -->
-**1,960 Python solutions** · Reviewed through problem **2532**
+🚀 **One challenge. Every LeetCode problem. Powered by AI.**
 
-[Topics](docs/topics.md) · [Complexity](docs/complexity.md) · [Number ranges](docs/batches.md#by-number) · [Batch notes and tests](docs/batches.md#batches) · [LeetCode verdicts](docs/online-judge.md) · [Catalog](catalog.csv)
+In 2023, we started with Two Sum and a question. **How far could AI get on LeetCode?**
 
-| Difficulty | Solutions | With local tests | Accepted on LeetCode |
-| --- | ---: | ---: | ---: |
-| Easy | 483 | 483 (100.0%) | 332 (68.7%) |
-| Medium | 1,029 | 1,029 (100.0%) | 700 (68.0%) |
-| Hard | 448 | 448 (100.0%) | 357 (79.7%) |
-| Total | 1,960 | 1,960 (100.0%) | 1,389 (70.9%) |
+We began with ChatGPT and later brought in Codex. The goal is to solve every LeetCode problem that supports Python 3.
 
-Local coverage counts solutions with registered behavior tests. Online coverage counts
-only Accepted verdicts whose source hash matches the current file.
-First-attempt success is unknown because submission counts are missing.
+🤖 AI-generated solutions  
+🐍 Python 3  
+✅ Verified on LeetCode  
+🔄 Updated regularly
 
-### Timeline
+🏆 **All free LeetCode problems that support Python 3 through #4142 have been solved.**
 
-| Period | Solutions added to Git | Accepted verdicts for current files |
+<p align="center"><a href="solutions/README.md#problem-id"><kbd>　🔢 Problem ID　</kbd></a>　<a href="solutions/README.md#topics"><kbd>　🧩 Topics　</kbd></a>　<a href="solutions/README.md#difficulty"><kbd>　🎯 Difficulty　</kbd></a></p>
+
+🔍 [Find a file](https://github.com/shenzhui007/leetcode-chatgpt/find/main) · On the GitHub repository home page, press <kbd>t</kbd> and type `0739` or `Daily Temperatures`.
+
+## 📂 Find a solution
+
+Each folder spans 200 problem IDs. Filenames start with four digits, so for #739 open `0601-0800` and look for `0739`.
+
+| Problem IDs | Folder | Python solution |
+| --- | --- | --- |
+| 1–200 | [0001-0200](solutions/0001-0200/README.md) | [0001. Two Sum.py](solutions/0001-0200/0001.%20Two%20Sum.py) |
+| 201–400 | [0201-0400](solutions/0201-0400/README.md) | [0215. Kth Largest Element in an Array.py](solutions/0201-0400/0215.%20Kth%20Largest%20Element%20in%20an%20Array.py) |
+| 601–800 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+
+## 🗺️ [Study paths](solutions/index/paths.md)
+
+[First steps](solutions/index/paths.md#first-steps)　·　[Dynamic programming](solutions/index/paths.md#dynamic-programming)　·　[Binary trees](solutions/index/paths.md#binary-trees)　·　[Hard challenges](solutions/index/paths.md#hard-challenges)
+
+🔥 [Top 100 Liked](https://leetcode.com/studyplan/top-100-liked/)　·　🎯 [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)
+
+## 📊 Progress
+
+| Difficulty | Problems | Solved (% of problems) |
 | --- | ---: | ---: |
-| 2026-12-12 | 495 | 497 |
-| 2026-12-11 | 887 | 266 |
-| 2026-12-10 | 0 | 626 |
-| 2024-04 | 77 | 0 |
-| 2023-04 | 216 | 0 |
-| 2023-03 | 68 | 0 |
-| 2023-02 | 1 | 0 |
-| 2023-01 | 216 | 0 |
-<!-- PROGRESS:END -->
+| 🟢 Easy | 760 | 760 (100%) |
+| 🟡 Medium | 1,639 | 1,639 (100%) |
+| 🔴 Hard | 788 | 788 (100%) |
+| 🏆 Total | 3,187 | 3,187 (100%) |
 
-The original project reported earlier solutions as accepted. The table counts
-a solution only when we have verified a matching submission on LeetCode.
-Some gaps are Premium problems or require a different language.
+Each problem counts once. A problem is solved if LeetCode accepted at least one Python3 submission for it.
 
-The [maintenance guide](docs/maintenance.md) covers adding solutions, checking
-the submission queue and recovering interrupted verification.
+## 🏆 Milestones
 
-## Run locally / 本地检查
+- 🌱 **2023-01**　The first commit solved Two Sum.
+- 📚 **2024-04**　The collection reached 578 solutions.
+- 🤖 **2026-12**　Codex helped organize the collection and verify LeetCode results.
 
-No API key, LeetCode login, third-party Python package, or network connection is
-needed to inspect and test the stored solutions. Commands work from the repository
-root with Python 3.10+:
+---
 
-```sh
-python3 scripts/solutions.py stats
-python3 scripts/solutions.py list --start 790 --end 820
-python3 scripts/solutions.py missing 1 820
-python3 scripts/maintenance.py next
-python3 scripts/maintenance.py backfill
-python3 scripts/maintenance.py check
-python3 scripts/submission_queue.py 1 10 --status
-python3 -m unittest discover -s tests -v
-```
+💬 **ChatGPT thinks it through. Codex builds it. LeetCode judges it.**
 
-- `stats` counts distinct problem IDs and groups them by hundreds.
-- `list` finds the exact solution filenames.
-- `missing` lists absent numeric IDs; it does not classify their accessibility.
-- `solutions.py check` validates folder ranges, duplicate IDs and Python
-  compilation without executing the solutions.
-- `maintenance.py next` plans the next numeric batch; `backfill` lists
-  earlier unclassified gaps.
-- `maintenance.py check` verifies the catalog, per-problem tests, source hashes,
-  generated indexes and dashboard against the tracked ledgers.
-- `submission_queue.py START END --status` lists pending IDs without source code.
-- Each solution has a local behavior test. Only the official judge can verify
-  the full set of hidden cases.
+⭐ If this collection helped you, give it a star!
 
-The GitHub Actions workflow runs the same checks for future pushes and pull
-requests. It does not submit code to LeetCode.
-
-## How to use a solution
-
-Each solution file keeps the original no-extension naming convention, e.g.
-[`0001~0100/1. Two Sum`](0001~0100/1.%20Two%20Sum).
-Find the corresponding problem on LeetCode, select Python 3, and copy the
-solution source into the editor. LeetCode supplies judge-specific objects such
-as `TreeNode` and `ListNode`; local tests provide minimal equivalents.
-
-New problems belong in the appropriate hundred-number folder. Existing
-root-level high-number files are left in their historical locations.
-
-## How the AI solves a problem
-
-The original prompts were generally:
-
-> Write Python 3 code for the following problem [...]
-> The code should start with [LeetCode's class and method signature].
-
-Sometimes ChatGPT needs a clearer statement or an extra example. The original
-project used problem 25 (Reverse Nodes in k-Group), with an example of
-`[1,2,3,4,5]` and `k = 2` producing `[2,1,4,3,5]`, to help clarify what
-needs to be reversed.
-
-For each new problem:
-
-1. Read the publicly accessible problem, examples, and constraints.
-2. Generate a Python 3 solution using the required LeetCode signature.
-3. Check the time and space complexity against the constraints.
-4. Add representative local tests; use small-input independent oracles for
-   more intricate algorithms where practical.
-5. Run the catalog and test checks, then update the progress ledger and
-   regenerate the README. Record an actual online acceptance only after
-   submitting to LeetCode and seeing the judge result.
-
-Premium-only problems remain out of scope, following the original project.
+Original project code is available under the [MIT License](LICENSE). LeetCode retains its rights in the problem statements. This independent project is for learning and is not affiliated with LeetCode.

@@ -1,7 +1,0 @@
-__pycache__/
-*.py[cod]
-
-# Account-linked online judge receipts
-judge-results.local.json
-.judge/
-.judge-tmp-*
