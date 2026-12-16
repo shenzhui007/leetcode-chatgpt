@@ -1,52 +1,43 @@
-<p align="center"><img src="solutions/index/cover.svg" width="100%" alt="LeetCode × ChatGPT &amp; Codex · Python 3"></p>
+<p align="center"><img src="solutions/index/cover.svg" width="100%" alt="LeetCode × ChatGPT &amp; Codex"></p>
 
 <p align="center">🌐 &nbsp;<strong>English</strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
 
-📅 Last updated · 2026-12-15
+From Two Sum to SQL joins, ChatGPT and Codex have solved **3,348 LeetCode problems**. Every solution here passed the LeetCode judge.
 
-🚀 **One challenge. Every LeetCode problem. Powered by AI.**
-
-In 2023, we started with Two Sum and a question. **How far could AI get on LeetCode?**
-
-We began with ChatGPT and later brought in Codex. The goal is to solve every LeetCode problem that supports Python 3.
-
-🤖 AI-generated solutions  
-🐍 Python 3  
-✅ Verified on LeetCode  
-🔄 Updated regularly
-
-🏆 **All free LeetCode problems that support Python 3 through #4142 have been solved.**
+✅ **All free problems through #4142 are included.**　·　📅 Last updated · 2026-12-16
 
 <p align="center"><a href="solutions/README.md#problem-id"><kbd>　🔢 Problem ID　</kbd></a>　<a href="solutions/README.md#topics"><kbd>　🧩 Topics　</kbd></a>　<a href="solutions/README.md#difficulty"><kbd>　🎯 Difficulty　</kbd></a></p>
 
+## 🧰 Browse by language
+
+| Language | Problems | Example folder | Source file |
+| --- | ---: | --- | --- |
+| 🐍 [Python 3](solutions/README.md#problem-id) | 3,187 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+| 🗃️ [MySQL](solutions/index/tools.md#mysql) | 105 | [3201-3400](solutions/3201-3400/README.md) | [3220. Odd and Even Transactions.sql](solutions/3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
+| ⚡ [JavaScript](solutions/index/tools.md#javascript) | 37 | [2601-2800](solutions/2601-2800/README.md) | [2620. Counter.js](solutions/2601-2800/2620.%20Counter.js) |
+| 🐼 [Pandas](solutions/index/tools.md#pandas) | 15 | [2801-3000](solutions/2801-3000/README.md) | [2877. Create a DataFrame from List.py](solutions/2801-3000/2877.%20Create%20a%20DataFrame%20from%20List.py) |
+| 🐚 [Bash](solutions/index/tools.md#bash) | 4 | [0001-0200](solutions/0001-0200/README.md) | [0192. Word Frequency.sh](solutions/0001-0200/0192.%20Word%20Frequency.sh) |
+
+Each folder covers 200 problem IDs. For #739, open `0601-0800` and look for `0739`.
+
 🔍 [Find a file](https://github.com/shenzhui007/leetcode-chatgpt/find/main) · On the GitHub repository home page, press <kbd>t</kbd> and type `0739` or `Daily Temperatures`.
 
-## 📂 Find a solution
+## 📊 Progress
 
-Each folder spans 200 problem IDs. Filenames start with four digits, so for #739 open `0601-0800` and look for `0739`.
+| Difficulty | Problems | Solved (% of problems) |
+| --- | ---: | ---: |
+| 🟢 [Easy](solutions/index/easy.md) | 851 | 851 (100%) |
+| 🟡 [Medium](solutions/index/medium.md) | 1,696 | 1,696 (100%) |
+| 🔴 [Hard](solutions/index/hard.md) | 801 | 801 (100%) |
+| 🏆 Total | 3,348 | 3,348 (100%) |
 
-| Problem IDs | Folder | Python solution |
-| --- | --- | --- |
-| 1–200 | [0001-0200](solutions/0001-0200/README.md) | [0001. Two Sum.py](solutions/0001-0200/0001.%20Two%20Sum.py) |
-| 201–400 | [0201-0400](solutions/0201-0400/README.md) | [0215. Kth Largest Element in an Array.py](solutions/0201-0400/0215.%20Kth%20Largest%20Element%20in%20an%20Array.py) |
-| 601–800 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+Each problem counts once. The percentage shows how many problems in this collection have an accepted solution.
 
 ## 🗺️ [Study paths](solutions/index/paths.md)
 
 [First steps](solutions/index/paths.md#first-steps)　·　[Dynamic programming](solutions/index/paths.md#dynamic-programming)　·　[Binary trees](solutions/index/paths.md#binary-trees)　·　[Hard challenges](solutions/index/paths.md#hard-challenges)
 
 🔥 [Top 100 Liked](https://leetcode.com/studyplan/top-100-liked/)　·　🎯 [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)
-
-## 📊 Progress
-
-| Difficulty | Problems | Solved (% of problems) |
-| --- | ---: | ---: |
-| 🟢 Easy | 760 | 760 (100%) |
-| 🟡 Medium | 1,639 | 1,639 (100%) |
-| 🔴 Hard | 788 | 788 (100%) |
-| 🏆 Total | 3,187 | 3,187 (100%) |
-
-Each problem counts once. A problem is solved if LeetCode accepted at least one Python3 submission for it.
 
 ## 🏆 Milestones
 

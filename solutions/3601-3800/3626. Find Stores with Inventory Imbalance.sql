@@ -1,0 +1,2 @@
+WITH r AS (SELECT store_id,product_name,quantity,ROW_NUMBER() OVER w rn,COUNT(*) OVER(PARTITION BY store_id) cnt,FIRST_VALUE(product_name) OVER w cheapest_product,FIRST_VALUE(quantity) OVER w cheap FROM inventory WINDOW w AS (PARTITION BY store_id ORDER BY price))
+SELECT store_id,store_name,location,product_name most_exp_product,cheapest_product,ROUND(cheap/quantity,2) imbalance_ratio FROM r JOIN stores USING(store_id) WHERE rn=cnt AND cnt>=3 AND cheap>quantity ORDER BY imbalance_ratio DESC,store_name;

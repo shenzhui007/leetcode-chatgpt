@@ -1,0 +1,1 @@
+WITH p AS (SELECT DISTINCT user_id,category FROM ProductPurchases JOIN ProductInfo USING(product_id)) SELECT a.category category1,b.category category2,COUNT(*) customer_count FROM p a JOIN p b ON a.user_id=b.user_id AND a.category<b.category GROUP BY a.category,b.category HAVING COUNT(*)>=3 ORDER BY customer_count DESC,category1,category2;

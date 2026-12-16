@@ -1,0 +1,1 @@
+WITH pos AS (SELECT patient_id,MIN(test_date) d FROM covid_tests WHERE result='Positive' GROUP BY patient_id) SELECT patient_id,patient_name,age,DATEDIFF(MIN(test_date),d) recovery_time FROM pos JOIN patients USING(patient_id) JOIN covid_tests USING(patient_id) WHERE result='Negative' AND test_date>d GROUP BY patient_id,patient_name,age,d ORDER BY recovery_time,patient_name;

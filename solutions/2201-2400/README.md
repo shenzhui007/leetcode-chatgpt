@@ -1,8 +1,8 @@
-# 2201-2400 · 155 solutions
+# 2201-2400 · 156 solutions
 
 [Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
 
-Select a title for the problem statement or **Python** for the code.
+Select a title for the problem statement or the language name for the code.
 
 | ID | Problem | Difficulty | Solution | Topics |
 | --- | --- | --- | --- | --- |
@@ -127,6 +127,7 @@ Select a title for the problem statement or **Python** for the code.
 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 🟡 Medium | [Python](2352.%20Equal%20Row%20and%20Column%20Pairs.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Matrix](../index/topics-2.md#matrix) · [Simulation](../index/topics-2.md#simulation) |
 | 2353 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | 🟡 Medium | [Python](2353.%20Design%20a%20Food%20Rating%20System.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [String](../index/topics-3.md#string) · [Design](../index/topics-1.md#design) · [Heap (Priority Queue)](../index/topics-2.md#heap-priority-queue) · [Ordered Set](../index/topics-2.md#ordered-set) |
 | 2354 | [Number of Excellent Pairs](https://leetcode.com/problems/number-of-excellent-pairs/) | 🔴 Hard | [Python](2354.%20Number%20of%20Excellent%20Pairs.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Binary Search](../index/topics-1.md#binary-search) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) |
+| 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | 🟢 Easy | [MySQL](2356.%20Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher.sql) | [MySQL](../index/tools.md#mysql) |
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | 🟢 Easy | [Python](2357.%20Make%20Array%20Zero%20by%20Subtracting%20Equal%20Amounts.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Greedy](../index/topics-2.md#greedy) · [Sorting](../index/topics-2.md#sorting) · [Heap (Priority Queue)](../index/topics-2.md#heap-priority-queue) · [Simulation](../index/topics-2.md#simulation) |
 | 2358 | [Maximum Number of Groups Entering a Competition](https://leetcode.com/problems/maximum-number-of-groups-entering-a-competition/) | 🟡 Medium | [Python](2358.%20Maximum%20Number%20of%20Groups%20Entering%20a%20Competition.py) | [Array](../index/topics-1.md#array) · [Math](../index/topics-2.md#math) · [Binary Search](../index/topics-1.md#binary-search) · [Greedy](../index/topics-2.md#greedy) |
 | 2359 | [Find Closest Node to Given Two Nodes](https://leetcode.com/problems/find-closest-node-to-given-two-nodes/) | 🟡 Medium | [Python](2359.%20Find%20Closest%20Node%20to%20Given%20Two%20Nodes.py) | [Depth-First Search](../index/topics-1.md#depth-first-search) · [Graph](../index/topics-1.md#graph) |

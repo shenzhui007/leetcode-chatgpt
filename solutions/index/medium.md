@@ -48,6 +48,7 @@
 | 0062 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | [Python](../0001-0200/0062.%20Unique%20Paths.py) |
 | 0063 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | [Python](../0001-0200/0063.%20Unique%20Paths%20II.py) |
 | 0064 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | [Python](../0001-0200/0064.%20Minimum%20Path%20Sum.py) |
+| 0067 | [Add Binary](https://leetcode.com/problems/add-binary/) | [Python](../0001-0200/0067.%20Add%20Binary.py) |
 | 0071 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | [Python](../0001-0200/0071.%20Simplify%20Path.py) |
 | 0072 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | [Python](../0001-0200/0072.%20Edit%20Distance.py) |
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | [Python](../0001-0200/0073.%20Set%20Matrix%20Zeroes.py) |
@@ -108,9 +109,16 @@
 | 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | [Python](../0001-0200/0167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted.py) |
 | 0172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | [Python](../0001-0200/0172.%20Factorial%20Trailing%20Zeroes.py) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | [Python](../0001-0200/0173.%20Binary%20Search%20Tree%20Iterator.py) |
+| 0176 | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | [MySQL](../0001-0200/0176.%20Second%20Highest%20Salary.sql) |
+| 0177 | [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) | [MySQL](../0001-0200/0177.%20Nth%20Highest%20Salary.sql) |
+| 0178 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | [MySQL](../0001-0200/0178.%20Rank%20Scores.sql) |
 | 0179 | [Largest Number](https://leetcode.com/problems/largest-number/) | [Python](../0001-0200/0179.%20Largest%20Number.py) |
+| 0180 | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | [MySQL](../0001-0200/0180.%20Consecutive%20Numbers.sql) |
+| 0184 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | [MySQL](../0001-0200/0184.%20Department%20Highest%20Salary.sql) |
 | 0187 | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | [Python](../0001-0200/0187.%20Repeated%20DNA%20Sequences.py) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [Python](../0001-0200/0189.%20Rotate%20Array.py) |
+| 0192 | [Word Frequency](https://leetcode.com/problems/word-frequency/) | [Bash](../0001-0200/0192.%20Word%20Frequency.sh) |
+| 0194 | [Transpose File](https://leetcode.com/problems/transpose-file/) | [Bash](../0001-0200/0194.%20Transpose%20File.sh) |
 | 0198 | [House Robber](https://leetcode.com/problems/house-robber/) | [Python](../0001-0200/0198.%20House%20Robber.py) |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python](../0001-0200/0199.%20Binary%20Tree%20Right%20Side%20View.py) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Python](../0001-0200/0200.%20Number%20of%20Islands.py) |
@@ -130,6 +138,7 @@
 | 0215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Python](../0201-0400/0215.%20Kth%20Largest%20Element%20in%20an%20Array.py) |
 | 0216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | [Python](../0201-0400/0216.%20Combination%20Sum%20III.py) |
 | 0221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | [Python](../0201-0400/0221.%20Maximal%20Square.py) |
+| 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | [Python](../0201-0400/0222.%20Count%20Complete%20Tree%20Nodes.py) |
 | 0223 | [Rectangle Area](https://leetcode.com/problems/rectangle-area/) | [Python](../0201-0400/0223.%20Rectangle%20Area.py) |
 | 0227 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | [Python](../0201-0400/0227.%20Basic%20Calculator%20II.py) |
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | [Python](../0201-0400/0229.%20Majority%20Element%20II.py) |
@@ -266,6 +275,7 @@
 | 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | [Python](../0401-0600/0540.%20Single%20Element%20in%20a%20Sorted%20Array.py) |
 | 0542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | [Python](../0401-0600/0542.%2001%20Matrix.py) |
 | 0547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | [Python](../0401-0600/0547.%20Number%20of%20Provinces.py) |
+| 0550 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | [MySQL](../0401-0600/0550.%20Game%20Play%20Analysis%20IV.sql) |
 | 0553 | [Optimal Division](https://leetcode.com/problems/optimal-division/) | [Python](../0401-0600/0553.%20Optimal%20Division.py) |
 | 0554 | [Brick Wall](https://leetcode.com/problems/brick-wall/) | [Python](../0401-0600/0554.%20Brick%20Wall.py) |
 | 0556 | [Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/) | [Python](../0401-0600/0556.%20Next%20Greater%20Element%20III.py) |
@@ -273,9 +283,11 @@
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | [Python](../0401-0600/0560.%20Subarray%20Sum%20Equals%20K.py) |
 | 0565 | [Array Nesting](https://leetcode.com/problems/array-nesting/) | [Python](../0401-0600/0565.%20Array%20Nesting.py) |
 | 0567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | [Python](../0401-0600/0567.%20Permutation%20in%20String.py) |
+| 0570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | [MySQL](../0401-0600/0570.%20Managers%20with%20at%20Least%205%20Direct%20Reports.sql) |
 | 0576 | [Out of Boundary Paths](https://leetcode.com/problems/out-of-boundary-paths/) | [Python](../0401-0600/0576.%20Out%20of%20Boundary%20Paths.py) |
 | 0581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | [Python](../0401-0600/0581.%20Shortest%20Unsorted%20Continuous%20Subarray.py) |
 | 0583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings/) | [Python](../0401-0600/0583.%20Delete%20Operation%20for%20Two%20Strings.py) |
+| 0585 | [Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | [MySQL](../0401-0600/0585.%20Investments%20in%202016.sql) |
 | 0592 | [Fraction Addition and Subtraction](https://leetcode.com/problems/fraction-addition-and-subtraction/) | [Python](../0401-0600/0592.%20Fraction%20Addition%20and%20Subtraction.py) |
 | 0593 | [Valid Square](https://leetcode.com/problems/valid-square/) | [Python](../0401-0600/0593.%20Valid%20Square.py) |
 
@@ -283,13 +295,16 @@
 
 | ID | Problem | Solution |
 | --- | --- | --- |
+| 0602 | [Friend Requests II Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | [MySQL](../0601-0800/0602.%20Friend%20Requests%20II%20Who%20Has%20the%20Most%20Friends.sql) |
 | 0606 | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | [Python](../0601-0800/0606.%20Construct%20String%20from%20Binary%20Tree.py) |
+| 0608 | [Tree Node](https://leetcode.com/problems/tree-node/) | [MySQL](../0601-0800/0608.%20Tree%20Node.sql) |
 | 0609 | [Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/) | [Python](../0601-0800/0609.%20Find%20Duplicate%20File%20in%20System.py) |
 | 0611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | [Python](../0601-0800/0611.%20Valid%20Triangle%20Number.py) |
 | 0621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | [Python](../0601-0800/0621.%20Task%20Scheduler.py) |
 | 0622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | [Python](../0601-0800/0622.%20Design%20Circular%20Queue.py) |
 | 0623 | [Add One Row to Tree](https://leetcode.com/problems/add-one-row-to-tree/) | [Python](../0601-0800/0623.%20Add%20One%20Row%20to%20Tree.py) |
 | 0624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays/) | [Python](../0601-0800/0624.%20Maximum%20Distance%20in%20Arrays.py) |
+| 0626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | [MySQL](../0601-0800/0626.%20Exchange%20Seats.sql) |
 | 0633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | [Python](../0601-0800/0633.%20Sum%20of%20Square%20Numbers.py) |
 | 0636 | [Exclusive Time of Functions](https://leetcode.com/problems/exclusive-time-of-functions/) | [Python](../0601-0800/0636.%20Exclusive%20Time%20of%20Functions.py) |
 | 0638 | [Shopping Offers](https://leetcode.com/problems/shopping-offers/) | [Python](../0601-0800/0638.%20Shopping%20Offers.py) |
@@ -508,12 +523,14 @@
 | 1041 | [Robot Bounded In Circle](https://leetcode.com/problems/robot-bounded-in-circle/) | [Python](../1001-1200/1041.%20Robot%20Bounded%20In%20Circle.py) |
 | 1042 | [Flower Planting With No Adjacent](https://leetcode.com/problems/flower-planting-with-no-adjacent/) | [Python](../1001-1200/1042.%20Flower%20Planting%20With%20No%20Adjacent.py) |
 | 1043 | [Partition Array for Maximum Sum](https://leetcode.com/problems/partition-array-for-maximum-sum/) | [Python](../1001-1200/1043.%20Partition%20Array%20for%20Maximum%20Sum.py) |
+| 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | [MySQL](../1001-1200/1045.%20Customers%20Who%20Bought%20All%20Products.sql) |
 | 1048 | [Longest String Chain](https://leetcode.com/problems/longest-string-chain/) | [Python](../1001-1200/1048.%20Longest%20String%20Chain.py) |
 | 1049 | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | [Python](../1001-1200/1049.%20Last%20Stone%20Weight%20II.py) |
 | 1052 | [Grumpy Bookstore Owner](https://leetcode.com/problems/grumpy-bookstore-owner/) | [Python](../1001-1200/1052.%20Grumpy%20Bookstore%20Owner.py) |
 | 1053 | [Previous Permutation With One Swap](https://leetcode.com/problems/previous-permutation-with-one-swap/) | [Python](../1001-1200/1053.%20Previous%20Permutation%20With%20One%20Swap.py) |
 | 1054 | [Distant Barcodes](https://leetcode.com/problems/distant-barcodes/) | [Python](../1001-1200/1054.%20Distant%20Barcodes.py) |
 | 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | [Python](../1001-1200/1061.%20Lexicographically%20Smallest%20Equivalent%20String.py) |
+| 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | [MySQL](../1001-1200/1070.%20Product%20Sales%20Analysis%20III.sql) |
 | 1072 | [Flip Columns For Maximum Number of Equal Rows](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/) | [Python](../1001-1200/1072.%20Flip%20Columns%20For%20Maximum%20Number%20of%20Equal%20Rows.py) |
 | 1073 | [Adding Two Negabinary Numbers](https://leetcode.com/problems/adding-two-negabinary-numbers/) | [Python](../1001-1200/1073.%20Adding%20Two%20Negabinary%20Numbers.py) |
 | 1079 | [Letter Tile Possibilities](https://leetcode.com/problems/letter-tile-possibilities/) | [Python](../1001-1200/1079.%20Letter%20Tile%20Possibilities.py) |
@@ -545,15 +562,19 @@
 | 1146 | [Snapshot Array](https://leetcode.com/problems/snapshot-array/) | [Python](../1001-1200/1146.%20Snapshot%20Array.py) |
 | 1155 | [Number of Dice Rolls With Target Sum](https://leetcode.com/problems/number-of-dice-rolls-with-target-sum/) | [Python](../1001-1200/1155.%20Number%20of%20Dice%20Rolls%20With%20Target%20Sum.py) |
 | 1156 | [Swap For Longest Repeated Character Substring](https://leetcode.com/problems/swap-for-longest-repeated-character-substring/) | [Python](../1001-1200/1156.%20Swap%20For%20Longest%20Repeated%20Character%20Substring.py) |
+| 1158 | [Market Analysis I](https://leetcode.com/problems/market-analysis-i/) | [MySQL](../1001-1200/1158.%20Market%20Analysis%20I.sql) |
 | 1161 | [Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | [Python](../1001-1200/1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree.py) |
 | 1162 | [As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | [Python](../1001-1200/1162.%20As%20Far%20from%20Land%20as%20Possible.py) |
+| 1164 | [Product Price at a Given Date](https://leetcode.com/problems/product-price-at-a-given-date/) | [MySQL](../1001-1200/1164.%20Product%20Price%20at%20a%20Given%20Date.sql) |
 | 1169 | [Invalid Transactions](https://leetcode.com/problems/invalid-transactions/) | [Python](../1001-1200/1169.%20Invalid%20Transactions.py) |
 | 1170 | [Compare Strings by Frequency of the Smallest Character](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/) | [Python](../1001-1200/1170.%20Compare%20Strings%20by%20Frequency%20of%20the%20Smallest%20Character.py) |
 | 1171 | [Remove Zero Sum Consecutive Nodes from Linked List](https://leetcode.com/problems/remove-zero-sum-consecutive-nodes-from-linked-list/) | [Python](../1001-1200/1171.%20Remove%20Zero%20Sum%20Consecutive%20Nodes%20from%20Linked%20List.py) |
+| 1174 | [Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/) | [MySQL](../1001-1200/1174.%20Immediate%20Food%20Delivery%20II.sql) |
 | 1177 | [Can Make Palindrome from Substring](https://leetcode.com/problems/can-make-palindrome-from-substring/) | [Python](../1001-1200/1177.%20Can%20Make%20Palindrome%20from%20Substring.py) |
 | 1186 | [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | [Python](../1001-1200/1186.%20Maximum%20Subarray%20Sum%20with%20One%20Deletion.py) |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) | [Python](../1001-1200/1190.%20Reverse%20Substrings%20Between%20Each%20Pair%20of%20Parentheses.py) |
 | 1191 | [K-Concatenation Maximum Sum](https://leetcode.com/problems/k-concatenation-maximum-sum/) | [Python](../1001-1200/1191.%20K-Concatenation%20Maximum%20Sum.py) |
+| 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | [MySQL](../1001-1200/1193.%20Monthly%20Transactions%20I.sql) |
 | 1195 | [Fizz Buzz Multithreaded](https://leetcode.com/problems/fizz-buzz-multithreaded/) | [Python](../1001-1200/1195.%20Fizz%20Buzz%20Multithreaded.py) |
 
 ## 1201-1400
@@ -562,6 +583,7 @@
 | --- | --- | --- |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Python](../1201-1400/1201.%20Ugly%20Number%20III.py) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | [Python](../1201-1400/1202.%20Smallest%20String%20With%20Swaps.py) |
+| 1204 | [Last Person to Fit in the Bus](https://leetcode.com/problems/last-person-to-fit-in-the-bus/) | [MySQL](../1201-1400/1204.%20Last%20Person%20to%20Fit%20in%20the%20Bus.sql) |
 | 1208 | [Get Equal Substrings Within Budget](https://leetcode.com/problems/get-equal-substrings-within-budget/) | [Python](../1201-1400/1208.%20Get%20Equal%20Substrings%20Within%20Budget.py) |
 | 1209 | [Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/) | [Python](../1201-1400/1209.%20Remove%20All%20Adjacent%20Duplicates%20in%20String%20II.py) |
 | 1218 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/) | [Python](../1201-1400/1218.%20Longest%20Arithmetic%20Subsequence%20of%20Given%20Difference.py) |
@@ -603,6 +625,7 @@
 | 1315 | [Sum of Nodes with Even-Valued Grandparent](https://leetcode.com/problems/sum-of-nodes-with-even-valued-grandparent/) | [Python](../1201-1400/1315.%20Sum%20of%20Nodes%20with%20Even-Valued%20Grandparent.py) |
 | 1318 | [Minimum Flips to Make a OR b Equal to c](https://leetcode.com/problems/minimum-flips-to-make-a-or-b-equal-to-c/) | [Python](../1201-1400/1318.%20Minimum%20Flips%20to%20Make%20a%20OR%20b%20Equal%20to%20c.py) |
 | 1319 | [Number of Operations to Make Network Connected](https://leetcode.com/problems/number-of-operations-to-make-network-connected/) | [Python](../1201-1400/1319.%20Number%20of%20Operations%20to%20Make%20Network%20Connected.py) |
+| 1321 | [Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | [MySQL](../1201-1400/1321.%20Restaurant%20Growth.sql) |
 | 1324 | [Print Words Vertically](https://leetcode.com/problems/print-words-vertically/) | [Python](../1201-1400/1324.%20Print%20Words%20Vertically.py) |
 | 1325 | [Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value/) | [Python](../1201-1400/1325.%20Delete%20Leaves%20With%20a%20Given%20Value.py) |
 | 1328 | [Break a Palindrome](https://leetcode.com/problems/break-a-palindrome/) | [Python](../1201-1400/1328.%20Break%20a%20Palindrome.py) |
@@ -611,6 +634,7 @@
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | [Python](../1201-1400/1334.%20Find%20the%20City%20With%20the%20Smallest%20Number%20of%20Neighbors%20at%20a%20Threshold%20Distance.py) |
 | 1338 | [Reduce Array Size to The Half](https://leetcode.com/problems/reduce-array-size-to-the-half/) | [Python](../1201-1400/1338.%20Reduce%20Array%20Size%20to%20The%20Half.py) |
 | 1339 | [Maximum Product of Splitted Binary Tree](https://leetcode.com/problems/maximum-product-of-splitted-binary-tree/) | [Python](../1201-1400/1339.%20Maximum%20Product%20of%20Splitted%20Binary%20Tree.py) |
+| 1341 | [Movie Rating](https://leetcode.com/problems/movie-rating/) | [MySQL](../1201-1400/1341.%20Movie%20Rating.sql) |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | [Python](../1201-1400/1343.%20Number%20of%20Sub-arrays%20of%20Size%20K%20and%20Average%20Greater%20than%20or%20Equal%20to%20Threshold.py) |
 | 1344 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | [Python](../1201-1400/1344.%20Angle%20Between%20Hands%20of%20a%20Clock.py) |
 | 1347 | [Minimum Number of Steps to Make Two Strings Anagram](https://leetcode.com/problems/minimum-number-of-steps-to-make-two-strings-anagram/) | [Python](../1201-1400/1347.%20Minimum%20Number%20of%20Steps%20to%20Make%20Two%20Strings%20Anagram.py) |
@@ -633,6 +657,7 @@
 | 1387 | [Sort Integers by The Power Value](https://leetcode.com/problems/sort-integers-by-the-power-value/) | [Python](../1201-1400/1387.%20Sort%20Integers%20by%20The%20Power%20Value.py) |
 | 1390 | [Four Divisors](https://leetcode.com/problems/four-divisors/) | [Python](../1201-1400/1390.%20Four%20Divisors.py) |
 | 1391 | [Check if There is a Valid Path in a Grid](https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid/) | [Python](../1201-1400/1391.%20Check%20if%20There%20is%20a%20Valid%20Path%20in%20a%20Grid.py) |
+| 1393 | [Capital GainLoss](https://leetcode.com/problems/capital-gainloss/) | [MySQL](../1201-1400/1393.%20Capital%20GainLoss.sql) |
 | 1395 | [Count Number of Teams](https://leetcode.com/problems/count-number-of-teams/) | [Python](../1201-1400/1395.%20Count%20Number%20of%20Teams.py) |
 | 1396 | [Design Underground System](https://leetcode.com/problems/design-underground-system/) | [Python](../1201-1400/1396.%20Design%20Underground%20System.py) |
 | 1400 | [Construct K Palindrome Strings](https://leetcode.com/problems/construct-k-palindrome-strings/) | [Python](../1201-1400/1400.%20Construct%20K%20Palindrome%20Strings.py) |
@@ -840,6 +865,7 @@
 | 1904 | [The Number of Full Rounds You Have Played](https://leetcode.com/problems/the-number-of-full-rounds-you-have-played/) | [Python](../1801-2000/1904.%20The%20Number%20of%20Full%20Rounds%20You%20Have%20Played.py) |
 | 1905 | [Count Sub Islands](https://leetcode.com/problems/count-sub-islands/) | [Python](../1801-2000/1905.%20Count%20Sub%20Islands.py) |
 | 1906 | [Minimum Absolute Difference Queries](https://leetcode.com/problems/minimum-absolute-difference-queries/) | [Python](../1801-2000/1906.%20Minimum%20Absolute%20Difference%20Queries.py) |
+| 1907 | [Count Salary Categories](https://leetcode.com/problems/count-salary-categories/) | [MySQL](../1801-2000/1907.%20Count%20Salary%20Categories.sql) |
 | 1910 | [Remove All Occurrences of a Substring](https://leetcode.com/problems/remove-all-occurrences-of-a-substring/) | [Python](../1801-2000/1910.%20Remove%20All%20Occurrences%20of%20a%20Substring.py) |
 | 1911 | [Maximum Alternating Subsequence Sum](https://leetcode.com/problems/maximum-alternating-subsequence-sum/) | [Python](../1801-2000/1911.%20Maximum%20Alternating%20Subsequence%20Sum.py) |
 | 1914 | [Cyclically Rotating a Grid](https://leetcode.com/problems/cyclically-rotating-a-grid/) | [Python](../1801-2000/1914.%20Cyclically%20Rotating%20a%20Grid.py) |
@@ -849,6 +875,7 @@
 | 1926 | [Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | [Python](../1801-2000/1926.%20Nearest%20Exit%20from%20Entrance%20in%20Maze.py) |
 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game/) | [Python](../1801-2000/1927.%20Sum%20Game.py) |
 | 1930 | [Unique Length-3 Palindromic Subsequences](https://leetcode.com/problems/unique-length-3-palindromic-subsequences/) | [Python](../1801-2000/1930.%20Unique%20Length-3%20Palindromic%20Subsequences.py) |
+| 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | [MySQL](../1801-2000/1934.%20Confirmation%20Rate.sql) |
 | 1936 | [Add Minimum Number of Rungs](https://leetcode.com/problems/add-minimum-number-of-rungs/) | [Python](../1801-2000/1936.%20Add%20Minimum%20Number%20of%20Rungs.py) |
 | 1937 | [Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost/) | [Python](../1801-2000/1937.%20Maximum%20Number%20of%20Points%20with%20Cost.py) |
 | 1942 | [The Number of the Smallest Unoccupied Chair](https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/) | [Python](../1801-2000/1942.%20The%20Number%20of%20the%20Smallest%20Unoccupied%20Chair.py) |
@@ -1140,9 +1167,18 @@
 | 2611 | [Mice and Cheese](https://leetcode.com/problems/mice-and-cheese/) | [Python](../2601-2800/2611.%20Mice%20and%20Cheese.py) |
 | 2615 | [Sum of Distances](https://leetcode.com/problems/sum-of-distances/) | [Python](../2601-2800/2615.%20Sum%20of%20Distances.py) |
 | 2616 | [Minimize the Maximum Difference of Pairs](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/) | [Python](../2601-2800/2616.%20Minimize%20the%20Maximum%20Difference%20of%20Pairs.py) |
+| 2618 | [Check if Object Instance of Class](https://leetcode.com/problems/check-if-object-instance-of-class/) | [JavaScript](../2601-2800/2618.%20Check%20if%20Object%20Instance%20of%20Class.js) |
+| 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit/) | [JavaScript](../2601-2800/2622.%20Cache%20With%20Time%20Limit.js) |
+| 2623 | [Memoize](https://leetcode.com/problems/memoize/) | [JavaScript](../2601-2800/2623.%20Memoize.js) |
+| 2624 | [Snail Traversal](https://leetcode.com/problems/snail-traversal/) | [JavaScript](../2601-2800/2624.%20Snail%20Traversal.js) |
+| 2625 | [Flatten Deeply Nested Array](https://leetcode.com/problems/flatten-deeply-nested-array/) | [JavaScript](../2601-2800/2625.%20Flatten%20Deeply%20Nested%20Array.js) |
+| 2627 | [Debounce](https://leetcode.com/problems/debounce/) | [JavaScript](../2601-2800/2627.%20Debounce.js) |
+| 2631 | [Group By](https://leetcode.com/problems/group-by/) | [JavaScript](../2601-2800/2631.%20Group%20By.js) |
+| 2637 | [Promise Time Limit](https://leetcode.com/problems/promise-time-limit/) | [JavaScript](../2601-2800/2637.%20Promise%20Time%20Limit.js) |
 | 2640 | [Find the Score of All Prefixes of an Array](https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/) | [Python](../2601-2800/2640.%20Find%20the%20Score%20of%20All%20Prefixes%20of%20an%20Array.py) |
 | 2641 | [Cousins in Binary Tree II](https://leetcode.com/problems/cousins-in-binary-tree-ii/) | [Python](../2601-2800/2641.%20Cousins%20in%20Binary%20Tree%20II.py) |
 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | [Python](../2601-2800/2645.%20Minimum%20Additions%20to%20Make%20Valid%20String.py) |
+| 2649 | [Nested Array Generator](https://leetcode.com/problems/nested-array-generator/) | [JavaScript](../2601-2800/2649.%20Nested%20Array%20Generator.js) |
 | 2653 | [Sliding Subarray Beauty](https://leetcode.com/problems/sliding-subarray-beauty/) | [Python](../2601-2800/2653.%20Sliding%20Subarray%20Beauty.py) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | [Python](../2601-2800/2654.%20Minimum%20Number%20of%20Operations%20to%20Make%20All%20Array%20Elements%20Equal%20to%201.py) |
 | 2657 | [Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | [Python](../2601-2800/2657.%20Find%20the%20Prefix%20Common%20Array%20of%20Two%20Arrays.py) |
@@ -1157,12 +1193,17 @@
 | 2683 | [Neighboring Bitwise XOR](https://leetcode.com/problems/neighboring-bitwise-xor/) | [Python](../2601-2800/2683.%20Neighboring%20Bitwise%20XOR.py) |
 | 2684 | [Maximum Number of Moves in a Grid](https://leetcode.com/problems/maximum-number-of-moves-in-a-grid/) | [Python](../2601-2800/2684.%20Maximum%20Number%20of%20Moves%20in%20a%20Grid.py) |
 | 2685 | [Count the Number of Complete Components](https://leetcode.com/problems/count-the-number-of-complete-components/) | [Python](../2601-2800/2685.%20Count%20the%20Number%20of%20Complete%20Components.py) |
+| 2693 | [Call Function with Custom Context](https://leetcode.com/problems/call-function-with-custom-context/) | [JavaScript](../2601-2800/2693.%20Call%20Function%20with%20Custom%20Context.js) |
+| 2694 | [Event Emitter](https://leetcode.com/problems/event-emitter/) | [JavaScript](../2601-2800/2694.%20Event%20Emitter.js) |
 | 2698 | [Find the Punishment Number of an Integer](https://leetcode.com/problems/find-the-punishment-number-of-an-integer/) | [Python](../2601-2800/2698.%20Find%20the%20Punishment%20Number%20of%20an%20Integer.py) |
+| 2705 | [Compact Object](https://leetcode.com/problems/compact-object/) | [JavaScript](../2601-2800/2705.%20Compact%20Object.js) |
 | 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | [Python](../2601-2800/2707.%20Extra%20Characters%20in%20a%20String.py) |
 | 2708 | [Maximum Strength of a Group](https://leetcode.com/problems/maximum-strength-of-a-group/) | [Python](../2601-2800/2708.%20Maximum%20Strength%20of%20a%20Group.py) |
 | 2711 | [Difference of Number of Distinct Values on Diagonals](https://leetcode.com/problems/difference-of-number-of-distinct-values-on-diagonals/) | [Python](../2601-2800/2711.%20Difference%20of%20Number%20of%20Distinct%20Values%20on%20Diagonals.py) |
 | 2712 | [Minimum Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-cost-to-make-all-characters-equal/) | [Python](../2601-2800/2712.%20Minimum%20Cost%20to%20Make%20All%20Characters%20Equal.py) |
 | 2718 | [Sum of Matrix After Queries](https://leetcode.com/problems/sum-of-matrix-after-queries/) | [Python](../2601-2800/2718.%20Sum%20of%20Matrix%20After%20Queries.py) |
+| 2721 | [Execute Asynchronous Functions in Parallel](https://leetcode.com/problems/execute-asynchronous-functions-in-parallel/) | [JavaScript](../2601-2800/2721.%20Execute%20Asynchronous%20Functions%20in%20Parallel.js) |
+| 2722 | [Join Two Arrays by ID](https://leetcode.com/problems/join-two-arrays-by-id/) | [JavaScript](../2601-2800/2722.%20Join%20Two%20Arrays%20by%20ID.js) |
 | 2730 | [Find the Longest Semi-Repetitive Substring](https://leetcode.com/problems/find-the-longest-semi-repetitive-substring/) | [Python](../2601-2800/2730.%20Find%20the%20Longest%20Semi-Repetitive%20Substring.py) |
 | 2731 | [Movement of Robots](https://leetcode.com/problems/movement-of-robots/) | [Python](../2601-2800/2731.%20Movement%20of%20Robots.py) |
 | 2734 | [Lexicographically Smallest String After Substring Operation](https://leetcode.com/problems/lexicographically-smallest-string-after-substring-operation/) | [Python](../2601-2800/2734.%20Lexicographically%20Smallest%20String%20After%20Substring%20Operation.py) |
@@ -1352,6 +1393,7 @@
 | 3212 | [Count Submatrices With Equal Frequency of X and Y](https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/) | [Python](../3201-3400/3212.%20Count%20Submatrices%20With%20Equal%20Frequency%20of%20X%20and%20Y.py) |
 | 3217 | [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) | [Python](../3201-3400/3217.%20Delete%20Nodes%20From%20Linked%20List%20Present%20in%20Array.py) |
 | 3218 | [Minimum Cost for Cutting Cake I](https://leetcode.com/problems/minimum-cost-for-cutting-cake-i/) | [Python](../3201-3400/3218.%20Minimum%20Cost%20for%20Cutting%20Cake%20I.py) |
+| 3220 | [Odd and Even Transactions](https://leetcode.com/problems/odd-and-even-transactions/) | [MySQL](../3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
 | 3223 | [Minimum Length of String After Operations](https://leetcode.com/problems/minimum-length-of-string-after-operations/) | [Python](../3201-3400/3223.%20Minimum%20Length%20of%20String%20After%20Operations.py) |
 | 3224 | [Minimum Array Changes to Make Differences Equal](https://leetcode.com/problems/minimum-array-changes-to-make-differences-equal/) | [Python](../3201-3400/3224.%20Minimum%20Array%20Changes%20to%20Make%20Differences%20Equal.py) |
 | 3227 | [Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | [Python](../3201-3400/3227.%20Vowels%20Game%20in%20a%20String.py) |
@@ -1426,6 +1468,7 @@
 | 3413 | [Maximum Coins From K Consecutive Bags](https://leetcode.com/problems/maximum-coins-from-k-consecutive-bags/) | [Python](../3401-3600/3413.%20Maximum%20Coins%20From%20K%20Consecutive%20Bags.py) |
 | 3418 | [Maximum Amount of Money Robot Can Earn](https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/) | [Python](../3401-3600/3418.%20Maximum%20Amount%20of%20Money%20Robot%20Can%20Earn.py) |
 | 3419 | [Minimize the Maximum Edge Weight of Graph](https://leetcode.com/problems/minimize-the-maximum-edge-weight-of-graph/) | [Python](../3401-3600/3419.%20Minimize%20the%20Maximum%20Edge%20Weight%20of%20Graph.py) |
+| 3421 | [Find Students Who Improved](https://leetcode.com/problems/find-students-who-improved/) | [MySQL](../3401-3600/3421.%20Find%20Students%20Who%20Improved.sql) |
 | 3424 | [Minimum Cost to Make Arrays Identical](https://leetcode.com/problems/minimum-cost-to-make-arrays-identical/) | [Python](../3401-3600/3424.%20Minimum%20Cost%20to%20Make%20Arrays%20Identical.py) |
 | 3428 | [Maximum and Minimum Sums of at Most Size K Subsequences](https://leetcode.com/problems/maximum-and-minimum-sums-of-at-most-size-k-subsequences/) | [Python](../3401-3600/3428.%20Maximum%20and%20Minimum%20Sums%20of%20at%20Most%20Size%20K%20Subsequences.py) |
 | 3429 | [Paint House IV](https://leetcode.com/problems/paint-house-iv/) | [Python](../3401-3600/3429.%20Paint%20House%20IV.py) |
@@ -1444,6 +1487,7 @@
 | 3469 | [Find Minimum Cost to Remove Array Elements](https://leetcode.com/problems/find-minimum-cost-to-remove-array-elements/) | [Python](../3401-3600/3469.%20Find%20Minimum%20Cost%20to%20Remove%20Array%20Elements.py) |
 | 3472 | [Longest Palindromic Subsequence After at Most K Operations](https://leetcode.com/problems/longest-palindromic-subsequence-after-at-most-k-operations/) | [Python](../3401-3600/3472.%20Longest%20Palindromic%20Subsequence%20After%20at%20Most%20K%20Operations.py) |
 | 3473 | [Sum of K Subarrays With Length at Least M](https://leetcode.com/problems/sum-of-k-subarrays-with-length-at-least-m/) | [Python](../3401-3600/3473.%20Sum%20of%20K%20Subarrays%20With%20Length%20at%20Least%20M.py) |
+| 3475 | [DNA Pattern Recognition](https://leetcode.com/problems/dna-pattern-recognition/) | [MySQL](../3401-3600/3475.%20DNA%20Pattern%20Recognition.sql) |
 | 3478 | [Choose K Elements With Maximum Sum](https://leetcode.com/problems/choose-k-elements-with-maximum-sum/) | [Python](../3401-3600/3478.%20Choose%20K%20Elements%20With%20Maximum%20Sum.py) |
 | 3479 | [Fruits Into Baskets III](https://leetcode.com/problems/fruits-into-baskets-iii/) | [Python](../3401-3600/3479.%20Fruits%20Into%20Baskets%20III.py) |
 | 3484 | [Design Spreadsheet](https://leetcode.com/problems/design-spreadsheet/) | [Python](../3401-3600/3484.%20Design%20Spreadsheet.py) |
@@ -1451,12 +1495,14 @@
 | 3489 | [Zero Array Transformation IV](https://leetcode.com/problems/zero-array-transformation-iv/) | [Python](../3401-3600/3489.%20Zero%20Array%20Transformation%20IV.py) |
 | 3493 | [Properties Graph](https://leetcode.com/problems/properties-graph/) | [Python](../3401-3600/3493.%20Properties%20Graph.py) |
 | 3494 | [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | [Python](../3401-3600/3494.%20Find%20the%20Minimum%20Amount%20of%20Time%20to%20Brew%20Potions.py) |
+| 3497 | [Analyze Subscription Conversion](https://leetcode.com/problems/analyze-subscription-conversion/) | [MySQL](../3401-3600/3497.%20Analyze%20Subscription%20Conversion.sql) |
 | 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | [Python](../3401-3600/3499.%20Maximize%20Active%20Section%20with%20Trade%20I.py) |
 | 3503 | [Longest Palindrome After Substring Concatenation I](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-i/) | [Python](../3401-3600/3503.%20Longest%20Palindrome%20After%20Substring%20Concatenation%20I.py) |
 | 3508 | [Implement Router](https://leetcode.com/problems/implement-router/) | [Python](../3401-3600/3508.%20Implement%20Router.py) |
 | 3513 | [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | [Python](../3401-3600/3513.%20Number%20of%20Unique%20XOR%20Triplets%20I.py) |
 | 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | [Python](../3401-3600/3514.%20Number%20of%20Unique%20XOR%20Triplets%20II.py) |
 | 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | [Python](../3401-3600/3517.%20Smallest%20Palindromic%20Rearrangement%20I.py) |
+| 3521 | [Find Product Recommendation Pairs](https://leetcode.com/problems/find-product-recommendation-pairs/) | [MySQL](../3401-3600/3521.%20Find%20Product%20Recommendation%20Pairs.sql) |
 | 3522 | [Calculate Score After Performing Instructions](https://leetcode.com/problems/calculate-score-after-performing-instructions/) | [Python](../3401-3600/3522.%20Calculate%20Score%20After%20Performing%20Instructions.py) |
 | 3523 | [Make Array Non-decreasing](https://leetcode.com/problems/make-array-non-decreasing/) | [Python](../3401-3600/3523.%20Make%20Array%20Non-decreasing.py) |
 | 3524 | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | [Python](../3401-3600/3524.%20Find%20X%20Value%20of%20Array%20I.py) |
@@ -1475,6 +1521,7 @@
 | 3557 | [Find Maximum Number of Non Intersecting Substrings](https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/) | [Python](../3401-3600/3557.%20Find%20Maximum%20Number%20of%20Non%20Intersecting%20Substrings.py) |
 | 3558 | [Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/) | [Python](../3401-3600/3558.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20I.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Python](../3401-3600/3561.%20Resulting%20String%20After%20Adjacent%20Removals.py) |
+| 3564 | [Seasonal Sales Analysis](https://leetcode.com/problems/seasonal-sales-analysis/) | [MySQL](../3401-3600/3564.%20Seasonal%20Sales%20Analysis.sql) |
 | 3566 | [Partition Array into Two Equal Product Subsets](https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/) | [Python](../3401-3600/3566.%20Partition%20Array%20into%20Two%20Equal%20Product%20Subsets.py) |
 | 3567 | [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/) | [Python](../3401-3600/3567.%20Minimum%20Absolute%20Difference%20in%20Sliding%20Submatrix.py) |
 | 3568 | [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | [Python](../3401-3600/3568.%20Minimum%20Moves%20to%20Clean%20the%20Classroom.py) |
@@ -1483,8 +1530,10 @@
 | 3576 | [Transform Array to All Equal Elements](https://leetcode.com/problems/transform-array-to-all-equal-elements/) | [Python](../3401-3600/3576.%20Transform%20Array%20to%20All%20Equal%20Elements.py) |
 | 3577 | [Count the Number of Computer Unlocking Permutations](https://leetcode.com/problems/count-the-number-of-computer-unlocking-permutations/) | [Python](../3401-3600/3577.%20Count%20the%20Number%20of%20Computer%20Unlocking%20Permutations.py) |
 | 3578 | [Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/) | [Python](../3401-3600/3578.%20Count%20Partitions%20With%20Max-Min%20Difference%20at%20Most%20K.py) |
+| 3580 | [Find Consistently Improving Employees](https://leetcode.com/problems/find-consistently-improving-employees/) | [MySQL](../3401-3600/3580.%20Find%20Consistently%20Improving%20Employees.sql) |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [Python](../3401-3600/3583.%20Count%20Special%20Triplets.py) |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [Python](../3401-3600/3584.%20Maximum%20Product%20of%20First%20and%20Last%20Elements%20of%20a%20Subsequence.py) |
+| 3586 | [Find COVID Recovery Patients](https://leetcode.com/problems/find-covid-recovery-patients/) | [MySQL](../3401-3600/3586.%20Find%20COVID%20Recovery%20Patients.sql) |
 | 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [Python](../3401-3600/3587.%20Minimum%20Adjacent%20Swaps%20to%20Alternate%20Parity.py) |
 | 3588 | [Find Maximum Area of a Triangle](https://leetcode.com/problems/find-maximum-area-of-a-triangle/) | [Python](../3401-3600/3588.%20Find%20Maximum%20Area%20of%20a%20Triangle.py) |
 | 3589 | [Count Prime-Gap Balanced Subarrays](https://leetcode.com/problems/count-prime-gap-balanced-subarrays/) | [Python](../3401-3600/3589.%20Count%20Prime-Gap%20Balanced%20Subarrays.py) |
@@ -1498,15 +1547,18 @@
 
 | ID | Problem | Solution |
 | --- | --- | --- |
+| 3601 | [Find Drivers with Improved Fuel Efficiency](https://leetcode.com/problems/find-drivers-with-improved-fuel-efficiency/) | [MySQL](../3601-3800/3601.%20Find%20Drivers%20with%20Improved%20Fuel%20Efficiency.sql) |
 | 3603 | [Minimum Cost Path with Alternating Directions II](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/) | [Python](../3601-3800/3603.%20Minimum%20Cost%20Path%20with%20Alternating%20Directions%20II.py) |
 | 3604 | [Minimum Time to Reach Destination in Directed Graph](https://leetcode.com/problems/minimum-time-to-reach-destination-in-directed-graph/) | [Python](../3601-3800/3604.%20Minimum%20Time%20to%20Reach%20Destination%20in%20Directed%20Graph.py) |
 | 3607 | [Power Grid Maintenance](https://leetcode.com/problems/power-grid-maintenance/) | [Python](../3601-3800/3607.%20Power%20Grid%20Maintenance.py) |
 | 3608 | [Minimum Time for K Connected Components](https://leetcode.com/problems/minimum-time-for-k-connected-components/) | [Python](../3601-3800/3608.%20Minimum%20Time%20for%20K%20Connected%20Components.py) |
+| 3611 | [Find Overbooked Employees](https://leetcode.com/problems/find-overbooked-employees/) | [MySQL](../3601-3800/3611.%20Find%20Overbooked%20Employees.sql) |
 | 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | [Python](../3601-3800/3612.%20Process%20String%20with%20Special%20Operations%20I.py) |
 | 3613 | [Minimize Maximum Component Cost](https://leetcode.com/problems/minimize-maximum-component-cost/) | [Python](../3601-3800/3613.%20Minimize%20Maximum%20Component%20Cost.py) |
 | 3618 | [Split Array by Prime Indices](https://leetcode.com/problems/split-array-by-prime-indices/) | [Python](../3601-3800/3618.%20Split%20Array%20by%20Prime%20Indices.py) |
 | 3619 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [Python](../3601-3800/3619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K.py) |
 | 3623 | [Count Number of Trapezoids I](https://leetcode.com/problems/count-number-of-trapezoids-i/) | [Python](../3601-3800/3623.%20Count%20Number%20of%20Trapezoids%20I.py) |
+| 3626 | [Find Stores with Inventory Imbalance](https://leetcode.com/problems/find-stores-with-inventory-imbalance/) | [MySQL](../3601-3800/3626.%20Find%20Stores%20with%20Inventory%20Imbalance.sql) |
 | 3627 | [Maximum Median Sum of Subsequences of Size 3](https://leetcode.com/problems/maximum-median-sum-of-subsequences-of-size-3/) | [Python](../3601-3800/3627.%20Maximum%20Median%20Sum%20of%20Subsequences%20of%20Size%203.py) |
 | 3628 | [Maximum Number of Subsequences After One Inserting](https://leetcode.com/problems/maximum-number-of-subsequences-after-one-inserting/) | [Python](../3601-3800/3628.%20Maximum%20Number%20of%20Subsequences%20After%20One%20Inserting.py) |
 | 3629 | [Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | [Python](../3601-3800/3629.%20Minimum%20Jumps%20to%20Reach%20End%20via%20Prime%20Teleportation.py) |
@@ -1514,6 +1566,7 @@
 | 3635 | [Earliest Finish Time for Land and Water Rides II](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/) | [Python](../3601-3800/3635.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20II.py) |
 | 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | [Python](../3601-3800/3638.%20Maximum%20Balanced%20Shipments.py) |
 | 3639 | [Minimum Time to Activate String](https://leetcode.com/problems/minimum-time-to-activate-string/) | [Python](../3601-3800/3639.%20Minimum%20Time%20to%20Activate%20String.py) |
+| 3642 | [Find Books with Polarized Opinions](https://leetcode.com/problems/find-books-with-polarized-opinions/) | [MySQL](../3601-3800/3642.%20Find%20Books%20with%20Polarized%20Opinions.sql) |
 | 3644 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | [Python](../3601-3800/3644.%20Maximum%20K%20to%20Sort%20a%20Permutation.py) |
 | 3645 | [Maximum Total from Optimal Activation Order](https://leetcode.com/problems/maximum-total-from-optimal-activation-order/) | [Python](../3601-3800/3645.%20Maximum%20Total%20from%20Optimal%20Activation%20Order.py) |
 | 3648 | [Minimum Sensors to Cover Grid](https://leetcode.com/problems/minimum-sensors-to-cover-grid/) | [Python](../3601-3800/3648.%20Minimum%20Sensors%20to%20Cover%20Grid.py) |
@@ -1522,6 +1575,7 @@
 | 3652 | [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | [Python](../3601-3800/3652.%20Best%20Time%20to%20Buy%20and%20Sell%20Stock%20using%20Strategy.py) |
 | 3653 | [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | [Python](../3601-3800/3653.%20XOR%20After%20Range%20Multiplication%20Queries%20I.py) |
 | 3654 | [Minimum Sum After Divisible Sum Deletions](https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/) | [Python](../3601-3800/3654.%20Minimum%20Sum%20After%20Divisible%20Sum%20Deletions.py) |
+| 3657 | [Find Loyal Customers](https://leetcode.com/problems/find-loyal-customers/) | [MySQL](../3601-3800/3657.%20Find%20Loyal%20Customers.sql) |
 | 3659 | [Partition Array Into K-Distinct Groups](https://leetcode.com/problems/partition-array-into-k-distinct-groups/) | [Python](../3601-3800/3659.%20Partition%20Array%20Into%20K-Distinct%20Groups.py) |
 | 3660 | [Jump Game IX](https://leetcode.com/problems/jump-game-ix/) | [Python](../3601-3800/3660.%20Jump%20Game%20IX.py) |
 | 3664 | [Two-Letter Card Game](https://leetcode.com/problems/two-letter-card-game/) | [Python](../3601-3800/3664.%20Two-Letter%20Card%20Game.py) |
@@ -1540,10 +1594,12 @@
 | 3698 | [Split Array With Minimum Difference](https://leetcode.com/problems/split-array-with-minimum-difference/) | [Python](../3601-3800/3698.%20Split%20Array%20With%20Minimum%20Difference.py) |
 | 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | [Python](../3601-3800/3702.%20Longest%20Subsequence%20With%20Non-Zero%20Bitwise%20XOR.py) |
 | 3703 | [Remove K-Balanced Substrings](https://leetcode.com/problems/remove-k-balanced-substrings/) | [Python](../3601-3800/3703.%20Remove%20K-Balanced%20Substrings.py) |
+| 3705 | [Find Golden Hour Customers](https://leetcode.com/problems/find-golden-hour-customers/) | [MySQL](../3601-3800/3705.%20Find%20Golden%20Hour%20Customers.sql) |
 | 3708 | [Longest Fibonacci Subarray](https://leetcode.com/problems/longest-fibonacci-subarray/) | [Python](../3601-3800/3708.%20Longest%20Fibonacci%20Subarray.py) |
 | 3709 | [Design Exam Scores Tracker](https://leetcode.com/problems/design-exam-scores-tracker/) | [Python](../3601-3800/3709.%20Design%20Exam%20Scores%20Tracker.py) |
 | 3713 | [Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/) | [Python](../3601-3800/3713.%20Longest%20Balanced%20Substring%20I.py) |
 | 3714 | [Longest Balanced Substring II](https://leetcode.com/problems/longest-balanced-substring-ii/) | [Python](../3601-3800/3714.%20Longest%20Balanced%20Substring%20II.py) |
+| 3716 | [Find Churn Risk Customers](https://leetcode.com/problems/find-churn-risk-customers/) | [MySQL](../3601-3800/3716.%20Find%20Churn%20Risk%20Customers.sql) |
 | 3719 | [Longest Balanced Subarray I](https://leetcode.com/problems/longest-balanced-subarray-i/) | [Python](../3601-3800/3719.%20Longest%20Balanced%20Subarray%20I.py) |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | [Python](../3601-3800/3720.%20Lexicographically%20Smallest%20Permutation%20Greater%20Than%20Target.py) |
 | 3722 | [Lexicographically Smallest String After Reverse](https://leetcode.com/problems/lexicographically-smallest-string-after-reverse/) | [Python](../3601-3800/3722.%20Lexicographically%20Smallest%20String%20After%20Reverse.py) |
@@ -1591,6 +1647,7 @@
 | --- | --- | --- |
 | 3804 | [Number of Centered Subarrays](https://leetcode.com/problems/number-of-centered-subarrays/) | [Python](../3801-4000/3804.%20Number%20of%20Centered%20Subarrays.py) |
 | 3805 | [Count Caesar Cipher Pairs](https://leetcode.com/problems/count-caesar-cipher-pairs/) | [Python](../3801-4000/3805.%20Count%20Caesar%20Cipher%20Pairs.py) |
+| 3808 | [Find Emotionally Consistent Users](https://leetcode.com/problems/find-emotionally-consistent-users/) | [MySQL](../3801-4000/3808.%20Find%20Emotionally%20Consistent%20Users.sql) |
 | 3809 | [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) | [Python](../3801-4000/3809.%20Best%20Reachable%20Tower.py) |
 | 3810 | [Minimum Operations to Reach Target Array](https://leetcode.com/problems/minimum-operations-to-reach-target-array/) | [Python](../3801-4000/3810.%20Minimum%20Operations%20to%20Reach%20Target%20Array.py) |
 | 3811 | [Number of Alternating XOR Partitions](https://leetcode.com/problems/number-of-alternating-xor-partitions/) | [Python](../3801-4000/3811.%20Number%20of%20Alternating%20XOR%20Partitions.py) |

@@ -1,0 +1,13 @@
+SELECT id,
+MAX(IF(month='Jan',revenue,NULL)) Jan_Revenue,
+MAX(IF(month='Feb',revenue,NULL)) Feb_Revenue,
+MAX(IF(month='Mar',revenue,NULL)) Mar_Revenue,
+MAX(IF(month='Apr',revenue,NULL)) Apr_Revenue,
+MAX(IF(month='May',revenue,NULL)) May_Revenue,
+MAX(IF(month='Jun',revenue,NULL)) Jun_Revenue,
+MAX(IF(month='Jul',revenue,NULL)) Jul_Revenue,
+MAX(IF(month='Aug',revenue,NULL)) Aug_Revenue,
+MAX(IF(month='Sep',revenue,NULL)) Sep_Revenue,
+MAX(IF(month='Oct',revenue,NULL)) Oct_Revenue,
+MAX(IF(month='Nov',revenue,NULL)) Nov_Revenue,
+MAX(IF(month='Dec',revenue,NULL)) Dec_Revenue FROM Department GROUP BY id;

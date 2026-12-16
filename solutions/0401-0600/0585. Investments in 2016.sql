@@ -1,0 +1,1 @@
+WITH counts AS (SELECT tiv_2016, COUNT(*) OVER(PARTITION BY tiv_2015) a, COUNT(*) OVER(PARTITION BY lat,lon) b FROM Insurance) SELECT ROUND(SUM(tiv_2016),2) tiv_2016 FROM counts WHERE a>1 AND b=1;

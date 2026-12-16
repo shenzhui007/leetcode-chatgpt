@@ -2,7 +2,7 @@
 
 [Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
 
-Select a title for the problem statement or **Python** for the code.
+Select a title for the problem statement or the language name for the code.
 
 | ID | Problem | Difficulty | Solution | Topics |
 | --- | --- | --- | --- | --- |

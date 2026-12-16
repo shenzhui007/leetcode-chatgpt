@@ -1,52 +1,43 @@
-<p align="center"><img src="solutions/index/cover.svg" width="100%" alt="LeetCode × ChatGPT &amp; Codex · Python 3"></p>
+<p align="center"><img src="solutions/index/cover.svg" width="100%" alt="LeetCode × ChatGPT &amp; Codex"></p>
 
 <p align="center">🌐 &nbsp;<a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
 
-📅 Dernière mise à jour · 2026-12-15
+De Two Sum aux requêtes SQL, ChatGPT et Codex ont résolu **3 348 problèmes sur LeetCode**. LeetCode a accepté chacune des solutions présentées ici.
 
-🚀 **Un défi pour l’IA : résoudre tous les problèmes de LeetCode.**
-
-En 2023, tout a commencé avec Two Sum et une question. **Jusqu’où l’IA pouvait-elle aller sur LeetCode ?**
-
-Nous avons commencé avec ChatGPT, puis intégré Codex. Notre objectif reste de résoudre tous les problèmes de LeetCode qui acceptent Python 3.
-
-🤖 Solutions générées par IA  
-🐍 Python 3  
-✅ Solutions acceptées sur LeetCode  
-🔄 Mises à jour régulières
-
-🏆 **Tous les problèmes gratuits compatibles avec Python 3 jusqu’au nº 4142 inclus ont été résolus.**
+✅ **Tous les problèmes gratuits jusqu’au nº 4142 sont inclus.**　·　📅 Dernière mise à jour · 2026-12-16
 
 <p align="center"><a href="solutions/README.md#problem-id"><kbd>　🔢 Par numéro　</kbd></a>　<a href="solutions/README.md#topics"><kbd>　🧩 Par thème　</kbd></a>　<a href="solutions/README.md#difficulty"><kbd>　🎯 Par difficulté　</kbd></a></p>
 
+## 🧰 Parcourir par langage
+
+| Langage | Problèmes | Dossier exemple | Exemple de code |
+| --- | ---: | --- | --- |
+| 🐍 [Python 3](solutions/README.md#problem-id) | 3 187 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+| 🗃️ [MySQL](solutions/index/tools.md#mysql) | 105 | [3201-3400](solutions/3201-3400/README.md) | [3220. Odd and Even Transactions.sql](solutions/3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
+| ⚡ [JavaScript](solutions/index/tools.md#javascript) | 37 | [2601-2800](solutions/2601-2800/README.md) | [2620. Counter.js](solutions/2601-2800/2620.%20Counter.js) |
+| 🐼 [Pandas](solutions/index/tools.md#pandas) | 15 | [2801-3000](solutions/2801-3000/README.md) | [2877. Create a DataFrame from List.py](solutions/2801-3000/2877.%20Create%20a%20DataFrame%20from%20List.py) |
+| 🐚 [Bash](solutions/index/tools.md#bash) | 4 | [0001-0200](solutions/0001-0200/README.md) | [0192. Word Frequency.sh](solutions/0001-0200/0192.%20Word%20Frequency.sh) |
+
+Chaque dossier couvre 200 numéros. Pour le nº 739, ouvrez `0601-0800` et cherchez `0739`.
+
 🔍 [Trouver un fichier](https://github.com/shenzhui007/leetcode-chatgpt/find/main) · Sur la page du dépôt GitHub, appuyez sur <kbd>t</kbd> et saisissez `0739` ou `Daily Temperatures`.
 
-## 📂 Trouver une solution
+## 📊 Avancement
 
-Chaque dossier couvre une plage de 200 numéros. Les noms de fichiers commencent par quatre chiffres. Pour le problème 739, ouvrez le dossier `0601-0800` et cherchez le fichier qui commence par `0739`.
+| Difficulté | Problèmes | Problèmes résolus (%) |
+| --- | ---: | ---: |
+| 🟢 [Facile](solutions/index/easy.md) | 851 | 851 (100 %) |
+| 🟡 [Moyen](solutions/index/medium.md) | 1 696 | 1 696 (100 %) |
+| 🔴 [Difficile](solutions/index/hard.md) | 801 | 801 (100 %) |
+| 🏆 Total | 3 348 | 3 348 (100 %) |
 
-| Numéros | Dossier | Solution en Python |
-| --- | --- | --- |
-| 1–200 | [0001-0200](solutions/0001-0200/README.md) | [0001. Two Sum.py](solutions/0001-0200/0001.%20Two%20Sum.py) |
-| 201–400 | [0201-0400](solutions/0201-0400/README.md) | [0215. Kth Largest Element in an Array.py](solutions/0201-0400/0215.%20Kth%20Largest%20Element%20in%20an%20Array.py) |
-| 601–800 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+Chaque problème compte une seule fois. Le pourcentage indique la part des problèmes du dépôt ayant une solution acceptée.
 
 ## 🗺️ [Parcours](solutions/index/paths.md)
 
 [Premiers pas](solutions/index/paths.md#first-steps)　·　[Programmation dynamique](solutions/index/paths.md#dynamic-programming)　·　[Arbres binaires](solutions/index/paths.md#binary-trees)　·　[Défis difficiles](solutions/index/paths.md#hard-challenges)
 
 🔥 [Top 100 Liked](https://leetcode.com/studyplan/top-100-liked/)　·　🎯 [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)
-
-## 📊 Avancement
-
-| Difficulté | Problèmes | Problèmes résolus (%) |
-| --- | ---: | ---: |
-| 🟢 Facile | 760 | 760 (100 %) |
-| 🟡 Moyen | 1 639 | 1 639 (100 %) |
-| 🔴 Difficile | 788 | 788 (100 %) |
-| 🏆 Total | 3 187 | 3 187 (100 %) |
-
-Chaque problème compte une seule fois. Il est considéré comme résolu dès que LeetCode a accepté au moins une solution en Python 3.
 
 ## 🏆 Étapes du projet
 

@@ -1,0 +1,1 @@
+SELECT s.student_id,s.student_name,b.subject_name,COUNT(e.student_id) attended_exams FROM Students s CROSS JOIN Subjects b LEFT JOIN Examinations e ON e.student_id=s.student_id AND e.subject_name=b.subject_name GROUP BY s.student_id,s.student_name,b.subject_name ORDER BY s.student_id,b.subject_name;

@@ -1,0 +1,1 @@
+WITH a AS (SELECT student_id,subject,FIRST_VALUE(score) OVER(PARTITION BY student_id,subject ORDER BY exam_date) first_score,FIRST_VALUE(score) OVER(PARTITION BY student_id,subject ORDER BY exam_date DESC) latest_score FROM Scores) SELECT DISTINCT student_id,subject,first_score,latest_score FROM a WHERE latest_score>first_score ORDER BY student_id,subject;

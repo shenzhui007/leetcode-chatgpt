@@ -1,0 +1,1 @@
+SELECT session_id,user_id,TIMESTAMPDIFF(MINUTE,MIN(event_timestamp),MAX(event_timestamp)) session_duration_minutes,SUM(event_type='scroll') scroll_count FROM app_events GROUP BY session_id,user_id HAVING session_duration_minutes>30 AND scroll_count>=5 AND SUM(event_type='click')<0.2*scroll_count AND SUM(event_type='purchase')=0 ORDER BY scroll_count DESC,session_id;

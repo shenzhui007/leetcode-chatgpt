@@ -1,8 +1,8 @@
-# 0001-0200 · 176 solutions
+# 0001-0200 · 192 solutions
 
 [Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
 
-Select a title for the problem statement or **Python** for the code.
+Select a title for the problem statement or the language name for the code.
 
 | ID | Problem | Difficulty | Solution | Topics |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Select a title for the problem statement or **Python** for the code.
 | 0064 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | 🟡 Medium | [Python](0064.%20Minimum%20Path%20Sum.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Matrix](../index/topics-2.md#matrix) |
 | 0065 | [Valid Number](https://leetcode.com/problems/valid-number/) | 🔴 Hard | [Python](0065.%20Valid%20Number.py) | [String](../index/topics-3.md#string) |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | [Python](0066.%20Plus%20One.py) | [Array](../index/topics-1.md#array) · [Math](../index/topics-2.md#math) |
-| 0067 | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟢 Easy | [Python](0067.%20Add%20Binary.py) | [Math](../index/topics-2.md#math) · [String](../index/topics-3.md#string) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Simulation](../index/topics-2.md#simulation) |
+| 0067 | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟡 Medium | [Python](0067.%20Add%20Binary.py) | [Math](../index/topics-2.md#math) · [String](../index/topics-3.md#string) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Simulation](../index/topics-2.md#simulation) |
 | 0068 | [Text Justification](https://leetcode.com/problems/text-justification/) | 🔴 Hard | [Python](0068.%20Text%20Justification.py) | [Array](../index/topics-1.md#array) · [String](../index/topics-3.md#string) · [Simulation](../index/topics-2.md#simulation) |
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 Easy | [Python](0069.%20Sqrt%28x%29.py) | [Math](../index/topics-2.md#math) · [Binary Search](../index/topics-1.md#binary-search) |
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | [Python](0070.%20Climbing%20Stairs.py) | [Math](../index/topics-2.md#math) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Memoization](../index/topics-2.md#memoization) |
@@ -173,12 +173,28 @@ Select a title for the problem statement or **Python** for the code.
 | 0172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium | [Python](0172.%20Factorial%20Trailing%20Zeroes.py) | [Math](../index/topics-2.md#math) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | 🟡 Medium | [Python](0173.%20Binary%20Search%20Tree%20Iterator.py) | [Stack](../index/topics-2.md#stack) · [Tree](../index/topics-3.md#tree) · [Design](../index/topics-1.md#design) · [Binary Search Tree](../index/topics-1.md#binary-search-tree) · [Binary Tree](../index/topics-1.md#binary-tree) · [Iterator](../index/topics-2.md#iterator) |
 | 0174 | [Dungeon Game](https://leetcode.com/problems/dungeon-game/) | 🔴 Hard | [Python](0174.%20Dungeon%20Game.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Matrix](../index/topics-2.md#matrix) |
+| 0175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | 🟢 Easy | [MySQL](0175.%20Combine%20Two%20Tables.sql) | [MySQL](../index/tools.md#mysql) |
+| 0176 | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | 🟡 Medium | [MySQL](0176.%20Second%20Highest%20Salary.sql) | [MySQL](../index/tools.md#mysql) |
+| 0177 | [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) | 🟡 Medium | [MySQL](0177.%20Nth%20Highest%20Salary.sql) | [MySQL](../index/tools.md#mysql) |
+| 0178 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | 🟡 Medium | [MySQL](0178.%20Rank%20Scores.sql) | [MySQL](../index/tools.md#mysql) |
 | 0179 | [Largest Number](https://leetcode.com/problems/largest-number/) | 🟡 Medium | [Python](0179.%20Largest%20Number.py) | [Array](../index/topics-1.md#array) · [String](../index/topics-3.md#string) · [Greedy](../index/topics-2.md#greedy) · [Sorting](../index/topics-2.md#sorting) |
+| 0180 | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | 🟡 Medium | [MySQL](0180.%20Consecutive%20Numbers.sql) | [MySQL](../index/tools.md#mysql) |
+| 0181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | 🟢 Easy | [MySQL](0181.%20Employees%20Earning%20More%20Than%20Their%20Managers.sql) | [MySQL](../index/tools.md#mysql) |
+| 0182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | 🟢 Easy | [MySQL](0182.%20Duplicate%20Emails.sql) | [MySQL](../index/tools.md#mysql) |
+| 0183 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/) | 🟢 Easy | [MySQL](0183.%20Customers%20Who%20Never%20Order.sql) | [MySQL](../index/tools.md#mysql) |
+| 0184 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | 🟡 Medium | [MySQL](0184.%20Department%20Highest%20Salary.sql) | [MySQL](../index/tools.md#mysql) |
+| 0185 | [Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | 🔴 Hard | [MySQL](0185.%20Department%20Top%20Three%20Salaries.sql) | [MySQL](../index/tools.md#mysql) |
 | 0187 | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | 🟡 Medium | [Python](0187.%20Repeated%20DNA%20Sequences.py) | [Hash Table](../index/topics-2.md#hash-table) · [String](../index/topics-3.md#string) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Sliding Window](../index/topics-2.md#sliding-window) · [Rolling Hash](../index/topics-2.md#rolling-hash) · [Hash Function](../index/topics-2.md#hash-function) |
 | 0188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | 🔴 Hard | [Python](0188.%20Best%20Time%20to%20Buy%20and%20Sell%20Stock%20IV.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | 🟡 Medium | [Python](0189.%20Rotate%20Array.py) | [Array](../index/topics-1.md#array) · [Math](../index/topics-2.md#math) · [Two Pointers](../index/topics-3.md#two-pointers) |
 | 0190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | [Python](0190.%20Reverse%20Bits.py) | [Divide and Conquer](../index/topics-1.md#divide-and-conquer) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) |
 | 0191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | [Python](0191.%20Number%20of%201%20Bits.py) | [Divide and Conquer](../index/topics-1.md#divide-and-conquer) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) |
+| 0192 | [Word Frequency](https://leetcode.com/problems/word-frequency/) | 🟡 Medium | [Bash](0192.%20Word%20Frequency.sh) | [Bash](../index/tools.md#bash) |
+| 0193 | [Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | 🟢 Easy | [Bash](0193.%20Valid%20Phone%20Numbers.sh) | [Bash](../index/tools.md#bash) |
+| 0194 | [Transpose File](https://leetcode.com/problems/transpose-file/) | 🟡 Medium | [Bash](0194.%20Transpose%20File.sh) | [Bash](../index/tools.md#bash) |
+| 0195 | [Tenth Line](https://leetcode.com/problems/tenth-line/) | 🟢 Easy | [Bash](0195.%20Tenth%20Line.sh) | [Bash](../index/tools.md#bash) |
+| 0196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | 🟢 Easy | [MySQL](0196.%20Delete%20Duplicate%20Emails.sql) | [MySQL](../index/tools.md#mysql) |
+| 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | 🟢 Easy | [MySQL](0197.%20Rising%20Temperature.sql) | [MySQL](../index/tools.md#mysql) |
 | 0198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 Medium | [Python](0198.%20House%20Robber.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | 🟡 Medium | [Python](0199.%20Binary%20Tree%20Right%20Side%20View.py) | [Tree](../index/topics-3.md#tree) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium | [Python](0200.%20Number%20of%20Islands.py) | [Array](../index/topics-1.md#array) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Union Find](../index/topics-3.md#union-find) · [Matrix](../index/topics-2.md#matrix) |

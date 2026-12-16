@@ -1,0 +1,1 @@
+WITH starts AS (SELECT player_id, MIN(event_date) first_day FROM Activity GROUP BY player_id) SELECT ROUND(COUNT(a.player_id)/COUNT(*),2) fraction FROM starts s LEFT JOIN Activity a ON a.player_id=s.player_id AND a.event_date=DATE_ADD(s.first_day, INTERVAL 1 DAY);

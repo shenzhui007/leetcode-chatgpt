@@ -1,0 +1,1 @@
+WITH r AS (SELECT employee_id,rating,ROW_NUMBER() OVER w rn,LEAD(rating) OVER w prev,LEAD(rating,2) OVER w oldest FROM performance_reviews WINDOW w AS (PARTITION BY employee_id ORDER BY review_date DESC)) SELECT employee_id,name,rating-oldest improvement_score FROM r JOIN employees USING(employee_id) WHERE rn=1 AND rating>prev AND prev>oldest ORDER BY improvement_score DESC,name;

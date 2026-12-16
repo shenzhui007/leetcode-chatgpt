@@ -1,0 +1,1 @@
+WITH totals AS (SELECT user_id,COUNT(*) total FROM reactions GROUP BY user_id HAVING COUNT(DISTINCT content_id)>=5) SELECT user_id,reaction dominant_reaction,ROUND(COUNT(*)/total,2) reaction_ratio FROM reactions JOIN totals USING(user_id) GROUP BY user_id,reaction,total HAVING COUNT(*)>=0.6*total ORDER BY reaction_ratio DESC,user_id;

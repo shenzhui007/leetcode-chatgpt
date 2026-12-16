@@ -1,0 +1,2 @@
+WITH stats AS (SELECT driver_id,AVG(IF(MONTH(trip_date)<=6,distance_km/fuel_consumed,NULL)) a,AVG(IF(MONTH(trip_date)>6,distance_km/fuel_consumed,NULL)) b FROM trips GROUP BY driver_id)
+SELECT driver_id,driver_name,ROUND(a,2) first_half_avg,ROUND(b,2) second_half_avg,ROUND(b-a,2) efficiency_improvement FROM stats JOIN drivers USING(driver_id) WHERE b>a ORDER BY efficiency_improvement DESC,driver_name;

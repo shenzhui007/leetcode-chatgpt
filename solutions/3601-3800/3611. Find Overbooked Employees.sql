@@ -1,0 +1,1 @@
+WITH w AS (SELECT employee_id,YEARWEEK(meeting_date,3) wk FROM meetings GROUP BY employee_id,wk HAVING SUM(duration_hours)>20) SELECT employee_id,employee_name,department,COUNT(*) meeting_heavy_weeks FROM w JOIN employees USING(employee_id) GROUP BY employee_id,employee_name,department HAVING COUNT(*)>=2 ORDER BY meeting_heavy_weeks DESC,employee_name;

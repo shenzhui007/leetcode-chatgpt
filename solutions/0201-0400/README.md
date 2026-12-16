@@ -1,8 +1,8 @@
-# 0201-0400 · 137 solutions
+# 0201-0400 · 138 solutions
 
 [Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
 
-Select a title for the problem statement or **Python** for the code.
+Select a title for the problem statement or the language name for the code.
 
 | ID | Problem | Difficulty | Solution | Topics |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Select a title for the problem statement or **Python** for the code.
 | 0219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 🟢 Easy | [Python](0219.%20Contains%20Duplicate%20II.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Sliding Window](../index/topics-2.md#sliding-window) |
 | 0220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 Hard | [Python](0220.%20Contains%20Duplicate%20III.py) | [Array](../index/topics-1.md#array) · [Sliding Window](../index/topics-2.md#sliding-window) · [Sorting](../index/topics-2.md#sorting) · [Bucket Sort](../index/topics-1.md#bucket-sort) · [Ordered Set](../index/topics-2.md#ordered-set) |
 | 0221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | 🟡 Medium | [Python](0221.%20Maximal%20Square.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Matrix](../index/topics-2.md#matrix) |
-| 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | 🟢 Easy | [Python](0222.%20Count%20Complete%20Tree%20Nodes.py) | [Binary Search](../index/topics-1.md#binary-search) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Tree](../index/topics-3.md#tree) · [Binary Tree](../index/topics-1.md#binary-tree) |
+| 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | 🟡 Medium | [Python](0222.%20Count%20Complete%20Tree%20Nodes.py) | [Binary Search](../index/topics-1.md#binary-search) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Tree](../index/topics-3.md#tree) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 0223 | [Rectangle Area](https://leetcode.com/problems/rectangle-area/) | 🟡 Medium | [Python](0223.%20Rectangle%20Area.py) | [Math](../index/topics-2.md#math) · [Geometry](../index/topics-1.md#geometry) |
 | 0224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | 🔴 Hard | [Python](0224.%20Basic%20Calculator.py) | [Math](../index/topics-2.md#math) · [String](../index/topics-3.md#string) · [Stack](../index/topics-2.md#stack) · [Recursion](../index/topics-2.md#recursion) |
 | 0225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 🟢 Easy | [Python](0225.%20Implement%20Stack%20using%20Queues.py) | [Stack](../index/topics-2.md#stack) · [Design](../index/topics-1.md#design) · [Queue](../index/topics-2.md#queue) |
@@ -51,6 +51,7 @@ Select a title for the problem statement or **Python** for the code.
 | 0257 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | 🟢 Easy | [Python](0257.%20Binary%20Tree%20Paths.py) | [String](../index/topics-3.md#string) · [Backtracking](../index/topics-1.md#backtracking) · [Tree](../index/topics-3.md#tree) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢 Easy | [Python](0258.%20Add%20Digits.py) | [Math](../index/topics-2.md#math) · [Simulation](../index/topics-2.md#simulation) · [Number Theory](../index/topics-2.md#number-theory) |
 | 0260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | 🟡 Medium | [Python](0260.%20Single%20Number%20III.py) | [Array](../index/topics-1.md#array) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) |
+| 0262 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | 🔴 Hard | [MySQL](0262.%20Trips%20and%20Users.sql) | [MySQL](../index/tools.md#mysql) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 Easy | [Python](0263.%20Ugly%20Number.py) | [Math](../index/topics-2.md#math) |
 | 0264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 Medium | [Python](0264.%20Ugly%20Number%20II.py) | [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Heap (Priority Queue)](../index/topics-2.md#heap-priority-queue) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy | [Python](0268.%20Missing%20Number.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Binary Search](../index/topics-1.md#binary-search) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Sorting](../index/topics-2.md#sorting) |

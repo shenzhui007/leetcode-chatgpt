@@ -1,0 +1,1 @@
+WITH ranked AS (SELECT *, DENSE_RANK() OVER(PARTITION BY departmentId ORDER BY salary DESC) r FROM Employee) SELECT d.name Department, e.name Employee, e.salary Salary FROM ranked e JOIN Department d ON d.id=e.departmentId WHERE r<=3;

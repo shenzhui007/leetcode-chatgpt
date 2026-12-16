@@ -1,0 +1,1 @@
+WITH daily AS (SELECT visited_on,SUM(amount) total FROM Customer GROUP BY visited_on), rolling AS (SELECT visited_on,SUM(total) OVER(ORDER BY visited_on ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) amount,ROW_NUMBER() OVER(ORDER BY visited_on) rn FROM daily) SELECT visited_on,amount,ROUND(amount/7,2) average_amount FROM rolling WHERE rn>=7 ORDER BY visited_on;

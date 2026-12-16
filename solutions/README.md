@@ -1,4 +1,4 @@
-# 🐍 Python 3 solutions
+# 🧩 LeetCode solutions
 
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [العربية](../README.ar.md) · [Français](../README.fr.md) · [Русский](../README.ru.md) · [Español](../README.es.md)
 
@@ -6,9 +6,13 @@
 
 [🔢 Problem ID](#problem-id)　·　[🧩 Topics](#topics)　·　[🎯 Difficulty](#difficulty)
 
+## Languages
+
+[Python 3 (3,187)](#problem-id)　·　[MySQL (105)](index/tools.md#mysql)　·　[JavaScript (37)](index/tools.md#javascript)　·　[Pandas (15)](index/tools.md#pandas)　·　[Bash (4)](index/tools.md#bash)
+
 ## Difficulty
 
-[🟢 Easy (760)](index/easy.md) · [🟡 Medium (1,639)](index/medium.md) · [🔴 Hard (788)](index/hard.md)
+[🟢 Easy (851)](index/easy.md) · [🟡 Medium (1,696)](index/medium.md) · [🔴 Hard (801)](index/hard.md)
 
 ## Problem ID
 
@@ -16,26 +20,26 @@ Choose a range to see problem titles, difficulty, topics and code.
 
 | IDs | Solutions | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | --- | ---: | ---: | ---: | ---: |
-| [0001-0200](0001-0200/README.md) | 176 | 39 | 106 | 31 |
-| [0201-0400](0201-0400/README.md) | 137 | 36 | 75 | 26 |
-| [0401-0600](0401-0600/README.md) | 148 | 44 | 79 | 25 |
-| [0601-0800](0601-0800/README.md) | 150 | 35 | 81 | 34 |
+| [0001-0200](0001-0200/README.md) | 192 | 46 | 114 | 32 |
+| [0201-0400](0201-0400/README.md) | 138 | 35 | 76 | 27 |
+| [0401-0600](0401-0600/README.md) | 157 | 50 | 82 | 25 |
+| [0601-0800](0601-0800/README.md) | 159 | 40 | 84 | 35 |
 | [0801-1000](0801-1000/README.md) | 200 | 43 | 106 | 51 |
-| [1001-1200](1001-1200/README.md) | 123 | 29 | 75 | 19 |
-| [1201-1400](1201-1400/README.md) | 149 | 35 | 76 | 38 |
-| [1401-1600](1401-1600/README.md) | 153 | 38 | 76 | 39 |
-| [1601-1800](1601-1800/README.md) | 150 | 40 | 70 | 40 |
-| [1801-2000](1801-2000/README.md) | 151 | 38 | 76 | 37 |
+| [1001-1200](1001-1200/README.md) | 136 | 36 | 81 | 19 |
+| [1201-1400](1201-1400/README.md) | 158 | 40 | 80 | 38 |
+| [1401-1600](1401-1600/README.md) | 159 | 44 | 76 | 39 |
+| [1601-1800](1601-1800/README.md) | 161 | 51 | 70 | 40 |
+| [1801-2000](1801-2000/README.md) | 157 | 42 | 78 | 37 |
 | [2001-2200](2001-2200/README.md) | 156 | 39 | 77 | 40 |
-| [2201-2400](2201-2400/README.md) | 155 | 40 | 76 | 39 |
+| [2201-2400](2201-2400/README.md) | 156 | 41 | 76 | 39 |
 | [2401-2600](2401-2600/README.md) | 172 | 43 | 86 | 43 |
-| [2601-2800](2601-2800/README.md) | 110 | 31 | 58 | 21 |
-| [2801-3000](2801-3000/README.md) | 138 | 36 | 66 | 36 |
+| [2601-2800](2601-2800/README.md) | 147 | 52 | 72 | 23 |
+| [2801-3000](2801-3000/README.md) | 153 | 51 | 66 | 36 |
 | [3001-3200](3001-3200/README.md) | 148 | 37 | 73 | 38 |
-| [3201-3400](3201-3400/README.md) | 155 | 33 | 69 | 53 |
-| [3401-3600](3401-3600/README.md) | 160 | 30 | 75 | 55 |
-| [3601-3800](3601-3800/README.md) | 163 | 32 | 86 | 45 |
-| [3801-4000](3801-4000/README.md) | 170 | 37 | 87 | 46 |
+| [3201-3400](3201-3400/README.md) | 157 | 33 | 70 | 54 |
+| [3401-3600](3401-3600/README.md) | 173 | 33 | 82 | 58 |
+| [3601-3800](3601-3800/README.md) | 174 | 33 | 93 | 48 |
+| [3801-4000](3801-4000/README.md) | 172 | 37 | 88 | 47 |
 | [4001-4200](4001-4200/README.md) | 123 | 25 | 66 | 32 |
 
 ## Topics

@@ -1,0 +1,1 @@
+SELECT sample_id,dna_sequence,species,dna_sequence LIKE 'ATG%' has_start,RIGHT(dna_sequence,3) IN ('TAA','TAG','TGA') has_stop,dna_sequence LIKE '%ATAT%' has_atat,dna_sequence LIKE '%GGG%' has_ggg FROM Samples ORDER BY sample_id;

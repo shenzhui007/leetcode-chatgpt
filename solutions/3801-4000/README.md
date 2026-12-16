@@ -1,8 +1,8 @@
-# 3801-4000 · 170 solutions
+# 3801-4000 · 172 solutions
 
 [Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
 
-Select a title for the problem statement or **Python** for the code.
+Select a title for the problem statement or the language name for the code.
 
 | ID | Problem | Difficulty | Solution | Topics |
 | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Select a title for the problem statement or **Python** for the code.
 | 3804 | [Number of Centered Subarrays](https://leetcode.com/problems/number-of-centered-subarrays/) | 🟡 Medium | [Python](3804.%20Number%20of%20Centered%20Subarrays.py) | [Hash Table](../index/topics-2.md#hash-table) |
 | 3805 | [Count Caesar Cipher Pairs](https://leetcode.com/problems/count-caesar-cipher-pairs/) | 🟡 Medium | [Python](3805.%20Count%20Caesar%20Cipher%20Pairs.py) | [String](../index/topics-3.md#string) |
 | 3806 | [Maximum Bitwise AND After Increment Operations](https://leetcode.com/problems/maximum-bitwise-and-after-increment-operations/) | 🔴 Hard | [Python](3806.%20Maximum%20Bitwise%20AND%20After%20Increment%20Operations.py) | [Greedy](../index/topics-2.md#greedy) |
+| 3808 | [Find Emotionally Consistent Users](https://leetcode.com/problems/find-emotionally-consistent-users/) | 🟡 Medium | [MySQL](3808.%20Find%20Emotionally%20Consistent%20Users.sql) | [MySQL](../index/tools.md#mysql) |
 | 3809 | [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) | 🟡 Medium | [Python](3809.%20Best%20Reachable%20Tower.py) | [Array](../index/topics-1.md#array) |
 | 3810 | [Minimum Operations to Reach Target Array](https://leetcode.com/problems/minimum-operations-to-reach-target-array/) | 🟡 Medium | [Python](3810.%20Minimum%20Operations%20to%20Reach%20Target%20Array.py) | [Hash Table](../index/topics-2.md#hash-table) |
 | 3811 | [Number of Alternating XOR Partitions](https://leetcode.com/problems/number-of-alternating-xor-partitions/) | 🟡 Medium | [Python](3811.%20Number%20of%20Alternating%20XOR%20Partitions.py) | [Prefix Sum](../index/topics-2.md#prefix-sum) |
@@ -31,6 +32,7 @@ Select a title for the problem statement or **Python** for the code.
 | 3828 | [Final Element After Subarray Deletions](https://leetcode.com/problems/final-element-after-subarray-deletions/) | 🟡 Medium | [Python](3828.%20Final%20Element%20After%20Subarray%20Deletions.py) | [Game Theory](../index/topics-1.md#game-theory) |
 | 3829 | [Design Ride Sharing System](https://leetcode.com/problems/design-ride-sharing-system/) | 🟡 Medium | [Python](3829.%20Design%20Ride%20Sharing%20System.py) | [Design](../index/topics-1.md#design) |
 | 3830 | [Longest Alternating Subarray After Removing At Most One Element](https://leetcode.com/problems/longest-alternating-subarray-after-removing-at-most-one-element/) | 🔴 Hard | [Python](3830.%20Longest%20Alternating%20Subarray%20After%20Removing%20At%20Most%20One%20Element.py) | [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
+| 3832 | [Find Users with Persistent Behavior Patterns](https://leetcode.com/problems/find-users-with-persistent-behavior-patterns/) | 🔴 Hard | [MySQL](3832.%20Find%20Users%20with%20Persistent%20Behavior%20Patterns.sql) | [MySQL](../index/tools.md#mysql) |
 | 3833 | [Count Dominant Indices](https://leetcode.com/problems/count-dominant-indices/) | 🟢 Easy | [Python](3833.%20Count%20Dominant%20Indices.py) | [Array](../index/topics-1.md#array) |
 | 3834 | [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements/) | 🟡 Medium | [Python](3834.%20Merge%20Adjacent%20Equal%20Elements.py) | [Stack](../index/topics-2.md#stack) |
 | 3835 | [Count Subarrays With Cost Less Than or Equal to K](https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k/) | 🟡 Medium | [Python](3835.%20Count%20Subarrays%20With%20Cost%20Less%20Than%20or%20Equal%20to%20K.py) | [Monotonic Queue](../index/topics-2.md#monotonic-queue) |
