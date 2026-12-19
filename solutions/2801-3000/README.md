@@ -1,6 +1,10 @@
 # 2801-3000 · 153 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 2601-2800](../2601-2800/README.md)　·　[All ranges](../README.md#problem-id)　·　[3001-3200 →](../3001-3200/README.md)
+
+[🟢 Easy (51)](../index/easy.md#2801-3000) · [🟡 Medium (66)](../index/medium.md#2801-3000) · [🔴 Hard (36)](../index/hard.md#2801-3000)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -63,21 +67,21 @@ Select a title for the problem statement or the language name for the code.
 | 2874 | [Maximum Value of an Ordered Triplet II](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii/) | 🟡 Medium | [Python](2874.%20Maximum%20Value%20of%20an%20Ordered%20Triplet%20II.py) | [Array](../index/topics-1.md#array) |
 | 2875 | [Minimum Size Subarray in Infinite Array](https://leetcode.com/problems/minimum-size-subarray-in-infinite-array/) | 🟡 Medium | [Python](2875.%20Minimum%20Size%20Subarray%20in%20Infinite%20Array.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Sliding Window](../index/topics-2.md#sliding-window) · [Prefix Sum](../index/topics-2.md#prefix-sum) |
 | 2876 | [Count Visited Nodes in a Directed Graph](https://leetcode.com/problems/count-visited-nodes-in-a-directed-graph/) | 🔴 Hard | [Python](2876.%20Count%20Visited%20Nodes%20in%20a%20Directed%20Graph.py) | [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Graph](../index/topics-1.md#graph) · [Memoization](../index/topics-2.md#memoization) |
-| 2877 | [Create a DataFrame from List](https://leetcode.com/problems/create-a-dataframe-from-list/) | 🟢 Easy | [Pandas](2877.%20Create%20a%20DataFrame%20from%20List.py) | [Pandas](../index/tools.md#pandas) |
-| 2878 | [Get the Size of a DataFrame](https://leetcode.com/problems/get-the-size-of-a-dataframe/) | 🟢 Easy | [Pandas](2878.%20Get%20the%20Size%20of%20a%20DataFrame.py) | [Pandas](../index/tools.md#pandas) |
-| 2879 | [Display the First Three Rows](https://leetcode.com/problems/display-the-first-three-rows/) | 🟢 Easy | [Pandas](2879.%20Display%20the%20First%20Three%20Rows.py) | [Pandas](../index/tools.md#pandas) |
-| 2880 | [Select Data](https://leetcode.com/problems/select-data/) | 🟢 Easy | [Pandas](2880.%20Select%20Data.py) | [Pandas](../index/tools.md#pandas) |
-| 2881 | [Create a New Column](https://leetcode.com/problems/create-a-new-column/) | 🟢 Easy | [Pandas](2881.%20Create%20a%20New%20Column.py) | [Pandas](../index/tools.md#pandas) |
-| 2882 | [Drop Duplicate Rows](https://leetcode.com/problems/drop-duplicate-rows/) | 🟢 Easy | [Pandas](2882.%20Drop%20Duplicate%20Rows.py) | [Pandas](../index/tools.md#pandas) |
-| 2883 | [Drop Missing Data](https://leetcode.com/problems/drop-missing-data/) | 🟢 Easy | [Pandas](2883.%20Drop%20Missing%20Data.py) | [Pandas](../index/tools.md#pandas) |
-| 2884 | [Modify Columns](https://leetcode.com/problems/modify-columns/) | 🟢 Easy | [Pandas](2884.%20Modify%20Columns.py) | [Pandas](../index/tools.md#pandas) |
-| 2885 | [Rename Columns](https://leetcode.com/problems/rename-columns/) | 🟢 Easy | [Pandas](2885.%20Rename%20Columns.py) | [Pandas](../index/tools.md#pandas) |
-| 2886 | [Change Data Type](https://leetcode.com/problems/change-data-type/) | 🟢 Easy | [Pandas](2886.%20Change%20Data%20Type.py) | [Pandas](../index/tools.md#pandas) |
-| 2887 | [Fill Missing Data](https://leetcode.com/problems/fill-missing-data/) | 🟢 Easy | [Pandas](2887.%20Fill%20Missing%20Data.py) | [Pandas](../index/tools.md#pandas) |
-| 2888 | [Reshape Data Concatenate](https://leetcode.com/problems/reshape-data-concatenate/) | 🟢 Easy | [Pandas](2888.%20Reshape%20Data%20Concatenate.py) | [Pandas](../index/tools.md#pandas) |
-| 2889 | [Reshape Data Pivot](https://leetcode.com/problems/reshape-data-pivot/) | 🟢 Easy | [Pandas](2889.%20Reshape%20Data%20Pivot.py) | [Pandas](../index/tools.md#pandas) |
-| 2890 | [Reshape Data Melt](https://leetcode.com/problems/reshape-data-melt/) | 🟢 Easy | [Pandas](2890.%20Reshape%20Data%20Melt.py) | [Pandas](../index/tools.md#pandas) |
-| 2891 | [Method Chaining](https://leetcode.com/problems/method-chaining/) | 🟢 Easy | [Pandas](2891.%20Method%20Chaining.py) | [Pandas](../index/tools.md#pandas) |
+| 2877 | [Create a DataFrame from List](https://leetcode.com/problems/create-a-dataframe-from-list/) | 🟢 Easy | [Pandas](2877.%20Create%20a%20DataFrame%20from%20List.py) | [Pandas](../index/tools.md#pandas) · [Creating and inspecting DataFrames](../index/topics-4.md#creating-and-inspecting-dataframes) |
+| 2878 | [Get the Size of a DataFrame](https://leetcode.com/problems/get-the-size-of-a-dataframe/) | 🟢 Easy | [Pandas](2878.%20Get%20the%20Size%20of%20a%20DataFrame.py) | [Pandas](../index/tools.md#pandas) · [Creating and inspecting DataFrames](../index/topics-4.md#creating-and-inspecting-dataframes) |
+| 2879 | [Display the First Three Rows](https://leetcode.com/problems/display-the-first-three-rows/) | 🟢 Easy | [Pandas](2879.%20Display%20the%20First%20Three%20Rows.py) | [Pandas](../index/tools.md#pandas) · [Creating and inspecting DataFrames](../index/topics-4.md#creating-and-inspecting-dataframes) · [Selecting and sorting rows](../index/topics-4.md#selecting-and-sorting-rows) |
+| 2880 | [Select Data](https://leetcode.com/problems/select-data/) | 🟢 Easy | [Pandas](2880.%20Select%20Data.py) | [Pandas](../index/tools.md#pandas) · [Selecting and sorting rows](../index/topics-4.md#selecting-and-sorting-rows) |
+| 2881 | [Create a New Column](https://leetcode.com/problems/create-a-new-column/) | 🟢 Easy | [Pandas](2881.%20Create%20a%20New%20Column.py) | [Pandas](../index/tools.md#pandas) · [Column operations](../index/topics-4.md#column-operations) |
+| 2882 | [Drop Duplicate Rows](https://leetcode.com/problems/drop-duplicate-rows/) | 🟢 Easy | [Pandas](2882.%20Drop%20Duplicate%20Rows.py) | [Pandas](../index/tools.md#pandas) · [Duplicates and missing values](../index/topics-4.md#duplicates-and-missing-values) |
+| 2883 | [Drop Missing Data](https://leetcode.com/problems/drop-missing-data/) | 🟢 Easy | [Pandas](2883.%20Drop%20Missing%20Data.py) | [Pandas](../index/tools.md#pandas) · [Duplicates and missing values](../index/topics-4.md#duplicates-and-missing-values) |
+| 2884 | [Modify Columns](https://leetcode.com/problems/modify-columns/) | 🟢 Easy | [Pandas](2884.%20Modify%20Columns.py) | [Pandas](../index/tools.md#pandas) · [Column operations](../index/topics-4.md#column-operations) |
+| 2885 | [Rename Columns](https://leetcode.com/problems/rename-columns/) | 🟢 Easy | [Pandas](2885.%20Rename%20Columns.py) | [Pandas](../index/tools.md#pandas) · [Column operations](../index/topics-4.md#column-operations) |
+| 2886 | [Change Data Type](https://leetcode.com/problems/change-data-type/) | 🟢 Easy | [Pandas](2886.%20Change%20Data%20Type.py) | [Pandas](../index/tools.md#pandas) · [Column operations](../index/topics-4.md#column-operations) |
+| 2887 | [Fill Missing Data](https://leetcode.com/problems/fill-missing-data/) | 🟢 Easy | [Pandas](2887.%20Fill%20Missing%20Data.py) | [Pandas](../index/tools.md#pandas) · [Duplicates and missing values](../index/topics-4.md#duplicates-and-missing-values) |
+| 2888 | [Reshape Data: Concatenate](https://leetcode.com/problems/reshape-data-concatenate/) | 🟢 Easy | [Pandas](2888.%20Reshape%20Data%20Concatenate.py) | [Pandas](../index/tools.md#pandas) · [Combining and reshaping tables](../index/topics-4.md#combining-and-reshaping-tables) |
+| 2889 | [Reshape Data: Pivot](https://leetcode.com/problems/reshape-data-pivot/) | 🟢 Easy | [Pandas](2889.%20Reshape%20Data%20Pivot.py) | [Pandas](../index/tools.md#pandas) · [Combining and reshaping tables](../index/topics-4.md#combining-and-reshaping-tables) |
+| 2890 | [Reshape Data: Melt](https://leetcode.com/problems/reshape-data-melt/) | 🟢 Easy | [Pandas](2890.%20Reshape%20Data%20Melt.py) | [Pandas](../index/tools.md#pandas) · [Combining and reshaping tables](../index/topics-4.md#combining-and-reshaping-tables) |
+| 2891 | [Method Chaining](https://leetcode.com/problems/method-chaining/) | 🟢 Easy | [Pandas](2891.%20Method%20Chaining.py) | [Pandas](../index/tools.md#pandas) · [Selecting and sorting rows](../index/topics-4.md#selecting-and-sorting-rows) |
 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 Easy | [Python](2894.%20Divisible%20and%20Non-divisible%20Sums%20Difference.py) | [Math](../index/topics-2.md#math) |
 | 2895 | [Minimum Processing Time](https://leetcode.com/problems/minimum-processing-time/) | 🟡 Medium | [Python](2895.%20Minimum%20Processing%20Time.py) | [Array](../index/topics-1.md#array) · [Greedy](../index/topics-2.md#greedy) · [Sorting](../index/topics-2.md#sorting) |
 | 2896 | [Apply Operations to Make Two Strings Equal](https://leetcode.com/problems/apply-operations-to-make-two-strings-equal/) | 🟡 Medium | [Python](2896.%20Apply%20Operations%20to%20Make%20Two%20Strings%20Equal.py) | [String](../index/topics-3.md#string) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
@@ -159,3 +163,5 @@ Select a title for the problem statement or the language name for the code.
 | 2998 | [Minimum Number of Operations to Make X and Y Equal](https://leetcode.com/problems/minimum-number-of-operations-to-make-x-and-y-equal/) | 🟡 Medium | [Python](2998.%20Minimum%20Number%20of%20Operations%20to%20Make%20X%20and%20Y%20Equal.py) | [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Memoization](../index/topics-2.md#memoization) |
 | 2999 | [Count the Number of Powerful Integers](https://leetcode.com/problems/count-the-number-of-powerful-integers/) | 🔴 Hard | [Python](2999.%20Count%20the%20Number%20of%20Powerful%20Integers.py) | [Math](../index/topics-2.md#math) · [String](../index/topics-3.md#string) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 3000 | [Maximum Area of Longest Diagonal Rectangle](https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/) | 🟢 Easy | [Python](3000.%20Maximum%20Area%20of%20Longest%20Diagonal%20Rectangle.py) | [Array](../index/topics-1.md#array) |
+
+[← 2601-2800](../2601-2800/README.md)　·　[All ranges](../README.md#problem-id)　·　[3001-3200 →](../3001-3200/README.md)

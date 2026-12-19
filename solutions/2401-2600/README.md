@@ -1,6 +1,10 @@
 # 2401-2600 · 172 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 2201-2400](../2201-2400/README.md)　·　[All ranges](../README.md#problem-id)　·　[2601-2800 →](../2601-2800/README.md)
+
+[🟢 Easy (43)](../index/easy.md#2401-2600) · [🟡 Medium (86)](../index/medium.md#2401-2600) · [🔴 Hard (43)](../index/hard.md#2401-2600)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -178,3 +182,5 @@ Select a title for the problem statement or the language name for the code.
 | 2597 | [The Number of Beautiful Subsets](https://leetcode.com/problems/the-number-of-beautiful-subsets/) | 🟡 Medium | [Python](2597.%20The%20Number%20of%20Beautiful%20Subsets.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Backtracking](../index/topics-1.md#backtracking) · [Sorting](../index/topics-2.md#sorting) · [Combinatorics](../index/topics-1.md#combinatorics) |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](https://leetcode.com/problems/smallest-missing-non-negative-integer-after-operations/) | 🟡 Medium | [Python](2598.%20Smallest%20Missing%20Non-negative%20Integer%20After%20Operations.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Greedy](../index/topics-2.md#greedy) |
 | 2600 | [K Items With the Maximum Sum](https://leetcode.com/problems/k-items-with-the-maximum-sum/) | 🟢 Easy | [Python](2600.%20K%20Items%20With%20the%20Maximum%20Sum.py) | [Math](../index/topics-2.md#math) · [Greedy](../index/topics-2.md#greedy) |
+
+[← 2201-2400](../2201-2400/README.md)　·　[All ranges](../README.md#problem-id)　·　[2601-2800 →](../2601-2800/README.md)

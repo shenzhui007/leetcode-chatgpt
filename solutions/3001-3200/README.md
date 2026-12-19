@@ -1,6 +1,10 @@
 # 3001-3200 · 148 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 2801-3000](../2801-3000/README.md)　·　[All ranges](../README.md#problem-id)　·　[3201-3400 →](../3201-3400/README.md)
+
+[🟢 Easy (37)](../index/easy.md#3001-3200) · [🟡 Medium (73)](../index/medium.md#3001-3200) · [🔴 Hard (38)](../index/hard.md#3001-3200)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -154,3 +158,5 @@ Select a title for the problem statement or the language name for the code.
 | 3196 | [Maximize Total Cost of Alternating Subarrays](https://leetcode.com/problems/maximize-total-cost-of-alternating-subarrays/) | 🟡 Medium | [Python](3196.%20Maximize%20Total%20Cost%20of%20Alternating%20Subarrays.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 3197 | [Find the Minimum Area to Cover All Ones II](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-ii/) | 🔴 Hard | [Python](3197.%20Find%20the%20Minimum%20Area%20to%20Cover%20All%20Ones%20II.py) | [Array](../index/topics-1.md#array) · [Matrix](../index/topics-2.md#matrix) · [Enumeration](../index/topics-1.md#enumeration) |
 | 3200 | [Maximum Height of a Triangle](https://leetcode.com/problems/maximum-height-of-a-triangle/) | 🟢 Easy | [Python](3200.%20Maximum%20Height%20of%20a%20Triangle.py) | [Array](../index/topics-1.md#array) · [Enumeration](../index/topics-1.md#enumeration) |
+
+[← 2801-3000](../2801-3000/README.md)　·　[All ranges](../README.md#problem-id)　·　[3201-3400 →](../3201-3400/README.md)

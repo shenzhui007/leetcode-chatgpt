@@ -1,29 +1,33 @@
 # 0601-0800 · 159 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 0401-0600](../0401-0600/README.md)　·　[All ranges](../README.md#problem-id)　·　[0801-1000 →](../0801-1000/README.md)
+
+[🟢 Easy (40)](../index/easy.md#0601-0800) · [🟡 Medium (84)](../index/medium.md#0601-0800) · [🔴 Hard (35)](../index/hard.md#0601-0800)
 
 Select a title for the problem statement or the language name for the code.
 
 | ID | Problem | Difficulty | Solution | Topics |
 | --- | --- | --- | --- | --- |
-| 0601 | [Human Traffic of Stadium](https://leetcode.com/problems/human-traffic-of-stadium/) | 🔴 Hard | [MySQL](0601.%20Human%20Traffic%20of%20Stadium.sql) | [MySQL](../index/tools.md#mysql) |
-| 0602 | [Friend Requests II Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | 🟡 Medium | [MySQL](0602.%20Friend%20Requests%20II%20Who%20Has%20the%20Most%20Friends.sql) | [MySQL](../index/tools.md#mysql) |
+| 0601 | [Human Traffic of Stadium](https://leetcode.com/problems/human-traffic-of-stadium/) | 🔴 Hard | [MySQL](0601.%20Human%20Traffic%20of%20Stadium.sql) | [MySQL](../index/tools.md#mysql) · [Window functions](../index/topics-4.md#window-functions) · [Consecutive rows and streaks](../index/topics-4.md#consecutive-rows-and-streaks) |
+| 0602 | [Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | 🟡 Medium | [MySQL](0602.%20Friend%20Requests%20II%20Who%20Has%20the%20Most%20Friends.sql) | [MySQL](../index/tools.md#mysql) · [Ranking and top results](../index/topics-4.md#ranking-and-top-results) · [UNION ALL](../index/topics-4.md#union-all) |
 | 0605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 Easy | [Python](0605.%20Can%20Place%20Flowers.py) | [Array](../index/topics-1.md#array) · [Greedy](../index/topics-2.md#greedy) |
 | 0606 | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | 🟡 Medium | [Python](0606.%20Construct%20String%20from%20Binary%20Tree.py) | [String](../index/topics-3.md#string) · [Tree](../index/topics-3.md#tree) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Binary Tree](../index/topics-1.md#binary-tree) |
-| 0607 | [Sales Person](https://leetcode.com/problems/sales-person/) | 🟢 Easy | [MySQL](0607.%20Sales%20Person.sql) | [MySQL](../index/tools.md#mysql) |
-| 0608 | [Tree Node](https://leetcode.com/problems/tree-node/) | 🟡 Medium | [MySQL](0608.%20Tree%20Node.sql) | [MySQL](../index/tools.md#mysql) |
+| 0607 | [Sales Person](https://leetcode.com/problems/sales-person/) | 🟢 Easy | [MySQL](0607.%20Sales%20Person.sql) | [MySQL](../index/tools.md#mysql) · [Joins](../index/topics-4.md#joins) · [Subqueries](../index/topics-4.md#subqueries) |
+| 0608 | [Tree Node](https://leetcode.com/problems/tree-node/) | 🟡 Medium | [MySQL](0608.%20Tree%20Node.sql) | [MySQL](../index/tools.md#mysql) · [Conditional expressions](../index/topics-4.md#conditional-expressions) · [Subqueries](../index/topics-4.md#subqueries) |
 | 0609 | [Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/) | 🟡 Medium | [Python](0609.%20Find%20Duplicate%20File%20in%20System.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [String](../index/topics-3.md#string) |
-| 0610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/) | 🟢 Easy | [MySQL](0610.%20Triangle%20Judgement.sql) | [MySQL](../index/tools.md#mysql) |
+| 0610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/) | 🟢 Easy | [MySQL](0610.%20Triangle%20Judgement.sql) | [MySQL](../index/tools.md#mysql) · [Conditional expressions](../index/topics-4.md#conditional-expressions) |
 | 0611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 Medium | [Python](0611.%20Valid%20Triangle%20Number.py) | [Array](../index/topics-1.md#array) · [Two Pointers](../index/topics-3.md#two-pointers) · [Binary Search](../index/topics-1.md#binary-search) · [Greedy](../index/topics-2.md#greedy) · [Sorting](../index/topics-2.md#sorting) |
 | 0617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees/) | 🟢 Easy | [Python](0617.%20Merge%20Two%20Binary%20Trees.py) | [Tree](../index/topics-3.md#tree) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Binary Tree](../index/topics-1.md#binary-tree) |
-| 0619 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | 🟢 Easy | [MySQL](0619.%20Biggest%20Single%20Number.sql) | [MySQL](../index/tools.md#mysql) |
-| 0620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | 🟢 Easy | [MySQL](0620.%20Not%20Boring%20Movies.sql) | [MySQL](../index/tools.md#mysql) |
+| 0619 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | 🟢 Easy | [MySQL](0619.%20Biggest%20Single%20Number.sql) | [MySQL](../index/tools.md#mysql) · [Subqueries](../index/topics-4.md#subqueries) · [Grouping and aggregation](../index/topics-4.md#grouping-and-aggregation) |
+| 0620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | 🟢 Easy | [MySQL](0620.%20Not%20Boring%20Movies.sql) | [MySQL](../index/tools.md#mysql) · [Filtering and sorting](../index/topics-4.md#filtering-and-sorting) |
 | 0621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | 🟡 Medium | [Python](0621.%20Task%20Scheduler.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Greedy](../index/topics-2.md#greedy) · [Sorting](../index/topics-2.md#sorting) · [Heap (Priority Queue)](../index/topics-2.md#heap-priority-queue) · [Counting](../index/topics-1.md#counting) |
 | 0622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | 🟡 Medium | [Python](0622.%20Design%20Circular%20Queue.py) | [Array](../index/topics-1.md#array) · [Linked List](../index/topics-2.md#linked-list) · [Design](../index/topics-1.md#design) · [Queue](../index/topics-2.md#queue) |
 | 0623 | [Add One Row to Tree](https://leetcode.com/problems/add-one-row-to-tree/) | 🟡 Medium | [Python](0623.%20Add%20One%20Row%20to%20Tree.py) | [Tree](../index/topics-3.md#tree) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 0624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays/) | 🟡 Medium | [Python](0624.%20Maximum%20Distance%20in%20Arrays.py) | [Array](../index/topics-1.md#array) · [Greedy](../index/topics-2.md#greedy) |
-| 0626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | 🟡 Medium | [MySQL](0626.%20Exchange%20Seats.sql) | [MySQL](../index/tools.md#mysql) |
-| 0627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/) | 🟢 Easy | [MySQL](0627.%20Swap%20Sex%20of%20Employees.sql) | [MySQL](../index/tools.md#mysql) |
+| 0626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | 🟡 Medium | [MySQL](0626.%20Exchange%20Seats.sql) | [MySQL](../index/tools.md#mysql) · [Conditional expressions](../index/topics-4.md#conditional-expressions) · [Subqueries](../index/topics-4.md#subqueries) |
+| 0627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/) | 🟢 Easy | [MySQL](0627.%20Swap%20Sex%20of%20Employees.sql) | [MySQL](../index/tools.md#mysql) · [Conditional expressions](../index/topics-4.md#conditional-expressions) · [UPDATE and DELETE](../index/topics-4.md#update-and-delete) |
 | 0628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | 🟢 Easy | [Python](0628.%20Maximum%20Product%20of%20Three%20Numbers.py) | [Array](../index/topics-1.md#array) · [Math](../index/topics-2.md#math) · [Sorting](../index/topics-2.md#sorting) |
 | 0629 | [K Inverse Pairs Array](https://leetcode.com/problems/k-inverse-pairs-array/) | 🔴 Hard | [Python](0629.%20K%20Inverse%20Pairs%20Array.py) | [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 0630 | [Course Schedule III](https://leetcode.com/problems/course-schedule-iii/) | 🔴 Hard | [Python](0630.%20Course%20Schedule%20III.py) | [Array](../index/topics-1.md#array) · [Greedy](../index/topics-2.md#greedy) · [Sorting](../index/topics-2.md#sorting) · [Heap (Priority Queue)](../index/topics-2.md#heap-priority-queue) |
@@ -165,3 +169,5 @@ Select a title for the problem statement or the language name for the code.
 | 0797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | 🟡 Medium | [Python](0797.%20All%20Paths%20From%20Source%20to%20Target.py) | [Backtracking](../index/topics-1.md#backtracking) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Graph](../index/topics-1.md#graph) |
 | 0798 | [Smallest Rotation with Highest Score](https://leetcode.com/problems/smallest-rotation-with-highest-score/) | 🔴 Hard | [Python](0798.%20Smallest%20Rotation%20with%20Highest%20Score.py) | [Array](../index/topics-1.md#array) · [Prefix Sum](../index/topics-2.md#prefix-sum) |
 | 0799 | [Champagne Tower](https://leetcode.com/problems/champagne-tower/) | 🟡 Medium | [Python](0799.%20Champagne%20Tower.py) | [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
+
+[← 0401-0600](../0401-0600/README.md)　·　[All ranges](../README.md#problem-id)　·　[0801-1000 →](../0801-1000/README.md)

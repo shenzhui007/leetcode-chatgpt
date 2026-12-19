@@ -1,6 +1,6 @@
 # 🟢 Easy
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
 
 [0001-0200](#0001-0200) · [0201-0400](#0201-0400) · [0401-0600](#0401-0600) · [0601-0800](#0601-0800) · [0801-1000](#0801-1000) · [1001-1200](#1001-1200) · [1201-1400](#1201-1400) · [1401-1600](#1401-1600) · [1601-1800](#1601-1800) · [1801-2000](#1801-2000) · [2001-2200](#2001-2200) · [2201-2400](#2201-2400) · [2401-2600](#2401-2600) · [2601-2800](#2601-2800) · [2801-3000](#2801-3000) · [3001-3200](#3001-3200) · [3201-3400](#3201-3400) · [3401-3600](#3401-3600) · [3601-3800](#3601-3800) · [3801-4000](#3801-4000) · [4001-4200](#4001-4200)
 
@@ -55,6 +55,8 @@
 | 0196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | [MySQL](../0001-0200/0196.%20Delete%20Duplicate%20Emails.sql) |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | [MySQL](../0001-0200/0197.%20Rising%20Temperature.sql) |
 
+[All difficulties in 0001-0200](../0001-0200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 0201-0400
 
 | ID | Problem | Solution |
@@ -94,6 +96,8 @@
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | [Python](../0201-0400/0387.%20First%20Unique%20Character%20in%20a%20String.py) |
 | 0389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | [Python](../0201-0400/0389.%20Find%20the%20Difference.py) |
 | 0392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | [Python](../0201-0400/0392.%20Is%20Subsequence.py) |
+
+[All difficulties in 0201-0400](../0201-0400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 0401-0600
 
@@ -150,6 +154,8 @@
 | 0598 | [Range Addition II](https://leetcode.com/problems/range-addition-ii/) | [Python](../0401-0600/0598.%20Range%20Addition%20II.py) |
 | 0599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | [Python](../0401-0600/0599.%20Minimum%20Index%20Sum%20of%20Two%20Lists.py) |
 
+[All difficulties in 0401-0600](../0401-0600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 0601-0800
 
 | ID | Problem | Solution |
@@ -194,6 +200,8 @@
 | 0771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | [Python](../0601-0800/0771.%20Jewels%20and%20Stones.py) |
 | 0783 | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes/) | [Python](../0601-0800/0783.%20Minimum%20Distance%20Between%20BST%20Nodes.py) |
 | 0796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | [Python](../0601-0800/0796.%20Rotate%20String.py) |
+
+[All difficulties in 0601-0800](../0601-0800/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 0801-1000
 
@@ -243,6 +251,8 @@
 | 0997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | [Python](../0801-1000/0997.%20Find%20the%20Town%20Judge.py) |
 | 0999 | [Available Captures for Rook](https://leetcode.com/problems/available-captures-for-rook/) | [Python](../0801-1000/0999.%20Available%20Captures%20for%20Rook.py) |
 
+[All difficulties in 0801-1000](../0801-1000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1001-1200
 
 | ID | Problem | Solution |
@@ -283,6 +293,8 @@
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | [Python](../1001-1200/1185.%20Day%20of%20the%20Week.py) |
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | [Python](../1001-1200/1189.%20Maximum%20Number%20of%20Balloons.py) |
 | 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | [Python](../1001-1200/1200.%20Minimum%20Absolute%20Difference.py) |
+
+[All difficulties in 1001-1200](../1001-1200/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 1201-1400
 
@@ -329,6 +341,8 @@
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | [Python](../1201-1400/1394.%20Find%20Lucky%20Integer%20in%20an%20Array.py) |
 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | [Python](../1201-1400/1399.%20Count%20Largest%20Group.py) |
 
+[All difficulties in 1201-1400](../1201-1400/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1401-1600
 
 | ID | Problem | Solution |
@@ -367,7 +381,7 @@
 | 1544 | [Make The String Great](https://leetcode.com/problems/make-the-string-great/) | [Python](../1401-1600/1544.%20Make%20The%20String%20Great.py) |
 | 1550 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds/) | [Python](../1401-1600/1550.%20Three%20Consecutive%20Odds.py) |
 | 1556 | [Thousand Separator](https://leetcode.com/problems/thousand-separator/) | [Python](../1401-1600/1556.%20Thousand%20Separator.py) |
-| 1560 | [Most Visited Sector in a Circular Track](https://leetcode.com/problems/most-visited-sector-in-a-circular-track/) | [Python](../1401-1600/1560.%20Most%20Visited%20Sector%20in%20a%20Circular%20Track.py) |
+| 1560 | [Most Visited Sector in  a Circular Track](https://leetcode.com/problems/most-visited-sector-in-a-circular-track/) | [Python](../1401-1600/1560.%20Most%20Visited%20Sector%20in%20a%20Circular%20Track.py) |
 | 1566 | [Detect Pattern of Length M Repeated K or More Times](https://leetcode.com/problems/detect-pattern-of-length-m-repeated-k-or-more-times/) | [Python](../1401-1600/1566.%20Detect%20Pattern%20of%20Length%20M%20Repeated%20K%20or%20More%20Times.py) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | [Python](../1401-1600/1572.%20Matrix%20Diagonal%20Sum.py) |
 | 1576 | [Replace All ?'s to Avoid Consecutive Repeating Characters](https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/) | [Python](../1401-1600/1576.%20Replace%20All%20Question%20Mark%27s%20to%20Avoid%20Consecutive%20Repeating%20Characters.py) |
@@ -377,6 +391,8 @@
 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | [Python](../1401-1600/1588.%20Sum%20of%20All%20Odd%20Length%20Subarrays.py) |
 | 1592 | [Rearrange Spaces Between Words](https://leetcode.com/problems/rearrange-spaces-between-words/) | [Python](../1401-1600/1592.%20Rearrange%20Spaces%20Between%20Words.py) |
 | 1598 | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | [Python](../1401-1600/1598.%20Crawler%20Log%20Folder.py) |
+
+[All difficulties in 1401-1600](../1401-1600/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 1601-1800
 
@@ -434,6 +450,8 @@
 | 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | [Python](../1601-1800/1796.%20Second%20Largest%20Digit%20in%20a%20String.py) |
 | 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | [Python](../1601-1800/1800.%20Maximum%20Ascending%20Subarray%20Sum.py) |
 
+[All difficulties in 1601-1800](../1601-1800/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1801-2000
 
 | ID | Problem | Solution |
@@ -481,6 +499,8 @@
 | 1995 | [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) | [Python](../1801-2000/1995.%20Count%20Special%20Quadruplets.py) |
 | 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | [Python](../1801-2000/2000.%20Reverse%20Prefix%20of%20Word.py) |
 
+[All difficulties in 1801-2000](../1801-2000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2001-2200
 
 | ID | Problem | Solution |
@@ -524,6 +544,8 @@
 | 2190 | [Most Frequent Number Following Key In an Array](https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/) | [Python](../2001-2200/2190.%20Most%20Frequent%20Number%20Following%20Key%20In%20an%20Array.py) |
 | 2194 | [Cells in a Range on an Excel Sheet](https://leetcode.com/problems/cells-in-a-range-on-an-excel-sheet/) | [Python](../2001-2200/2194.%20Cells%20in%20a%20Range%20on%20an%20Excel%20Sheet.py) |
 | 2200 | [Find All K-Distant Indices in an Array](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/) | [Python](../2001-2200/2200.%20Find%20All%20K-Distant%20Indices%20in%20an%20Array.py) |
+
+[All difficulties in 2001-2200](../2001-2200/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2201-2400
 
@@ -570,6 +592,8 @@
 | 2389 | [Longest Subsequence With Limited Sum](https://leetcode.com/problems/longest-subsequence-with-limited-sum/) | [Python](../2201-2400/2389.%20Longest%20Subsequence%20With%20Limited%20Sum.py) |
 | 2395 | [Find Subarrays With Equal Sum](https://leetcode.com/problems/find-subarrays-with-equal-sum/) | [Python](../2201-2400/2395.%20Find%20Subarrays%20With%20Equal%20Sum.py) |
 | 2399 | [Check Distances Between Same Letters](https://leetcode.com/problems/check-distances-between-same-letters/) | [Python](../2201-2400/2399.%20Check%20Distances%20Between%20Same%20Letters.py) |
+
+[All difficulties in 2201-2400](../2201-2400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2401-2600
 
@@ -618,6 +642,8 @@
 | 2591 | [Distribute Money to Maximum Children](https://leetcode.com/problems/distribute-money-to-maximum-children/) | [Python](../2401-2600/2591.%20Distribute%20Money%20to%20Maximum%20Children.py) |
 | 2595 | [Number of Even and Odd Bits](https://leetcode.com/problems/number-of-even-and-odd-bits/) | [Python](../2401-2600/2595.%20Number%20of%20Even%20and%20Odd%20Bits.py) |
 | 2600 | [K Items With the Maximum Sum](https://leetcode.com/problems/k-items-with-the-maximum-sum/) | [Python](../2401-2600/2600.%20K%20Items%20With%20the%20Maximum%20Sum.py) |
+
+[All difficulties in 2401-2600](../2401-2600/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2601-2800
 
@@ -676,6 +702,8 @@
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | [Python](../2601-2800/2788.%20Split%20Strings%20by%20Separator.py) |
 | 2798 | [Number of Employees Who Met the Target](https://leetcode.com/problems/number-of-employees-who-met-the-target/) | [Python](../2601-2800/2798.%20Number%20of%20Employees%20Who%20Met%20the%20Target.py) |
 
+[All difficulties in 2601-2800](../2601-2800/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2801-3000
 
 | ID | Problem | Solution |
@@ -705,9 +733,9 @@
 | 2885 | [Rename Columns](https://leetcode.com/problems/rename-columns/) | [Pandas](../2801-3000/2885.%20Rename%20Columns.py) |
 | 2886 | [Change Data Type](https://leetcode.com/problems/change-data-type/) | [Pandas](../2801-3000/2886.%20Change%20Data%20Type.py) |
 | 2887 | [Fill Missing Data](https://leetcode.com/problems/fill-missing-data/) | [Pandas](../2801-3000/2887.%20Fill%20Missing%20Data.py) |
-| 2888 | [Reshape Data Concatenate](https://leetcode.com/problems/reshape-data-concatenate/) | [Pandas](../2801-3000/2888.%20Reshape%20Data%20Concatenate.py) |
-| 2889 | [Reshape Data Pivot](https://leetcode.com/problems/reshape-data-pivot/) | [Pandas](../2801-3000/2889.%20Reshape%20Data%20Pivot.py) |
-| 2890 | [Reshape Data Melt](https://leetcode.com/problems/reshape-data-melt/) | [Pandas](../2801-3000/2890.%20Reshape%20Data%20Melt.py) |
+| 2888 | [Reshape Data: Concatenate](https://leetcode.com/problems/reshape-data-concatenate/) | [Pandas](../2801-3000/2888.%20Reshape%20Data%20Concatenate.py) |
+| 2889 | [Reshape Data: Pivot](https://leetcode.com/problems/reshape-data-pivot/) | [Pandas](../2801-3000/2889.%20Reshape%20Data%20Pivot.py) |
+| 2890 | [Reshape Data: Melt](https://leetcode.com/problems/reshape-data-melt/) | [Pandas](../2801-3000/2890.%20Reshape%20Data%20Melt.py) |
 | 2891 | [Method Chaining](https://leetcode.com/problems/method-chaining/) | [Pandas](../2801-3000/2891.%20Method%20Chaining.py) |
 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | [Python](../2801-3000/2894.%20Divisible%20and%20Non-divisible%20Sums%20Difference.py) |
 | 2899 | [Last Visited Integers](https://leetcode.com/problems/last-visited-integers/) | [Python](../2801-3000/2899.%20Last%20Visited%20Integers.py) |
@@ -731,6 +759,8 @@
 | 2980 | [Check if Bitwise OR Has Trailing Zeros](https://leetcode.com/problems/check-if-bitwise-or-has-trailing-zeros/) | [Python](../2801-3000/2980.%20Check%20if%20Bitwise%20OR%20Has%20Trailing%20Zeros.py) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | [Python](../2801-3000/2996.%20Smallest%20Missing%20Integer%20Greater%20Than%20Sequential%20Prefix%20Sum.py) |
 | 3000 | [Maximum Area of Longest Diagonal Rectangle](https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/) | [Python](../2801-3000/3000.%20Maximum%20Area%20of%20Longest%20Diagonal%20Rectangle.py) |
+
+[All difficulties in 2801-3000](../2801-3000/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3001-3200
 
@@ -774,6 +804,8 @@
 | 3194 | [Minimum Average of Smallest and Largest Elements](https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/) | [Python](../3001-3200/3194.%20Minimum%20Average%20of%20Smallest%20and%20Largest%20Elements.py) |
 | 3200 | [Maximum Height of a Triangle](https://leetcode.com/problems/maximum-height-of-a-triangle/) | [Python](../3001-3200/3200.%20Maximum%20Height%20of%20a%20Triangle.py) |
 
+[All difficulties in 3001-3200](../3001-3200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 3201-3400
 
 | ID | Problem | Solution |
@@ -804,13 +836,15 @@
 | 3349 | [Adjacent Increasing Subarrays Detection I](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-i/) | [Python](../3201-3400/3349.%20Adjacent%20Increasing%20Subarrays%20Detection%20I.py) |
 | 3354 | [Make Array Elements Equal to Zero](https://leetcode.com/problems/make-array-elements-equal-to-zero/) | [Python](../3201-3400/3354.%20Make%20Array%20Elements%20Equal%20to%20Zero.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | [Python](../3201-3400/3360.%20Stone%20Removal%20Game.py) |
-| 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | [Python](../3201-3400/3364.%20Minimum%20Positive%20Sum%20Subarray%20.py) |
+| 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | [Python](../3201-3400/3364.%20Minimum%20Positive%20Sum%20Subarray%20.py) |
 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | [Python](../3201-3400/3370.%20Smallest%20Number%20With%20All%20Set%20Bits.py) |
 | 3375 | [Minimum Operations to Make Array Values Equal to K](https://leetcode.com/problems/minimum-operations-to-make-array-values-equal-to-k/) | [Python](../3201-3400/3375.%20Minimum%20Operations%20to%20Make%20Array%20Values%20Equal%20to%20K.py) |
 | 3379 | [Transformed Array](https://leetcode.com/problems/transformed-array/) | [Python](../3201-3400/3379.%20Transformed%20Array.py) |
 | 3386 | [Button with Longest Push Time](https://leetcode.com/problems/button-with-longest-push-time/) | [Python](../3201-3400/3386.%20Button%20with%20Longest%20Push%20Time.py) |
 | 3392 | [Count Subarrays of Length Three With a Condition](https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition/) | [Python](../3201-3400/3392.%20Count%20Subarrays%20of%20Length%20Three%20With%20a%20Condition.py) |
 | 3396 | [Minimum Number of Operations to Make Elements in Array Distinct](https://leetcode.com/problems/minimum-number-of-operations-to-make-elements-in-array-distinct/) | [Python](../3201-3400/3396.%20Minimum%20Number%20of%20Operations%20to%20Make%20Elements%20in%20Array%20Distinct.py) |
+
+[All difficulties in 3201-3400](../3201-3400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3401-3600
 
@@ -850,6 +884,8 @@
 | 3582 | [Generate Tag for Video Caption](https://leetcode.com/problems/generate-tag-for-video-caption/) | [Python](../3401-3600/3582.%20Generate%20Tag%20for%20Video%20Caption.py) |
 | 3591 | [Check if Any Element Has Prime Frequency](https://leetcode.com/problems/check-if-any-element-has-prime-frequency/) | [Python](../3401-3600/3591.%20Check%20if%20Any%20Element%20Has%20Prime%20Frequency.py) |
 
+[All difficulties in 3401-3600](../3401-3600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 3601-3800
 
 | ID | Problem | Solution |
@@ -887,6 +923,8 @@
 | 3793 | [Find Users with High Token Usage](https://leetcode.com/problems/find-users-with-high-token-usage/) | [MySQL](../3601-3800/3793.%20Find%20Users%20with%20High%20Token%20Usage.sql) |
 | 3794 | [Reverse String Prefix](https://leetcode.com/problems/reverse-string-prefix/) | [Python](../3601-3800/3794.%20Reverse%20String%20Prefix.py) |
 | 3798 | [Largest Even Number](https://leetcode.com/problems/largest-even-number/) | [Python](../3601-3800/3798.%20Largest%20Even%20Number.py) |
+
+[All difficulties in 3601-3800](../3601-3800/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3801-4000
 
@@ -930,6 +968,8 @@
 | 3996 | [Even Number of Knight Moves](https://leetcode.com/problems/even-number-of-knight-moves/) | [Python](../3801-4000/3996.%20Even%20Number%20of%20Knight%20Moves.py) |
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum/) | [Python](../3801-4000/4000.%20Largest%20Integer%20With%20Given%20Digit%20Sum.py) |
 
+[All difficulties in 3801-4000](../3801-4000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 4001-4200
 
 | ID | Problem | Solution |
@@ -959,3 +999,6 @@
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [Python](../4001-4200/4125.%20Find%20the%20Mirror%20Exception.py) |
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [Python](../4001-4200/4134.%20K-Step%20Array%20Simulation.py) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [Python](../4001-4200/4139.%20Longest%20Subsequence%20With%20Prime%20Differences%20I.py) |
+| 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [Python](../4001-4200/4144.%20Sum%20of%20Subarray%20Extremum%20Ratios%20I.py) |
+
+[All difficulties in 4001-4200](../4001-4200/README.md) · [↑ Problem ID](../README.md#problem-id)

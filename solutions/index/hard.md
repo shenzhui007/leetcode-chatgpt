@@ -1,6 +1,6 @@
 # 🔴 Hard
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
 
 [0001-0200](#0001-0200) · [0201-0400](#0201-0400) · [0401-0600](#0401-0600) · [0601-0800](#0601-0800) · [0801-1000](#0801-1000) · [1001-1200](#1001-1200) · [1201-1400](#1201-1400) · [1401-1600](#1401-1600) · [1601-1800](#1601-1800) · [1801-2000](#1801-2000) · [2001-2200](#2001-2200) · [2201-2400](#2201-2400) · [2401-2600](#2401-2600) · [2601-2800](#2601-2800) · [2801-3000](#2801-3000) · [3001-3200](#3001-3200) · [3201-3400](#3201-3400) · [3401-3600](#3401-3600) · [3601-3800](#3601-3800) · [3801-4000](#3801-4000) · [4001-4200](#4001-4200)
 
@@ -41,6 +41,8 @@
 | 0185 | [Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | [MySQL](../0001-0200/0185.%20Department%20Top%20Three%20Salaries.sql) |
 | 0188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | [Python](../0001-0200/0188.%20Best%20Time%20to%20Buy%20and%20Sell%20Stock%20IV.py) |
 
+[All difficulties in 0001-0200](../0001-0200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 0201-0400
 
 | ID | Problem | Solution |
@@ -73,6 +75,8 @@
 | 0381 | [Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | [Python](../0201-0400/0381.%20Insert%20Delete%20GetRandom%20O%281%29%20-%20Duplicates%20allowed.py) |
 | 0391 | [Perfect Rectangle](https://leetcode.com/problems/perfect-rectangle/) | [Python](../0201-0400/0391.%20Perfect%20Rectangle.py) |
 
+[All difficulties in 0201-0400](../0201-0400/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 0401-0600
 
 | ID | Problem | Solution |
@@ -102,6 +106,8 @@
 | 0587 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | [Python](../0401-0600/0587.%20Erect%20the%20Fence.py) |
 | 0591 | [Tag Validator](https://leetcode.com/problems/tag-validator/) | [Python](../0401-0600/0591.%20Tag%20Validator.py) |
 | 0600 | [Non-negative Integers without Consecutive Ones](https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/) | [Python](../0401-0600/0600.%20Non-negative%20Integers%20without%20Consecutive%20Ones.py) |
+
+[All difficulties in 0401-0600](../0401-0600/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 0601-0800
 
@@ -142,6 +148,8 @@
 | 0782 | [Transform to Chessboard](https://leetcode.com/problems/transform-to-chessboard/) | [Python](../0601-0800/0782.%20Transform%20to%20Chessboard.py) |
 | 0793 | [Preimage Size of Factorial Zeroes Function](https://leetcode.com/problems/preimage-size-of-factorial-zeroes-function/) | [Python](../0601-0800/0793.%20Preimage%20Size%20of%20Factorial%20Zeroes%20Function.py) |
 | 0798 | [Smallest Rotation with Highest Score](https://leetcode.com/problems/smallest-rotation-with-highest-score/) | [Python](../0601-0800/0798.%20Smallest%20Rotation%20with%20Highest%20Score.py) |
+
+[All difficulties in 0601-0800](../0601-0800/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 0801-1000
 
@@ -199,6 +207,8 @@
 | 0996 | [Number of Squareful Arrays](https://leetcode.com/problems/number-of-squareful-arrays/) | [Python](../0801-1000/0996.%20Number%20of%20Squareful%20Arrays.py) |
 | 1000 | [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | [Python](../0801-1000/1000.%20Minimum%20Cost%20to%20Merge%20Stones.py) |
 
+[All difficulties in 0801-1000](../0801-1000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1001-1200
 
 | ID | Problem | Solution |
@@ -222,6 +232,8 @@
 | 1178 | [Number of Valid Words for Each Puzzle](https://leetcode.com/problems/number-of-valid-words-for-each-puzzle/) | [Python](../1001-1200/1178.%20Number%20of%20Valid%20Words%20for%20Each%20Puzzle.py) |
 | 1187 | [Make Array Strictly Increasing](https://leetcode.com/problems/make-array-strictly-increasing/) | [Python](../1001-1200/1187.%20Make%20Array%20Strictly%20Increasing.py) |
 | 1192 | [Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | [Python](../1001-1200/1192.%20Critical%20Connections%20in%20a%20Network.py) |
+
+[All difficulties in 1001-1200](../1001-1200/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 1201-1400
 
@@ -266,13 +278,15 @@
 | 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | [Python](../1201-1400/1392.%20Longest%20Happy%20Prefix.py) |
 | 1397 | [Find All Good Strings](https://leetcode.com/problems/find-all-good-strings/) | [Python](../1201-1400/1397.%20Find%20All%20Good%20Strings.py) |
 
+[All difficulties in 1201-1400](../1201-1400/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1401-1600
 
 | ID | Problem | Solution |
 | --- | --- | --- |
 | 1402 | [Reducing Dishes](https://leetcode.com/problems/reducing-dishes/) | [Python](../1401-1600/1402.%20Reducing%20Dishes.py) |
 | 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | [Python](../1401-1600/1406.%20Stone%20Game%20III.py) |
-| 1411 | [Number of Ways to Paint N x 3 Grid](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/) | [Python](../1401-1600/1411.%20Number%20of%20Ways%20to%20Paint%20N%20x%203%20Grid.py) |
+| 1411 | [Number of Ways to Paint N × 3 Grid](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/) | [Python](../1401-1600/1411.%20Number%20of%20Ways%20to%20Paint%20N%20x%203%20Grid.py) |
 | 1416 | [Restore The Array](https://leetcode.com/problems/restore-the-array/) | [Python](../1401-1600/1416.%20Restore%20The%20Array.py) |
 | 1420 | [Build Array Where You Can Find The Maximum Exactly K Comparisons](https://leetcode.com/problems/build-array-where-you-can-find-the-maximum-exactly-k-comparisons/) | [Python](../1401-1600/1420.%20Build%20Array%20Where%20You%20Can%20Find%20The%20Maximum%20Exactly%20K%20Comparisons.py) |
 | 1425 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | [Python](../1401-1600/1425.%20Constrained%20Subsequence%20Sum.py) |
@@ -309,6 +323,8 @@
 | 1585 | [Check If String Is Transformable With Substring Sort Operations](https://leetcode.com/problems/check-if-string-is-transformable-with-substring-sort-operations/) | [Python](../1401-1600/1585.%20Check%20If%20String%20Is%20Transformable%20With%20Substring%20Sort%20Operations.py) |
 | 1591 | [Strange Printer II](https://leetcode.com/problems/strange-printer-ii/) | [Python](../1401-1600/1591.%20Strange%20Printer%20II.py) |
 | 1595 | [Minimum Cost to Connect Two Groups of Points](https://leetcode.com/problems/minimum-cost-to-connect-two-groups-of-points/) | [Python](../1401-1600/1595.%20Minimum%20Cost%20to%20Connect%20Two%20Groups%20of%20Points.py) |
+
+[All difficulties in 1401-1600](../1401-1600/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 1601-1800
 
@@ -355,6 +371,8 @@
 | 1793 | [Maximum Score of a Good Subarray](https://leetcode.com/problems/maximum-score-of-a-good-subarray/) | [Python](../1601-1800/1793.%20Maximum%20Score%20of%20a%20Good%20Subarray.py) |
 | 1799 | [Maximize Score After N Operations](https://leetcode.com/problems/maximize-score-after-n-operations/) | [Python](../1601-1800/1799.%20Maximize%20Score%20After%20N%20Operations.py) |
 
+[All difficulties in 1601-1800](../1601-1800/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1801-2000
 
 | ID | Problem | Solution |
@@ -396,6 +414,8 @@
 | 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | [Python](../1801-2000/1987.%20Number%20of%20Unique%20Good%20Subsequences.py) |
 | 1994 | [The Number of Good Subsets](https://leetcode.com/problems/the-number-of-good-subsets/) | [Python](../1801-2000/1994.%20The%20Number%20of%20Good%20Subsets.py) |
 | 1998 | [GCD Sort of an Array](https://leetcode.com/problems/gcd-sort-of-an-array/) | [Python](../1801-2000/1998.%20GCD%20Sort%20of%20an%20Array.py) |
+
+[All difficulties in 1801-2000](../1801-2000/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2001-2200
 
@@ -442,6 +462,8 @@
 | 2193 | [Minimum Number of Moves to Make Palindrome](https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome/) | [Python](../2001-2200/2193.%20Minimum%20Number%20of%20Moves%20to%20Make%20Palindrome.py) |
 | 2197 | [Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array/) | [Python](../2001-2200/2197.%20Replace%20Non-Coprime%20Numbers%20in%20Array.py) |
 
+[All difficulties in 2001-2200](../2001-2200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2201-2400
 
 | ID | Problem | Solution |
@@ -485,6 +507,8 @@
 | 2386 | [Find the K-Sum of an Array](https://leetcode.com/problems/find-the-k-sum-of-an-array/) | [Python](../2201-2400/2386.%20Find%20the%20K-Sum%20of%20an%20Array.py) |
 | 2392 | [Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions/) | [Python](../2201-2400/2392.%20Build%20a%20Matrix%20With%20Conditions.py) |
 | 2398 | [Maximum Number of Robots Within Budget](https://leetcode.com/problems/maximum-number-of-robots-within-budget/) | [Python](../2201-2400/2398.%20Maximum%20Number%20of%20Robots%20Within%20Budget.py) |
+
+[All difficulties in 2201-2400](../2201-2400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2401-2600
 
@@ -534,6 +558,8 @@
 | 2585 | [Number of Ways to Earn Points](https://leetcode.com/problems/number-of-ways-to-earn-points/) | [Python](../2401-2600/2585.%20Number%20of%20Ways%20to%20Earn%20Points.py) |
 | 2589 | [Minimum Time to Complete All Tasks](https://leetcode.com/problems/minimum-time-to-complete-all-tasks/) | [Python](../2401-2600/2589.%20Minimum%20Time%20to%20Complete%20All%20Tasks.py) |
 
+[All difficulties in 2401-2600](../2401-2600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2601-2800
 
 | ID | Problem | Solution |
@@ -561,6 +587,8 @@
 | 2781 | [Length of the Longest Valid Substring](https://leetcode.com/problems/length-of-the-longest-valid-substring/) | [Python](../2601-2800/2781.%20Length%20of%20the%20Longest%20Valid%20Substring.py) |
 | 2790 | [Maximum Number of Groups With Increasing Length](https://leetcode.com/problems/maximum-number-of-groups-with-increasing-length/) | [Python](../2601-2800/2790.%20Maximum%20Number%20of%20Groups%20With%20Increasing%20Length.py) |
 | 2791 | [Count Paths That Can Form a Palindrome in a Tree](https://leetcode.com/problems/count-paths-that-can-form-a-palindrome-in-a-tree/) | [Python](../2601-2800/2791.%20Count%20Paths%20That%20Can%20Form%20a%20Palindrome%20in%20a%20Tree.py) |
+
+[All difficulties in 2601-2800](../2601-2800/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2801-3000
 
@@ -602,6 +630,8 @@
 | 2977 | [Minimum Cost to Convert String II](https://leetcode.com/problems/minimum-cost-to-convert-string-ii/) | [Python](../2801-3000/2977.%20Minimum%20Cost%20to%20Convert%20String%20II.py) |
 | 2983 | [Palindrome Rearrangement Queries](https://leetcode.com/problems/palindrome-rearrangement-queries/) | [Python](../2801-3000/2983.%20Palindrome%20Rearrangement%20Queries.py) |
 | 2999 | [Count the Number of Powerful Integers](https://leetcode.com/problems/count-the-number-of-powerful-integers/) | [Python](../2801-3000/2999.%20Count%20the%20Number%20of%20Powerful%20Integers.py) |
+
+[All difficulties in 2801-3000](../2801-3000/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3001-3200
 
@@ -645,6 +675,8 @@
 | 3187 | [Peaks in Array](https://leetcode.com/problems/peaks-in-array/) | [Python](../3001-3200/3187.%20Peaks%20in%20Array.py) |
 | 3193 | [Count the Number of Inversions](https://leetcode.com/problems/count-the-number-of-inversions/) | [Python](../3001-3200/3193.%20Count%20the%20Number%20of%20Inversions.py) |
 | 3197 | [Find the Minimum Area to Cover All Ones II](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-ii/) | [Python](../3001-3200/3197.%20Find%20the%20Minimum%20Area%20to%20Cover%20All%20Ones%20II.py) |
+
+[All difficulties in 3001-3200](../3001-3200/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3201-3400
 
@@ -704,6 +736,8 @@
 | 3395 | [Subsequences with a Unique Middle Mode I](https://leetcode.com/problems/subsequences-with-a-unique-middle-mode-i/) | [Python](../3201-3400/3395.%20Subsequences%20with%20a%20Unique%20Middle%20Mode%20I.py) |
 | 3398 | [Smallest Substring With Identical Characters I](https://leetcode.com/problems/smallest-substring-with-identical-characters-i/) | [Python](../3201-3400/3398.%20Smallest%20Substring%20With%20Identical%20Characters%20I.py) |
 | 3399 | [Smallest Substring With Identical Characters II](https://leetcode.com/problems/smallest-substring-with-identical-characters-ii/) | [Python](../3201-3400/3399.%20Smallest%20Substring%20With%20Identical%20Characters%20II.py) |
+
+[All difficulties in 3201-3400](../3201-3400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3401-3600
 
@@ -768,6 +802,8 @@
 | 3594 | [Minimum Time to Transport All Individuals](https://leetcode.com/problems/minimum-time-to-transport-all-individuals/) | [Python](../3401-3600/3594.%20Minimum%20Time%20to%20Transport%20All%20Individuals.py) |
 | 3600 | [Maximize Spanning Tree Stability with Upgrades](https://leetcode.com/problems/maximize-spanning-tree-stability-with-upgrades/) | [Python](../3401-3600/3600.%20Maximize%20Spanning%20Tree%20Stability%20with%20Upgrades.py) |
 
+[All difficulties in 3401-3600](../3401-3600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 3601-3800
 
 | ID | Problem | Solution |
@@ -821,6 +857,8 @@
 | 3791 | [Number of Balanced Integers in a Range](https://leetcode.com/problems/number-of-balanced-integers-in-a-range/) | [Python](../3601-3800/3791.%20Number%20of%20Balanced%20Integers%20in%20a%20Range.py) |
 | 3797 | [Count Routes to Climb a Rectangular Grid](https://leetcode.com/problems/count-routes-to-climb-a-rectangular-grid/) | [Python](../3601-3800/3797.%20Count%20Routes%20to%20Climb%20a%20Rectangular%20Grid.py) |
 
+[All difficulties in 3601-3800](../3601-3800/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 3801-4000
 
 | ID | Problem | Solution |
@@ -873,6 +911,8 @@
 | 3995 | [Minimum Cost to Convert String III](https://leetcode.com/problems/minimum-cost-to-convert-string-iii/) | [Python](../3801-4000/3995.%20Minimum%20Cost%20to%20Convert%20String%20III.py) |
 | 3999 | [Minimum Number of String Groups Through Transformations](https://leetcode.com/problems/minimum-number-of-string-groups-through-transformations/) | [Python](../3801-4000/3999.%20Minimum%20Number%20of%20String%20Groups%20Through%20Transformations.py) |
 
+[All difficulties in 3801-4000](../3801-4000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 4001-4200
 
 | ID | Problem | Solution |
@@ -909,3 +949,6 @@
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [Python](../4001-4200/4133.%20Longest%20Mirror%20Subsequence.py) |
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [Python](../4001-4200/4137.%20Sort%20Array%20Using%20Prefix%20Reversals%20II.py) |
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [Python](../4001-4200/4142.%20Smallest%20Balanced%20Split%20Queries.py) |
+| 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [Python](../4001-4200/4147.%20Sum%20of%20Subarray%20Extremum%20Ratios%20II.py) |
+
+[All difficulties in 4001-4200](../4001-4200/README.md) · [↑ Problem ID](../README.md#problem-id)

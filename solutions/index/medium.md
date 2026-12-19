@@ -1,6 +1,6 @@
 # 🟡 Medium
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
 
 [0001-0200](#0001-0200) · [0201-0400](#0201-0400) · [0401-0600](#0401-0600) · [0601-0800](#0601-0800) · [0801-1000](#0801-1000) · [1001-1200](#1001-1200) · [1201-1400](#1201-1400) · [1401-1600](#1401-1600) · [1601-1800](#1601-1800) · [1801-2000](#1801-2000) · [2001-2200](#2001-2200) · [2201-2400](#2201-2400) · [2401-2600](#2401-2600) · [2601-2800](#2601-2800) · [2801-3000](#2801-3000) · [3001-3200](#3001-3200) · [3201-3400](#3201-3400) · [3401-3600](#3401-3600) · [3601-3800](#3601-3800) · [3801-4000](#3801-4000) · [4001-4200](#4001-4200)
 
@@ -123,6 +123,8 @@
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python](../0001-0200/0199.%20Binary%20Tree%20Right%20Side%20View.py) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Python](../0001-0200/0200.%20Number%20of%20Islands.py) |
 
+[All difficulties in 0001-0200](../0001-0200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 0201-0400
 
 | ID | Problem | Solution |
@@ -203,6 +205,8 @@
 | 0398 | [Random Pick Index](https://leetcode.com/problems/random-pick-index/) | [Python](../0201-0400/0398.%20Random%20Pick%20Index.py) |
 | 0399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division/) | [Python](../0201-0400/0399.%20Evaluate%20Division.py) |
 | 0400 | [Nth Digit](https://leetcode.com/problems/nth-digit/) | [Python](../0201-0400/0400.%20Nth%20Digit.py) |
+
+[All difficulties in 0201-0400](../0201-0400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 0401-0600
 
@@ -291,11 +295,13 @@
 | 0592 | [Fraction Addition and Subtraction](https://leetcode.com/problems/fraction-addition-and-subtraction/) | [Python](../0401-0600/0592.%20Fraction%20Addition%20and%20Subtraction.py) |
 | 0593 | [Valid Square](https://leetcode.com/problems/valid-square/) | [Python](../0401-0600/0593.%20Valid%20Square.py) |
 
+[All difficulties in 0401-0600](../0401-0600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 0601-0800
 
 | ID | Problem | Solution |
 | --- | --- | --- |
-| 0602 | [Friend Requests II Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | [MySQL](../0601-0800/0602.%20Friend%20Requests%20II%20Who%20Has%20the%20Most%20Friends.sql) |
+| 0602 | [Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | [MySQL](../0601-0800/0602.%20Friend%20Requests%20II%20Who%20Has%20the%20Most%20Friends.sql) |
 | 0606 | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | [Python](../0601-0800/0606.%20Construct%20String%20from%20Binary%20Tree.py) |
 | 0608 | [Tree Node](https://leetcode.com/problems/tree-node/) | [MySQL](../0601-0800/0608.%20Tree%20Node.sql) |
 | 0609 | [Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/) | [Python](../0601-0800/0609.%20Find%20Duplicate%20File%20in%20System.py) |
@@ -379,6 +385,8 @@
 | 0795 | [Number of Subarrays with Bounded Maximum](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/) | [Python](../0601-0800/0795.%20Number%20of%20Subarrays%20with%20Bounded%20Maximum.py) |
 | 0797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | [Python](../0601-0800/0797.%20All%20Paths%20From%20Source%20to%20Target.py) |
 | 0799 | [Champagne Tower](https://leetcode.com/problems/champagne-tower/) | [Python](../0601-0800/0799.%20Champagne%20Tower.py) |
+
+[All difficulties in 0601-0800](../0601-0800/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 0801-1000
 
@@ -491,6 +499,8 @@
 | 0994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | [Python](../0801-1000/0994.%20Rotting%20Oranges.py) |
 | 0998 | [Maximum Binary Tree II](https://leetcode.com/problems/maximum-binary-tree-ii/) | [Python](../0801-1000/0998.%20Maximum%20Binary%20Tree%20II.py) |
 
+[All difficulties in 0801-1000](../0801-1000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1001-1200
 
 | ID | Problem | Solution |
@@ -577,6 +587,8 @@
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | [MySQL](../1001-1200/1193.%20Monthly%20Transactions%20I.sql) |
 | 1195 | [Fizz Buzz Multithreaded](https://leetcode.com/problems/fizz-buzz-multithreaded/) | [Python](../1001-1200/1195.%20Fizz%20Buzz%20Multithreaded.py) |
 
+[All difficulties in 1001-1200](../1001-1200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1201-1400
 
 | ID | Problem | Solution |
@@ -657,10 +669,12 @@
 | 1387 | [Sort Integers by The Power Value](https://leetcode.com/problems/sort-integers-by-the-power-value/) | [Python](../1201-1400/1387.%20Sort%20Integers%20by%20The%20Power%20Value.py) |
 | 1390 | [Four Divisors](https://leetcode.com/problems/four-divisors/) | [Python](../1201-1400/1390.%20Four%20Divisors.py) |
 | 1391 | [Check if There is a Valid Path in a Grid](https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid/) | [Python](../1201-1400/1391.%20Check%20if%20There%20is%20a%20Valid%20Path%20in%20a%20Grid.py) |
-| 1393 | [Capital GainLoss](https://leetcode.com/problems/capital-gainloss/) | [MySQL](../1201-1400/1393.%20Capital%20GainLoss.sql) |
+| 1393 | [Capital Gain/Loss](https://leetcode.com/problems/capital-gainloss/) | [MySQL](../1201-1400/1393.%20Capital%20GainLoss.sql) |
 | 1395 | [Count Number of Teams](https://leetcode.com/problems/count-number-of-teams/) | [Python](../1201-1400/1395.%20Count%20Number%20of%20Teams.py) |
 | 1396 | [Design Underground System](https://leetcode.com/problems/design-underground-system/) | [Python](../1201-1400/1396.%20Design%20Underground%20System.py) |
 | 1400 | [Construct K Palindrome Strings](https://leetcode.com/problems/construct-k-palindrome-strings/) | [Python](../1201-1400/1400.%20Construct%20K%20Palindrome%20Strings.py) |
+
+[All difficulties in 1201-1400](../1201-1400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 1401-1600
 
@@ -743,6 +757,8 @@
 | 1599 | [Maximum Profit of Operating a Centennial Wheel](https://leetcode.com/problems/maximum-profit-of-operating-a-centennial-wheel/) | [Python](../1401-1600/1599.%20Maximum%20Profit%20of%20Operating%20a%20Centennial%20Wheel.py) |
 | 1600 | [Throne Inheritance](https://leetcode.com/problems/throne-inheritance/) | [Python](../1401-1600/1600.%20Throne%20Inheritance.py) |
 
+[All difficulties in 1401-1600](../1401-1600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 1601-1800
 
 | ID | Problem | Solution |
@@ -817,6 +833,8 @@
 | 1792 | [Maximum Average Pass Ratio](https://leetcode.com/problems/maximum-average-pass-ratio/) | [Python](../1601-1800/1792.%20Maximum%20Average%20Pass%20Ratio.py) |
 | 1797 | [Design Authentication Manager](https://leetcode.com/problems/design-authentication-manager/) | [Python](../1601-1800/1797.%20Design%20Authentication%20Manager.py) |
 | 1798 | [Maximum Number of Consecutive Values You Can Make](https://leetcode.com/problems/maximum-number-of-consecutive-values-you-can-make/) | [Python](../1601-1800/1798.%20Maximum%20Number%20of%20Consecutive%20Values%20You%20Can%20Make.py) |
+
+[All difficulties in 1601-1800](../1601-1800/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 1801-2000
 
@@ -901,6 +919,8 @@
 | 1996 | [The Number of Weak Characters in the Game](https://leetcode.com/problems/the-number-of-weak-characters-in-the-game/) | [Python](../1801-2000/1996.%20The%20Number%20of%20Weak%20Characters%20in%20the%20Game.py) |
 | 1997 | [First Day Where You Have Been in All the Rooms](https://leetcode.com/problems/first-day-where-you-have-been-in-all-the-rooms/) | [Python](../1801-2000/1997.%20First%20Day%20Where%20You%20Have%20Been%20in%20All%20the%20Rooms.py) |
 
+[All difficulties in 1801-2000](../1801-2000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2001-2200
 
 | ID | Problem | Solution |
@@ -983,6 +1003,8 @@
 | 2195 | [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | [Python](../2001-2200/2195.%20Append%20K%20Integers%20With%20Minimal%20Sum.py) |
 | 2196 | [Create Binary Tree From Descriptions](https://leetcode.com/problems/create-binary-tree-from-descriptions/) | [Python](../2001-2200/2196.%20Create%20Binary%20Tree%20From%20Descriptions.py) |
 
+[All difficulties in 2001-2200](../2001-2200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2201-2400
 
 | ID | Problem | Solution |
@@ -1063,6 +1085,8 @@
 | 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | [Python](../2201-2400/2396.%20Strictly%20Palindromic%20Number.py) |
 | 2397 | [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) | [Python](../2201-2400/2397.%20Maximum%20Rows%20Covered%20by%20Columns.py) |
 | 2400 | [Number of Ways to Reach a Position After Exactly k Steps](https://leetcode.com/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/) | [Python](../2201-2400/2400.%20Number%20of%20Ways%20to%20Reach%20a%20Position%20After%20Exactly%20k%20Steps.py) |
+
+[All difficulties in 2201-2400](../2201-2400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 2401-2600
 
@@ -1155,6 +1179,8 @@
 | 2597 | [The Number of Beautiful Subsets](https://leetcode.com/problems/the-number-of-beautiful-subsets/) | [Python](../2401-2600/2597.%20The%20Number%20of%20Beautiful%20Subsets.py) |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](https://leetcode.com/problems/smallest-missing-non-negative-integer-after-operations/) | [Python](../2401-2600/2598.%20Smallest%20Missing%20Non-negative%20Integer%20After%20Operations.py) |
 
+[All difficulties in 2401-2600](../2401-2600/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2601-2800
 
 | ID | Problem | Solution |
@@ -1232,6 +1258,8 @@
 | 2799 | [Count Complete Subarrays in an Array](https://leetcode.com/problems/count-complete-subarrays-in-an-array/) | [Python](../2601-2800/2799.%20Count%20Complete%20Subarrays%20in%20an%20Array.py) |
 | 2800 | [Shortest String That Contains Three Strings](https://leetcode.com/problems/shortest-string-that-contains-three-strings/) | [Python](../2601-2800/2800.%20Shortest%20String%20That%20Contains%20Three%20Strings.py) |
 
+[All difficulties in 2601-2800](../2601-2800/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 2801-3000
 
 | ID | Problem | Solution |
@@ -1302,6 +1330,8 @@
 | 2982 | [Find Longest Special Substring That Occurs Thrice II](https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-ii/) | [Python](../2801-3000/2982.%20Find%20Longest%20Special%20Substring%20That%20Occurs%20Thrice%20II.py) |
 | 2997 | [Minimum Number of Operations to Make Array XOR Equal to K](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/) | [Python](../2801-3000/2997.%20Minimum%20Number%20of%20Operations%20to%20Make%20Array%20XOR%20Equal%20to%20K.py) |
 | 2998 | [Minimum Number of Operations to Make X and Y Equal](https://leetcode.com/problems/minimum-number-of-operations-to-make-x-and-y-equal/) | [Python](../2801-3000/2998.%20Minimum%20Number%20of%20Operations%20to%20Make%20X%20and%20Y%20Equal.py) |
+
+[All difficulties in 2801-3000](../2801-3000/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3001-3200
 
@@ -1381,6 +1411,8 @@
 | 3195 | [Find the Minimum Area to Cover All Ones I](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-i/) | [Python](../3001-3200/3195.%20Find%20the%20Minimum%20Area%20to%20Cover%20All%20Ones%20I.py) |
 | 3196 | [Maximize Total Cost of Alternating Subarrays](https://leetcode.com/problems/maximize-total-cost-of-alternating-subarrays/) | [Python](../3001-3200/3196.%20Maximize%20Total%20Cost%20of%20Alternating%20Subarrays.py) |
 
+[All difficulties in 3001-3200](../3001-3200/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 3201-3400
 
 | ID | Problem | Solution |
@@ -1455,6 +1487,8 @@
 | 3393 | [Count Paths With the Given XOR Value](https://leetcode.com/problems/count-paths-with-the-given-xor-value/) | [Python](../3201-3400/3393.%20Count%20Paths%20With%20the%20Given%20XOR%20Value.py) |
 | 3394 | [Check if Grid can be Cut into Sections](https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections/) | [Python](../3201-3400/3394.%20Check%20if%20Grid%20can%20be%20Cut%20into%20Sections.py) |
 | 3397 | [Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) | [Python](../3201-3400/3397.%20Maximum%20Number%20of%20Distinct%20Elements%20After%20Operations.py) |
+
+[All difficulties in 3201-3400](../3201-3400/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3401-3600
 
@@ -1542,6 +1576,8 @@
 | 3597 | [Partition String](https://leetcode.com/problems/partition-string/) | [Python](../3401-3600/3597.%20Partition%20String.py) |
 | 3598 | [Longest Common Prefix Between Adjacent Strings After Removals](https://leetcode.com/problems/longest-common-prefix-between-adjacent-strings-after-removals/) | [Python](../3401-3600/3598.%20Longest%20Common%20Prefix%20Between%20Adjacent%20Strings%20After%20Removals.py) |
 | 3599 | [Partition Array to Minimize XOR](https://leetcode.com/problems/partition-array-to-minimize-xor/) | [Python](../3401-3600/3599.%20Partition%20Array%20to%20Minimize%20XOR.py) |
+
+[All difficulties in 3401-3600](../3401-3600/README.md) · [↑ Problem ID](../README.md#problem-id)
 
 ## 3601-3800
 
@@ -1641,6 +1677,8 @@
 | 3799 | [Word Squares II](https://leetcode.com/problems/word-squares-ii/) | [Python](../3601-3800/3799.%20Word%20Squares%20II.py) |
 | 3800 | [Minimum Cost to Make Two Binary Strings Equal](https://leetcode.com/problems/minimum-cost-to-make-two-binary-strings-equal/) | [Python](../3601-3800/3800.%20Minimum%20Cost%20to%20Make%20Two%20Binary%20Strings%20Equal.py) |
 
+[All difficulties in 3601-3800](../3601-3800/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 3801-4000
 
 | ID | Problem | Solution |
@@ -1734,6 +1772,8 @@
 | 3997 | [Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree/) | [Python](../3801-4000/3997.%20Count%20Dominant%20Nodes%20in%20a%20Binary%20Tree.py) |
 | 3998 | [Transform Binary String Using Subsequence Sort](https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/) | [Python](../3801-4000/3998.%20Transform%20Binary%20String%20Using%20Subsequence%20Sort.py) |
 
+[All difficulties in 3801-4000](../3801-4000/README.md) · [↑ Problem ID](../README.md#problem-id)
+
 ## 4001-4200
 
 | ID | Problem | Solution |
@@ -1804,3 +1844,7 @@
 | 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [Python](../4001-4200/4136.%20Minimum%20Operations%20to%20Make%20Array%20Palindromic.py) |
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | [Python](../4001-4200/4140.%20Count%20Pairs%20With%20Equal%20Digit%20Sum%20and%20Index%20Gap.py) |
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [Python](../4001-4200/4141.%20Longest%20Subsequence%20With%20Prime%20Differences%20II.py) |
+| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | [Python](../4001-4200/4145.%20Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints.py) |
+| 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [Python](../4001-4200/4146.%20Maximum%20Score%20With%20Switching%20and%20Decay%20Penalties%20I.py) |
+
+[All difficulties in 4001-4200](../4001-4200/README.md) · [↑ Problem ID](../README.md#problem-id)

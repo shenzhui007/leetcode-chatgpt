@@ -1,6 +1,10 @@
 # 2001-2200 · 156 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 1801-2000](../1801-2000/README.md)　·　[All ranges](../README.md#problem-id)　·　[2201-2400 →](../2201-2400/README.md)
+
+[🟢 Easy (39)](../index/easy.md#2001-2200) · [🟡 Medium (77)](../index/medium.md#2001-2200) · [🔴 Hard (40)](../index/hard.md#2001-2200)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -162,3 +166,5 @@ Select a title for the problem statement or the language name for the code.
 | 2196 | [Create Binary Tree From Descriptions](https://leetcode.com/problems/create-binary-tree-from-descriptions/) | 🟡 Medium | [Python](2196.%20Create%20Binary%20Tree%20From%20Descriptions.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Tree](../index/topics-3.md#tree) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 2197 | [Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array/) | 🔴 Hard | [Python](2197.%20Replace%20Non-Coprime%20Numbers%20in%20Array.py) | [Array](../index/topics-1.md#array) · [Math](../index/topics-2.md#math) · [Stack](../index/topics-2.md#stack) · [Number Theory](../index/topics-2.md#number-theory) |
 | 2200 | [Find All K-Distant Indices in an Array](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/) | 🟢 Easy | [Python](2200.%20Find%20All%20K-Distant%20Indices%20in%20an%20Array.py) | [Array](../index/topics-1.md#array) · [Two Pointers](../index/topics-3.md#two-pointers) |
+
+[← 1801-2000](../1801-2000/README.md)　·　[All ranges](../README.md#problem-id)　·　[2201-2400 →](../2201-2400/README.md)

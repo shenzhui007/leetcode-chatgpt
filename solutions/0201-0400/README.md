@@ -1,6 +1,10 @@
 # 0201-0400 · 138 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 0001-0200](../0001-0200/README.md)　·　[All ranges](../README.md#problem-id)　·　[0401-0600 →](../0401-0600/README.md)
+
+[🟢 Easy (35)](../index/easy.md#0201-0400) · [🟡 Medium (76)](../index/medium.md#0201-0400) · [🔴 Hard (27)](../index/hard.md#0201-0400)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -51,7 +55,7 @@ Select a title for the problem statement or the language name for the code.
 | 0257 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | 🟢 Easy | [Python](0257.%20Binary%20Tree%20Paths.py) | [String](../index/topics-3.md#string) · [Backtracking](../index/topics-1.md#backtracking) · [Tree](../index/topics-3.md#tree) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢 Easy | [Python](0258.%20Add%20Digits.py) | [Math](../index/topics-2.md#math) · [Simulation](../index/topics-2.md#simulation) · [Number Theory](../index/topics-2.md#number-theory) |
 | 0260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | 🟡 Medium | [Python](0260.%20Single%20Number%20III.py) | [Array](../index/topics-1.md#array) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) |
-| 0262 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | 🔴 Hard | [MySQL](0262.%20Trips%20and%20Users.sql) | [MySQL](../index/tools.md#mysql) |
+| 0262 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | 🔴 Hard | [MySQL](0262.%20Trips%20and%20Users.sql) | [MySQL](../index/tools.md#mysql) · [Joins](../index/topics-4.md#joins) · [Conditional aggregation](../index/topics-4.md#conditional-aggregation) · [Rates and averages](../index/topics-4.md#rates-and-averages) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 Easy | [Python](0263.%20Ugly%20Number.py) | [Math](../index/topics-2.md#math) |
 | 0264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 Medium | [Python](0264.%20Ugly%20Number%20II.py) | [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Heap (Priority Queue)](../index/topics-2.md#heap-priority-queue) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy | [Python](0268.%20Missing%20Number.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Binary Search](../index/topics-1.md#binary-search) · [Bit Manipulation](../index/topics-1.md#bit-manipulation) · [Sorting](../index/topics-2.md#sorting) |
@@ -144,3 +148,5 @@ Select a title for the problem statement or the language name for the code.
 | 0398 | [Random Pick Index](https://leetcode.com/problems/random-pick-index/) | 🟡 Medium | [Python](0398.%20Random%20Pick%20Index.py) | [Hash Table](../index/topics-2.md#hash-table) · [Math](../index/topics-2.md#math) · [Reservoir Sampling](../index/topics-2.md#reservoir-sampling) · [Randomized](../index/topics-2.md#randomized) |
 | 0399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division/) | 🟡 Medium | [Python](0399.%20Evaluate%20Division.py) | [Array](../index/topics-1.md#array) · [String](../index/topics-3.md#string) · [Depth-First Search](../index/topics-1.md#depth-first-search) · [Breadth-First Search](../index/topics-1.md#breadth-first-search) · [Union Find](../index/topics-3.md#union-find) · [Graph](../index/topics-1.md#graph) · [Shortest Path](../index/topics-2.md#shortest-path) |
 | 0400 | [Nth Digit](https://leetcode.com/problems/nth-digit/) | 🟡 Medium | [Python](0400.%20Nth%20Digit.py) | [Math](../index/topics-2.md#math) · [Binary Search](../index/topics-1.md#binary-search) |
+
+[← 0001-0200](../0001-0200/README.md)　·　[All ranges](../README.md#problem-id)　·　[0401-0600 →](../0401-0600/README.md)

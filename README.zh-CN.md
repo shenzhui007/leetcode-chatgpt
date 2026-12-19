@@ -2,42 +2,54 @@
 
 <p align="center">🌐 &nbsp;<a href="README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
 
-从「两数之和」到多表联查，ChatGPT 和 Codex 已解出 **3,348 道 LeetCode 题**。这里的每份代码都通过了 LeetCode 判题。
+从「两数之和」到多表联查，ChatGPT 和 Codex 参与编写的 **3,352 份题解** 都已通过 LeetCode 判题。
 
-✅ **第 1–4142 题中的免费题已全部收录。**　·　📅 最近更新 · 2026-12-16
+✅ **第 1–4147 题中的免费题已全部收录。**　·　📅 更新于 2026-12-20
 
-<p align="center"><a href="solutions/README.md#problem-id"><kbd>　🔢 按题号　</kbd></a>　<a href="solutions/README.md#topics"><kbd>　🧩 按主题　</kbd></a>　<a href="solutions/README.md#difficulty"><kbd>　🎯 按难度　</kbd></a></p>
+<p align="center"><a href="solutions/README.md#problem-id"><kbd> 🔢 按题号 </kbd></a> &nbsp; <a href="solutions/README.md#topics"><kbd> 🧩 按主题 </kbd></a> &nbsp; <a href="solutions/README.md#difficulty"><kbd> 🎯 按难度 </kbd></a> &nbsp; <a href="solutions/index/paths.md"><kbd> 🗺️ 刷题路线 </kbd></a> &nbsp; <a href="solutions/README.md#latest-solutions"><kbd> 🆕 最近收录 </kbd></a></p>
+
+🔍 [在 GitHub 搜索题解](https://github.com/shenzhui007/leetcode-chatgpt/find/main) · 在仓库首页按 <kbd>t</kbd>，输入 `0739` 或 `Daily Temperatures`。
+
+<details>
+<summary>📂 按题号直达文件夹 · 每 200 个题号一组</summary>
+
+| [0001-0200](solutions/0001-0200/README.md) | [0201-0400](solutions/0201-0400/README.md) | [0401-0600](solutions/0401-0600/README.md) |
+| :---: | :---: | :---: |
+| [0601-0800](solutions/0601-0800/README.md) | [0801-1000](solutions/0801-1000/README.md) | [1001-1200](solutions/1001-1200/README.md) |
+| [1201-1400](solutions/1201-1400/README.md) | [1401-1600](solutions/1401-1600/README.md) | [1601-1800](solutions/1601-1800/README.md) |
+| [1801-2000](solutions/1801-2000/README.md) | [2001-2200](solutions/2001-2200/README.md) | [2201-2400](solutions/2201-2400/README.md) |
+| [2401-2600](solutions/2401-2600/README.md) | [2601-2800](solutions/2601-2800/README.md) | [2801-3000](solutions/2801-3000/README.md) |
+| [3001-3200](solutions/3001-3200/README.md) | [3201-3400](solutions/3201-3400/README.md) | [3401-3600](solutions/3401-3600/README.md) |
+| [3601-3800](solutions/3601-3800/README.md) | [3801-4000](solutions/3801-4000/README.md) | [4001-4200](solutions/4001-4200/README.md) |
+
+</details>
+
+## 🗺️ 刷题路线
+
+- 🔥 **热门题单**　[Top 100 Liked](solutions/index/paths.md#top-100-liked)　·　[Top Interview 150](solutions/index/paths.md#top-interview-150)
+- 🐍 **Python 3**　[新手入门](solutions/index/paths.md#first-steps)　·　[动态规划](solutions/index/paths.md#dynamic-programming)　·　[二叉树](solutions/index/paths.md#binary-trees)　·　[困难题挑战](solutions/index/paths.md#hard-challenges)
+- 🧰 **专项练习**　[MySQL](solutions/index/paths.md#mysql)　·　[JavaScript](solutions/index/paths.md#javascript)　·　[Pandas](solutions/index/paths.md#pandas)　·　[Bash](solutions/index/paths.md#bash)
 
 ## 🧰 按语言找题
 
 | 语言 | 题数 | 示例目录 | 示例源码 |
 | --- | ---: | --- | --- |
-| 🐍 [Python 3](solutions/README.md#problem-id) | 3,187 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+| 🐍 [Python 3](solutions/README.md#python-3) | 3,191 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
 | 🗃️ [MySQL](solutions/index/tools.md#mysql) | 105 | [3201-3400](solutions/3201-3400/README.md) | [3220. Odd and Even Transactions.sql](solutions/3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
 | ⚡ [JavaScript](solutions/index/tools.md#javascript) | 37 | [2601-2800](solutions/2601-2800/README.md) | [2620. Counter.js](solutions/2601-2800/2620.%20Counter.js) |
 | 🐼 [Pandas](solutions/index/tools.md#pandas) | 15 | [2801-3000](solutions/2801-3000/README.md) | [2877. Create a DataFrame from List.py](solutions/2801-3000/2877.%20Create%20a%20DataFrame%20from%20List.py) |
 | 🐚 [Bash](solutions/index/tools.md#bash) | 4 | [0001-0200](solutions/0001-0200/README.md) | [0192. Word Frequency.sh](solutions/0001-0200/0192.%20Word%20Frequency.sh) |
 
-每 200 个题号放在一个文件夹里。找第 739 题，就去 `0601-0800` 找以 `0739` 开头的文件。
+## 📊 各难度通过情况
 
-🔍 [搜索题解](https://github.com/shenzhui007/leetcode-chatgpt/find/main) · 在 GitHub 仓库首页按 <kbd>t</kbd>，输入 `0739` 或 `Daily Temperatures` 就能找到文件。
-
-## 📊 刷题进度
-
-| 难度 | 已收录 | 已通过（题目通过率） |
+| 难度 | 收录题数 | 题目通过率 |
 | --- | ---: | ---: |
-| 🟢 [简单](solutions/index/easy.md) | 851 | 851 (100%) |
-| 🟡 [中等](solutions/index/medium.md) | 1,696 | 1,696 (100%) |
-| 🔴 [困难](solutions/index/hard.md) | 801 | 801 (100%) |
-| 🏆 合计 | 3,348 | 3,348 (100%) |
+| 🟢 [简单](solutions/index/easy.md) | 852 | 100% |
+| 🟡 [中等](solutions/index/medium.md) | 1,698 | 100% |
+| 🔴 [困难](solutions/index/hard.md) | 802 | 100% |
+| 🏆 合计 | 3,352 | 100% |
 
-每道题只计一次。通过率按收录题目中已有通过解答的比例计算。
-
-## 🗺️ [刷题路线](solutions/index/paths.md)
-
-[新手入门](solutions/index/paths.md#first-steps)　·　[动态规划](solutions/index/paths.md#dynamic-programming)　·　[二叉树](solutions/index/paths.md#binary-trees)　·　[困难题挑战](solutions/index/paths.md#hard-challenges)
-
-🔥 [Top 100 Liked](https://leetcode.com/studyplan/top-100-liked/)　·　🎯 [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)
+每道题只计一次。通过率指已收录题目中有通过记录的比例。
 
 ## 🏆 项目里程碑
 

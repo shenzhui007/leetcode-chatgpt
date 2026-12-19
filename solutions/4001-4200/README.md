@@ -1,6 +1,10 @@
-# 4001-4200 · 123 solutions
+# 4001-4200 · 127 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 3801-4000](../3801-4000/README.md)　·　[All ranges](../README.md#problem-id)
+
+[🟢 Easy (26)](../index/easy.md#4001-4200) · [🟡 Medium (68)](../index/medium.md#4001-4200) · [🔴 Hard (33)](../index/hard.md#4001-4200)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -129,3 +133,9 @@ Select a title for the problem statement or the language name for the code.
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | 🟡 Medium | [Python](4140.%20Count%20Pairs%20With%20Equal%20Digit%20Sum%20and%20Index%20Gap.py) | [Hash Table](../index/topics-2.md#hash-table) |
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | 🟡 Medium | [Python](4141.%20Longest%20Subsequence%20With%20Prime%20Differences%20II.py) | [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | 🔴 Hard | [Python](4142.%20Smallest%20Balanced%20Split%20Queries.py) | [String](../index/topics-3.md#string) |
+| 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | 🟢 Easy | [Python](4144.%20Sum%20of%20Subarray%20Extremum%20Ratios%20I.py) | [Array](../index/topics-1.md#array) · [Enumeration](../index/topics-1.md#enumeration) |
+| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | 🟡 Medium | [Python](4145.%20Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Counting](../index/topics-1.md#counting) |
+| 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | 🟡 Medium | [Python](4146.%20Maximum%20Score%20With%20Switching%20and%20Decay%20Penalties%20I.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
+| 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | 🔴 Hard | [Python](4147.%20Sum%20of%20Subarray%20Extremum%20Ratios%20II.py) | [Array](../index/topics-1.md#array) · [Divide and Conquer](../index/topics-1.md#divide-and-conquer) · [Prefix Sum](../index/topics-2.md#prefix-sum) · [Two Pointers](../index/topics-3.md#two-pointers) |
+
+[← 3801-4000](../3801-4000/README.md)　·　[All ranges](../README.md#problem-id)

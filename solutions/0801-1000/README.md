@@ -1,6 +1,10 @@
 # 0801-1000 · 200 solutions
 
-[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty)
+[Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
+
+[← 0601-0800](../0601-0800/README.md)　·　[All ranges](../README.md#problem-id)　·　[1001-1200 →](../1001-1200/README.md)
+
+[🟢 Easy (43)](../index/easy.md#0801-1000) · [🟡 Medium (106)](../index/medium.md#0801-1000) · [🔴 Hard (51)](../index/hard.md#0801-1000)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -206,3 +210,5 @@ Select a title for the problem statement or the language name for the code.
 | 0998 | [Maximum Binary Tree II](https://leetcode.com/problems/maximum-binary-tree-ii/) | 🟡 Medium | [Python](0998.%20Maximum%20Binary%20Tree%20II.py) | [Tree](../index/topics-3.md#tree) · [Binary Tree](../index/topics-1.md#binary-tree) |
 | 0999 | [Available Captures for Rook](https://leetcode.com/problems/available-captures-for-rook/) | 🟢 Easy | [Python](0999.%20Available%20Captures%20for%20Rook.py) | [Array](../index/topics-1.md#array) · [Matrix](../index/topics-2.md#matrix) · [Simulation](../index/topics-2.md#simulation) |
 | 1000 | [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | 🔴 Hard | [Python](1000.%20Minimum%20Cost%20to%20Merge%20Stones.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) · [Prefix Sum](../index/topics-2.md#prefix-sum) |
+
+[← 0601-0800](../0601-0800/README.md)　·　[All ranges](../README.md#problem-id)　·　[1001-1200 →](../1001-1200/README.md)
