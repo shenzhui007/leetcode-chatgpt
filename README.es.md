@@ -63,4 +63,4 @@ Cada problema cuenta una sola vez y se considera resuelto cuando LeetCode acepta
 
 ⭐ ¡Si te ha servido, deja una estrella!
 
-El código original del proyecto se distribuye bajo la [licencia MIT](LICENSE). LeetCode conserva sus derechos sobre los enunciados. Este proyecto educativo independiente no está afiliado a LeetCode.
+El código original del proyecto se distribuye bajo la [licencia MITNC-1.0](LICENSE). LeetCode conserva sus derechos sobre los enunciados. Este proyecto educativo independiente no está afiliado a LeetCode.

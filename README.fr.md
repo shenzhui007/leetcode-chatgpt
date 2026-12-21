@@ -63,4 +63,4 @@ Chaque problème compte une seule fois. Il est résolu dès que LeetCode accepte
 
 ⭐ Si ce projet vous aide, ajoutez une étoile !
 
-Le code original du projet est sous [licence MIT](LICENSE). LeetCode conserve ses droits sur les énoncés. Ce projet pédagogique indépendant n’est pas affilié à LeetCode.
+Le code original du projet est sous [licence MITNC-1.0](LICENSE). LeetCode conserve ses droits sur les énoncés. Ce projet pédagogique indépendant n’est pas affilié à LeetCode.

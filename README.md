@@ -63,4 +63,4 @@ Each problem counts once. A problem is solved when LeetCode accepts a solution f
 
 ⭐ If this collection helped you, give it a star!
 
-Original project code is available under the [MIT License](LICENSE). LeetCode retains its rights in the problem statements. This independent project is for learning and is not affiliated with LeetCode.
+Original project code is available under the [MITNC-1.0 License](LICENSE). LeetCode retains its rights in the problem statements. This independent project is for learning and is not affiliated with LeetCode.
