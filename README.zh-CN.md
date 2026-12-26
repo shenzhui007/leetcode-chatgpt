@@ -2,9 +2,9 @@
 
 <p align="center">🌐 &nbsp;<a href="README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
 
-从「两数之和」到多表联查，ChatGPT 和 Codex 参与编写的 **3,352 份题解** 都已通过 LeetCode 判题。
+从「两数之和」到多表联查，ChatGPT 和 Codex 参与编写的 **3,356 份题解** 都已通过 LeetCode 判题。
 
-✅ **第 1–4147 题中的免费题已全部收录。**　·　📅 更新于 2026-12-20
+✅ **第 1–4152 题中的免费题已全部收录。**　·　📅 更新于 2026-12-26
 
 <p align="center"><a href="solutions/README.md#problem-id"><kbd> 🔢 按题号 </kbd></a> &nbsp; <a href="solutions/README.md#topics"><kbd> 🧩 按主题 </kbd></a> &nbsp; <a href="solutions/README.md#difficulty"><kbd> 🎯 按难度 </kbd></a> &nbsp; <a href="solutions/index/paths.md"><kbd> 🗺️ 刷题路线 </kbd></a> &nbsp; <a href="solutions/README.md#latest-solutions"><kbd> 🆕 最近收录 </kbd></a></p>
 
@@ -34,7 +34,7 @@
 
 | 语言 | 题数 | 示例目录 | 示例源码 |
 | --- | ---: | --- | --- |
-| 🐍 [Python 3](solutions/README.md#python-3) | 3,191 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+| 🐍 [Python 3](solutions/README.md#python-3) | 3,195 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
 | 🗃️ [MySQL](solutions/index/tools.md#mysql) | 105 | [3201-3400](solutions/3201-3400/README.md) | [3220. Odd and Even Transactions.sql](solutions/3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
 | ⚡ [JavaScript](solutions/index/tools.md#javascript) | 37 | [2601-2800](solutions/2601-2800/README.md) | [2620. Counter.js](solutions/2601-2800/2620.%20Counter.js) |
 | 🐼 [Pandas](solutions/index/tools.md#pandas) | 15 | [2801-3000](solutions/2801-3000/README.md) | [2877. Create a DataFrame from List.py](solutions/2801-3000/2877.%20Create%20a%20DataFrame%20from%20List.py) |
@@ -44,10 +44,10 @@
 
 | 难度 | 收录题数 | 题目通过率 |
 | --- | ---: | ---: |
-| 🟢 [简单](solutions/index/easy.md) | 852 | 100% |
-| 🟡 [中等](solutions/index/medium.md) | 1,698 | 100% |
-| 🔴 [困难](solutions/index/hard.md) | 802 | 100% |
-| 🏆 合计 | 3,352 | 100% |
+| 🟢 [简单](solutions/index/easy.md) | 853 | 100% |
+| 🟡 [中等](solutions/index/medium.md) | 1,700 | 100% |
+| 🔴 [困难](solutions/index/hard.md) | 803 | 100% |
+| 🏆 合计 | 3,356 | 100% |
 
 每道题只计一次。通过率指已收录题目中有通过记录的比例。
 

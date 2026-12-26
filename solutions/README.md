@@ -10,18 +10,18 @@
 
 | ID | Problem | Difficulty | Code |
 | --- | --- | --- | --- |
-| 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | 🟢 Easy | [Python](4001-4200/4144.%20Sum%20of%20Subarray%20Extremum%20Ratios%20I.py) |
-| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | 🟡 Medium | [Python](4001-4200/4145.%20Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints.py) |
-| 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | 🟡 Medium | [Python](4001-4200/4146.%20Maximum%20Score%20With%20Switching%20and%20Decay%20Penalties%20I.py) |
-| 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | 🔴 Hard | [Python](4001-4200/4147.%20Sum%20of%20Subarray%20Extremum%20Ratios%20II.py) |
+| 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | 🟢 Easy | [Python](4001-4200/4148.%20Total%20Character%20Score.py) |
+| 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | 🟡 Medium | [Python](4001-4200/4149.%20Sum%20of%20Subarray%20Extremum%20Ratios%20III.py) |
+| 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | 🟡 Medium | [Python](4001-4200/4150.%20Count%20Good%20Arrays.py) |
+| 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | 🔴 Hard | [Python](4001-4200/4151.%20Sum%20of%20Subarray%20Extremum%20Ratios%20IV.py) |
 
 ## Languages
 
-[Python 3 (3,191)](#python-3)　·　[MySQL (105)](index/tools.md#mysql)　·　[JavaScript (37)](index/tools.md#javascript)　·　[Pandas (15)](index/tools.md#pandas)　·　[Bash (4)](index/tools.md#bash)
+[Python 3 (3,195)](#python-3)　·　[MySQL (105)](index/tools.md#mysql)　·　[JavaScript (37)](index/tools.md#javascript)　·　[Pandas (15)](index/tools.md#pandas)　·　[Bash (4)](index/tools.md#bash)
 
 ## Difficulty
 
-[🟢 Easy (852)](index/easy.md) · [🟡 Medium (1,698)](index/medium.md) · [🔴 Hard (802)](index/hard.md)
+[🟢 Easy (853)](index/easy.md) · [🟡 Medium (1,700)](index/medium.md) · [🔴 Hard (803)](index/hard.md)
 
 ## Problem ID
 
@@ -49,7 +49,7 @@ Open a range for all solutions or select a count to filter by difficulty.
 | [3401-3600](3401-3600/README.md) | 173 | [33](index/easy.md#3401-3600) | [82](index/medium.md#3401-3600) | [58](index/hard.md#3401-3600) |
 | [3601-3800](3601-3800/README.md) | 174 | [33](index/easy.md#3601-3800) | [93](index/medium.md#3601-3800) | [48](index/hard.md#3601-3800) |
 | [3801-4000](3801-4000/README.md) | 172 | [37](index/easy.md#3801-4000) | [88](index/medium.md#3801-4000) | [47](index/hard.md#3801-4000) |
-| [4001-4200](4001-4200/README.md) | 127 | [26](index/easy.md#4001-4200) | [68](index/medium.md#4001-4200) | [33](index/hard.md#4001-4200) |
+| [4001-4200](4001-4200/README.md) | 131 | [27](index/easy.md#4001-4200) | [70](index/medium.md#4001-4200) | [34](index/hard.md#4001-4200) |
 
 ## Topics
 
@@ -116,8 +116,8 @@ Choose a topic or select a count to jump to that difficulty.
 
 | Topic | Total | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | --- | ---: | ---: | ---: | ---: |
-| [Array](index/topics-1.md#array) | 1,692 | [382](index/topics-1.md#array-easy) | [891](index/topics-1.md#array-medium) | [419](index/topics-1.md#array-hard) |
-| [String](index/topics-3.md#string) | 735 | [224](index/topics-3.md#string-easy) | [351](index/topics-3.md#string-medium) | [160](index/topics-3.md#string-hard) |
+| [Array](index/topics-1.md#array) | 1,695 | [382](index/topics-1.md#array-easy) | [893](index/topics-1.md#array-medium) | [420](index/topics-1.md#array-hard) |
+| [String](index/topics-3.md#string) | 736 | [225](index/topics-3.md#string-easy) | [351](index/topics-3.md#string-medium) | [160](index/topics-3.md#string-hard) |
 | [Matrix](index/topics-2.md#matrix) | 226 | [40](index/topics-2.md#matrix-easy) | [126](index/topics-2.md#matrix-medium) | [60](index/topics-2.md#matrix-hard) |
 | [Linked List](index/topics-2.md#linked-list) | 66 | [12](index/topics-2.md#linked-list-easy) | [47](index/topics-2.md#linked-list-medium) | [7](index/topics-2.md#linked-list-hard) |
 | [Doubly-Linked List](index/topics-1.md#doubly-linked-list) | 9 | [1](index/topics-1.md#doubly-linked-list-easy) | [4](index/topics-1.md#doubly-linked-list-medium) | [4](index/topics-1.md#doubly-linked-list-hard) |
@@ -137,7 +137,7 @@ Choose a topic or select a count to jump to that difficulty.
 
 | Topic | Total | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | --- | ---: | ---: | ---: | ---: |
-| [Binary Search](index/topics-1.md#binary-search) | 276 | [25](index/topics-1.md#binary-search-easy) | [143](index/topics-1.md#binary-search-medium) | [108](index/topics-1.md#binary-search-hard) |
+| [Binary Search](index/topics-1.md#binary-search) | 277 | [25](index/topics-1.md#binary-search-easy) | [143](index/topics-1.md#binary-search-medium) | [109](index/topics-1.md#binary-search-hard) |
 | [Sorting](index/topics-2.md#sorting) | 405 | [85](index/topics-2.md#sorting-easy) | [237](index/topics-2.md#sorting-medium) | [83](index/topics-2.md#sorting-hard) |
 | [Counting Sort](index/topics-1.md#counting-sort) | 8 | [5](index/topics-1.md#counting-sort-easy) | [3](index/topics-1.md#counting-sort-medium) | 0 |
 | [Bucket Sort](index/topics-1.md#bucket-sort) | 6 | 0 | [5](index/topics-1.md#bucket-sort-medium) | [1](index/topics-1.md#bucket-sort-hard) |
@@ -147,7 +147,7 @@ Choose a topic or select a count to jump to that difficulty.
 | [Sliding Window](index/topics-2.md#sliding-window) | 138 | [18](index/topics-2.md#sliding-window-easy) | [82](index/topics-2.md#sliding-window-medium) | [38](index/topics-2.md#sliding-window-hard) |
 | [Two Pointers](index/topics-3.md#two-pointers) | 186 | [54](index/topics-3.md#two-pointers-easy) | [108](index/topics-3.md#two-pointers-medium) | [24](index/topics-3.md#two-pointers-hard) |
 | [Prefix Sum](index/topics-2.md#prefix-sum) | 206 | [19](index/topics-2.md#prefix-sum-easy) | [128](index/topics-2.md#prefix-sum-medium) | [59](index/topics-2.md#prefix-sum-hard) |
-| [Counting](index/topics-1.md#counting) | 155 | [60](index/topics-1.md#counting-easy) | [80](index/topics-1.md#counting-medium) | [15](index/topics-1.md#counting-hard) |
+| [Counting](index/topics-1.md#counting) | 157 | [61](index/topics-1.md#counting-easy) | [81](index/topics-1.md#counting-medium) | [15](index/topics-1.md#counting-hard) |
 | [String Matching](index/topics-3.md#string-matching) | 34 | [10](index/topics-3.md#string-matching-easy) | [8](index/topics-3.md#string-matching-medium) | [16](index/topics-3.md#string-matching-hard) |
 
 [↑ Topics](#topics)
@@ -176,7 +176,7 @@ Choose a topic or select a count to jump to that difficulty.
 
 | Topic | Total | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | --- | ---: | ---: | ---: | ---: |
-| [Dynamic Programming](index/topics-1.md#dynamic-programming) | 575 | [12](index/topics-1.md#dynamic-programming-easy) | [269](index/topics-1.md#dynamic-programming-medium) | [294](index/topics-1.md#dynamic-programming-hard) |
+| [Dynamic Programming](index/topics-1.md#dynamic-programming) | 576 | [12](index/topics-1.md#dynamic-programming-easy) | [270](index/topics-1.md#dynamic-programming-medium) | [294](index/topics-1.md#dynamic-programming-hard) |
 | [Greedy](index/topics-2.md#greedy) | 417 | [49](index/topics-2.md#greedy-easy) | [281](index/topics-2.md#greedy-medium) | [87](index/topics-2.md#greedy-hard) |
 | [Recursion](index/topics-2.md#recursion) | 39 | [10](index/topics-2.md#recursion-easy) | [16](index/topics-2.md#recursion-medium) | [13](index/topics-2.md#recursion-hard) |
 | [Memoization](index/topics-2.md#memoization) | 41 | [3](index/topics-2.md#memoization-easy) | [11](index/topics-2.md#memoization-medium) | [27](index/topics-2.md#memoization-hard) |
@@ -220,6 +220,6 @@ Choose a topic or select a count to jump to that difficulty.
 | [Rolling Hash](index/topics-2.md#rolling-hash) | 24 | [1](index/topics-2.md#rolling-hash-easy) | [8](index/topics-2.md#rolling-hash-medium) | [15](index/topics-2.md#rolling-hash-hard) |
 | [Line Sweep](index/topics-2.md#line-sweep) | 6 | 0 | [1](index/topics-2.md#line-sweep-medium) | [5](index/topics-2.md#line-sweep-hard) |
 | [Monotonic Queue](index/topics-2.md#monotonic-queue) | 18 | 0 | [7](index/topics-2.md#monotonic-queue-medium) | [11](index/topics-2.md#monotonic-queue-hard) |
-| [Monotonic Stack](index/topics-2.md#monotonic-stack) | 55 | [2](index/topics-2.md#monotonic-stack-easy) | [30](index/topics-2.md#monotonic-stack-medium) | [23](index/topics-2.md#monotonic-stack-hard) |
+| [Monotonic Stack](index/topics-2.md#monotonic-stack) | 56 | [2](index/topics-2.md#monotonic-stack-easy) | [30](index/topics-2.md#monotonic-stack-medium) | [24](index/topics-2.md#monotonic-stack-hard) |
 
 [↑ Topics](#topics)

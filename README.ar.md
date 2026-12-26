@@ -4,9 +4,9 @@
 
 <div dir="rtl" lang="ar">
 
-كتبنا هذه الحلول بمساعدة ChatGPT وCodex، وبلغ عدد الحلول التي قبلتها منصة LeetCode **3,352**.
+كتبنا هذه الحلول بمساعدة ChatGPT وCodex، وبلغ عدد الحلول التي قبلتها منصة LeetCode **3,356**.
 
-✅ **تشمل المجموعة جميع المسائل المجانية حتى المسألة رقم 4147.**　·　📅 آخر تحديث <span dir="ltr">2026-12-20</span>
+✅ **تشمل المجموعة جميع المسائل المجانية حتى المسألة رقم 4152.**　·　📅 آخر تحديث <span dir="ltr">2026-12-26</span>
 
 <p align="center"><a href="solutions/README.md#problem-id"><kbd> 🔢 رقم المسألة </kbd></a> &nbsp; <a href="solutions/README.md#topics"><kbd> 🧩 الموضوع </kbd></a> &nbsp; <a href="solutions/README.md#difficulty"><kbd> 🎯 الصعوبة </kbd></a> &nbsp; <a href="solutions/index/paths.md"><kbd> 🗺️ مسارات التدريب </kbd></a> &nbsp; <a href="solutions/README.md#latest-solutions"><kbd> 🆕 أحدث الإضافات </kbd></a></p>
 
@@ -36,7 +36,7 @@
 
 | اللغة | عدد المسائل | مثال لمجلد | مثال على الحل |
 | --- | ---: | --- | --- |
-| 🐍 [Python 3](solutions/README.md#python-3) | 3,191 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+| 🐍 [Python 3](solutions/README.md#python-3) | 3,195 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
 | 🗃️ [MySQL](solutions/index/tools.md#mysql) | 105 | [3201-3400](solutions/3201-3400/README.md) | [3220. Odd and Even Transactions.sql](solutions/3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
 | ⚡ [JavaScript](solutions/index/tools.md#javascript) | 37 | [2601-2800](solutions/2601-2800/README.md) | [2620. Counter.js](solutions/2601-2800/2620.%20Counter.js) |
 | 🐼 [Pandas](solutions/index/tools.md#pandas) | 15 | [2801-3000](solutions/2801-3000/README.md) | [2877. Create a DataFrame from List.py](solutions/2801-3000/2877.%20Create%20a%20DataFrame%20from%20List.py) |
@@ -46,10 +46,10 @@
 
 | الصعوبة | عدد المسائل | نسبة المسائل المحلولة |
 | --- | ---: | ---: |
-| 🟢 [سهلة](solutions/index/easy.md) | 852 | <span dir="ltr">100%</span> |
-| 🟡 [متوسطة](solutions/index/medium.md) | 1,698 | <span dir="ltr">100%</span> |
-| 🔴 [صعبة](solutions/index/hard.md) | 802 | <span dir="ltr">100%</span> |
-| 🏆 المجموع | 3,352 | <span dir="ltr">100%</span> |
+| 🟢 [سهلة](solutions/index/easy.md) | 853 | <span dir="ltr">100%</span> |
+| 🟡 [متوسطة](solutions/index/medium.md) | 1,700 | <span dir="ltr">100%</span> |
+| 🔴 [صعبة](solutions/index/hard.md) | 803 | <span dir="ltr">100%</span> |
+| 🏆 المجموع | 3,356 | <span dir="ltr">100%</span> |
 
 نحسب كل مسألة مرة واحدة، ونعدّها محلولة إذا قبلت منصة LeetCode حلًا واحدًا لها على الأقل.
 

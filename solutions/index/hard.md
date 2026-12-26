@@ -950,5 +950,6 @@
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [Python](../4001-4200/4137.%20Sort%20Array%20Using%20Prefix%20Reversals%20II.py) |
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [Python](../4001-4200/4142.%20Smallest%20Balanced%20Split%20Queries.py) |
 | 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [Python](../4001-4200/4147.%20Sum%20of%20Subarray%20Extremum%20Ratios%20II.py) |
+| 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | [Python](../4001-4200/4151.%20Sum%20of%20Subarray%20Extremum%20Ratios%20IV.py) |
 
 [All difficulties in 4001-4200](../4001-4200/README.md) · [↑ Problem ID](../README.md#problem-id)

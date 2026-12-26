@@ -8,7 +8,7 @@ Select a problem number to open its Python solution.
 
 ## String
 
-[🟢 Easy (224)](#string-easy) · [🟡 Medium (351)](#string-medium) · [🔴 Hard (160)](#string-hard) · [↑ All topics](../README.md#python-3)
+[🟢 Easy (225)](#string-easy) · [🟡 Medium (351)](#string-medium) · [🔴 Hard (160)](#string-hard) · [↑ All topics](../README.md#python-3)
 
 ### String (Easy)
 
@@ -34,7 +34,7 @@ Select a problem number to open its Python solution.
 [3210](../3201-3400/3210.%20Find%20the%20Encrypted%20String.py) · [3216](../3201-3400/3216.%20Lexicographically%20Smallest%20String%20After%20a%20Swap.py) · [3248](../3201-3400/3248.%20Snake%20in%20Matrix.py) · [3258](../3201-3400/3258.%20Count%20Substrings%20That%20Satisfy%20K-Constraint%20I.py) · [3274](../3201-3400/3274.%20Check%20if%20Two%20Chessboard%20Squares%20Have%20the%20Same%20Color.py) · [3280](../3201-3400/3280.%20Convert%20Date%20to%20Binary.py) · [3330](../3201-3400/3330.%20Find%20the%20Original%20Typed%20String%20I.py) · [3340](../3201-3400/3340.%20Check%20Balanced%20String.py) · [3407](../3401-3600/3407.%20Substring%20Matching%20Pattern.py) · [3438](../3401-3600/3438.%20Find%20Valid%20Pair%20of%20Adjacent%20Digits%20in%20String.py)  
 [3442](../3401-3600/3442.%20Maximum%20Difference%20Between%20Even%20and%20Odd%20Frequency%20I.py) · [3456](../3401-3600/3456.%20Find%20Special%20Substring%20of%20Length%20K.py) · [3461](../3401-3600/3461.%20Check%20If%20Digits%20Are%20Equal%20in%20String%20After%20Operations%20I.py) · [3498](../3401-3600/3498.%20Reverse%20Degree%20of%20a%20String.py) · [3541](../3401-3600/3541.%20Find%20Most%20Frequent%20Vowel%20and%20Consonant.py) · [3545](../3401-3600/3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters.py) · [3582](../3401-3600/3582.%20Generate%20Tag%20for%20Video%20Caption.py) · [3602](../3601-3800/3602.%20Hexadecimal%20and%20Hexatrigesimal%20Conversion.py) · [3707](../3601-3800/3707.%20Equal%20Score%20Substrings.py) · [3726](../3601-3800/3726.%20Remove%20Zeros%20in%20Decimal%20Representation.py)  
 [3750](../3601-3800/3750.%20Minimum%20Number%20of%20Flips%20to%20Reverse%20Binary%20String.py) · [3794](../3601-3800/3794.%20Reverse%20String%20Prefix.py) · [3798](../3601-3800/3798.%20Largest%20Even%20Number.py) · [3813](../3801-4000/3813.%20Vowel-Consonant%20Score.py) · [3823](../3801-4000/3823.%20Reverse%20Letters%20Then%20Special%20Characters%20in%20a%20String.py) · [3838](../3801-4000/3838.%20Weighted%20Word%20Mapping.py) · [3856](../3801-4000/3856.%20Trim%20Trailing%20Vowels.py) · [3884](../3801-4000/3884.%20First%20Matching%20Character%20From%20Both%20Ends.py) · [3931](../3801-4000/3931.%20Check%20Adjacent%20Digit%20Differences.py) · [3992](../3801-4000/3992.%20Rearrange%20String%20to%20Avoid%20Character%20Pair.py)  
-[4006](../4001-4200/4006.%20Count%20Valid%20Prefixes.py) · [4030](../4001-4200/4030.%20Check%20ASCII%20Palindromic.py) · [4043](../4001-4200/4043.%20Count%20Rotations%20With%20Exactly%20K%20Equal%20Adjacent%20Pairs.py) · [4070](../4001-4200/4070.%20Minimum%20Rotations%20to%20Dial%20a%20Number%20I.py)  
+[4006](../4001-4200/4006.%20Count%20Valid%20Prefixes.py) · [4030](../4001-4200/4030.%20Check%20ASCII%20Palindromic.py) · [4043](../4001-4200/4043.%20Count%20Rotations%20With%20Exactly%20K%20Equal%20Adjacent%20Pairs.py) · [4070](../4001-4200/4070.%20Minimum%20Rotations%20to%20Dial%20a%20Number%20I.py) · [4148](../4001-4200/4148.%20Total%20Character%20Score.py)  
 
 [↑ String](#string) · [All topics](../README.md#python-3)
 

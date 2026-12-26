@@ -1000,5 +1000,6 @@
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [Python](../4001-4200/4134.%20K-Step%20Array%20Simulation.py) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [Python](../4001-4200/4139.%20Longest%20Subsequence%20With%20Prime%20Differences%20I.py) |
 | 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [Python](../4001-4200/4144.%20Sum%20of%20Subarray%20Extremum%20Ratios%20I.py) |
+| 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | [Python](../4001-4200/4148.%20Total%20Character%20Score.py) |
 
 [All difficulties in 4001-4200](../4001-4200/README.md) · [↑ Problem ID](../README.md#problem-id)

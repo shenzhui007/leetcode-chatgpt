@@ -1,10 +1,10 @@
-# 4001-4200 · 127 solutions
+# 4001-4200 · 131 solutions
 
 [Home](../../README.md) · [All solutions](../README.md) · [Topics](../README.md#topics) · [Difficulty](../README.md#difficulty) · [Study paths](../index/paths.md)
 
 [← 3801-4000](../3801-4000/README.md)　·　[All ranges](../README.md#problem-id)
 
-[🟢 Easy (26)](../index/easy.md#4001-4200) · [🟡 Medium (68)](../index/medium.md#4001-4200) · [🔴 Hard (33)](../index/hard.md#4001-4200)
+[🟢 Easy (27)](../index/easy.md#4001-4200) · [🟡 Medium (70)](../index/medium.md#4001-4200) · [🔴 Hard (34)](../index/hard.md#4001-4200)
 
 Select a title for the problem statement or the language name for the code.
 
@@ -137,5 +137,9 @@ Select a title for the problem statement or the language name for the code.
 | 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | 🟡 Medium | [Python](4145.%20Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints.py) | [Array](../index/topics-1.md#array) · [Hash Table](../index/topics-2.md#hash-table) · [Counting](../index/topics-1.md#counting) |
 | 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | 🟡 Medium | [Python](4146.%20Maximum%20Score%20With%20Switching%20and%20Decay%20Penalties%20I.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
 | 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | 🔴 Hard | [Python](4147.%20Sum%20of%20Subarray%20Extremum%20Ratios%20II.py) | [Array](../index/topics-1.md#array) · [Divide and Conquer](../index/topics-1.md#divide-and-conquer) · [Prefix Sum](../index/topics-2.md#prefix-sum) · [Two Pointers](../index/topics-3.md#two-pointers) |
+| 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | 🟢 Easy | [Python](4148.%20Total%20Character%20Score.py) | [String](../index/topics-3.md#string) · [Counting](../index/topics-1.md#counting) |
+| 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | 🟡 Medium | [Python](4149.%20Sum%20of%20Subarray%20Extremum%20Ratios%20III.py) | [Array](../index/topics-1.md#array) · [Counting](../index/topics-1.md#counting) |
+| 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | 🟡 Medium | [Python](4150.%20Count%20Good%20Arrays.py) | [Array](../index/topics-1.md#array) · [Dynamic Programming](../index/topics-1.md#dynamic-programming) |
+| 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | 🔴 Hard | [Python](4151.%20Sum%20of%20Subarray%20Extremum%20Ratios%20IV.py) | [Array](../index/topics-1.md#array) · [Monotonic Stack](../index/topics-2.md#monotonic-stack) · [Binary Search](../index/topics-1.md#binary-search) |
 
 [← 3801-4000](../3801-4000/README.md)　·　[All ranges](../README.md#problem-id)

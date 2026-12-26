@@ -1846,5 +1846,7 @@
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [Python](../4001-4200/4141.%20Longest%20Subsequence%20With%20Prime%20Differences%20II.py) |
 | 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | [Python](../4001-4200/4145.%20Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints.py) |
 | 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [Python](../4001-4200/4146.%20Maximum%20Score%20With%20Switching%20and%20Decay%20Penalties%20I.py) |
+| 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | [Python](../4001-4200/4149.%20Sum%20of%20Subarray%20Extremum%20Ratios%20III.py) |
+| 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | [Python](../4001-4200/4150.%20Count%20Good%20Arrays.py) |
 
 [All difficulties in 4001-4200](../4001-4200/README.md) · [↑ Problem ID](../README.md#problem-id)

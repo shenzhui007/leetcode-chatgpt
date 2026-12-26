@@ -441,7 +441,7 @@ Select a problem number to open its Python solution.
 
 ## Monotonic Stack
 
-[🟢 Easy (2)](#monotonic-stack-easy) · [🟡 Medium (30)](#monotonic-stack-medium) · [🔴 Hard (23)](#monotonic-stack-hard) · [↑ All topics](../README.md#python-3)
+[🟢 Easy (2)](#monotonic-stack-easy) · [🟡 Medium (30)](#monotonic-stack-medium) · [🔴 Hard (24)](#monotonic-stack-hard) · [↑ All topics](../README.md#python-3)
 
 ### Monotonic Stack (Easy)
 
@@ -457,7 +457,7 @@ Select a problem number to open its Python solution.
 
 [0042](../0001-0200/0042.%20Trapping%20Rain%20Water.py) · [0084](../0001-0200/0084.%20Largest%20Rectangle%20in%20Histogram.py) · [0085](../0001-0200/0085.%20Maximal%20Rectangle.py) · [0321](../0201-0400/0321.%20Create%20Maximum%20Number.py) · [0768](../0601-0800/0768.%20Max%20Chunks%20To%20Make%20Sorted%20II.py) · [0975](../0801-1000/0975.%20Odd%20Even%20Jump.py) · [1526](../1401-1600/1526.%20Minimum%20Number%20of%20Increments%20on%20Subarrays%20to%20Form%20a%20Target%20Array.py) · [1776](../1601-1800/1776.%20Car%20Fleet%20II.py) · [1793](../1601-1800/1793.%20Maximum%20Score%20of%20a%20Good%20Subarray.py) · [1944](../1801-2000/1944.%20Number%20of%20Visible%20People%20in%20a%20Queue.py)  
 [2030](../2001-2200/2030.%20Smallest%20K-Length%20Subsequence%20With%20Occurrences%20of%20a%20Letter.py) · [2281](../2201-2400/2281.%20Sum%20of%20Total%20Strength%20of%20Wizards.py) · [2334](../2201-2400/2334.%20Subarray%20With%20Elements%20Greater%20Than%20Varying%20Threshold.py) · [2454](../2401-2600/2454.%20Next%20Greater%20Element%20IV.py) · [2617](../2601-2800/2617.%20Minimum%20Number%20of%20Visited%20Cells%20in%20a%20Grid.py) · [2736](../2601-2800/2736.%20Maximum%20Sum%20Queries.py) · [2818](../2801-3000/2818.%20Apply%20Operations%20to%20Maximize%20Score.py) · [2940](../2801-3000/2940.%20Find%20Building%20Where%20Alice%20and%20Bob%20Can%20Meet.py) · [2945](../2801-3000/2945.%20Find%20Maximum%20Non-decreasing%20Array%20Length.py) · [3113](../3001-3200/3113.%20Find%20the%20Number%20of%20Subarrays%20Where%20Boundary%20Elements%20Are%20Maximum.py)  
-[3229](../3201-3400/3229.%20Minimum%20Operations%20to%20Make%20Array%20Equal%20to%20Target.py) · [3420](../3401-3600/3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations.py) · [3430](../3401-3600/3430.%20Maximum%20and%20Minimum%20Sums%20of%20at%20Most%20Size%20K%20Subarrays.py)  
+[3229](../3201-3400/3229.%20Minimum%20Operations%20to%20Make%20Array%20Equal%20to%20Target.py) · [3420](../3401-3600/3420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations.py) · [3430](../3401-3600/3430.%20Maximum%20and%20Minimum%20Sums%20of%20at%20Most%20Size%20K%20Subarrays.py) · [4151](../4001-4200/4151.%20Sum%20of%20Subarray%20Extremum%20Ratios%20IV.py)  
 
 ## Number Theory
 

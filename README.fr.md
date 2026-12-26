@@ -2,9 +2,9 @@
 
 <p align="center">🌐 &nbsp;<a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ar.md">العربية</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
 
-LeetCode a validé **3 352 solutions** écrites avec ChatGPT et Codex.
+LeetCode a validé **3 356 solutions** écrites avec ChatGPT et Codex.
 
-✅ **Tous les problèmes gratuits jusqu’au nº 4147 sont inclus.**　·　📅 Mis à jour le 2026-12-20
+✅ **Tous les problèmes gratuits jusqu’au nº 4152 sont inclus.**　·　📅 Mis à jour le 2026-12-26
 
 <p align="center"><a href="solutions/README.md#problem-id"><kbd> 🔢 Numéro </kbd></a> &nbsp; <a href="solutions/README.md#topics"><kbd> 🧩 Thème </kbd></a> &nbsp; <a href="solutions/README.md#difficulty"><kbd> 🎯 Difficulté </kbd></a> &nbsp; <a href="solutions/index/paths.md"><kbd> 🗺️ Parcours </kbd></a> &nbsp; <a href="solutions/README.md#latest-solutions"><kbd> 🆕 Ajouts récents </kbd></a></p>
 
@@ -34,7 +34,7 @@ LeetCode a validé **3 352 solutions** écrites avec ChatGPT et Codex.
 
 | Langage | Problèmes | Exemple de dossier | Exemple de code |
 | --- | ---: | --- | --- |
-| 🐍 [Python 3](solutions/README.md#python-3) | 3 191 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
+| 🐍 [Python 3](solutions/README.md#python-3) | 3 195 | [0601-0800](solutions/0601-0800/README.md) | [0739. Daily Temperatures.py](solutions/0601-0800/0739.%20Daily%20Temperatures.py) |
 | 🗃️ [MySQL](solutions/index/tools.md#mysql) | 105 | [3201-3400](solutions/3201-3400/README.md) | [3220. Odd and Even Transactions.sql](solutions/3201-3400/3220.%20Odd%20and%20Even%20Transactions.sql) |
 | ⚡ [JavaScript](solutions/index/tools.md#javascript) | 37 | [2601-2800](solutions/2601-2800/README.md) | [2620. Counter.js](solutions/2601-2800/2620.%20Counter.js) |
 | 🐼 [Pandas](solutions/index/tools.md#pandas) | 15 | [2801-3000](solutions/2801-3000/README.md) | [2877. Create a DataFrame from List.py](solutions/2801-3000/2877.%20Create%20a%20DataFrame%20from%20List.py) |
@@ -44,10 +44,10 @@ LeetCode a validé **3 352 solutions** écrites avec ChatGPT et Codex.
 
 | Difficulté | Problèmes | Part résolue |
 | --- | ---: | ---: |
-| 🟢 [Facile](solutions/index/easy.md) | 852 | 100 % |
-| 🟡 [Moyen](solutions/index/medium.md) | 1 698 | 100 % |
-| 🔴 [Difficile](solutions/index/hard.md) | 802 | 100 % |
-| 🏆 Total | 3 352 | 100 % |
+| 🟢 [Facile](solutions/index/easy.md) | 853 | 100 % |
+| 🟡 [Moyen](solutions/index/medium.md) | 1 700 | 100 % |
+| 🔴 [Difficile](solutions/index/hard.md) | 803 | 100 % |
+| 🏆 Total | 3 356 | 100 % |
 
 Chaque problème compte une seule fois. Il est résolu dès que LeetCode accepte une solution.
 
